@@ -1,0 +1,7506 @@
+{
+ "topics": [
+  {
+   "id": "water",
+   "name": "Water, pH and buffers",
+   "about": "pKa, buffers, osmosis",
+   "group": "Foundations"
+  },
+  {
+   "id": "aa",
+   "name": "Amino acids and peptides",
+   "about": "Structures, charge, pI",
+   "group": "Foundations"
+  },
+  {
+   "id": "prot",
+   "name": "Protein structure and folding",
+   "about": "Helices, sheets, chaperones",
+   "group": "Foundations"
+  },
+  {
+   "id": "hb",
+   "name": "Hemoglobin and myoglobin",
+   "about": "Oxygen binding, variants",
+   "group": "Foundations"
+  },
+  {
+   "id": "sugar",
+   "name": "Carbohydrate structure",
+   "about": "Sugars, glycosidic bonds",
+   "group": "Foundations"
+  },
+  {
+   "id": "lipst",
+   "name": "Lipids and membranes",
+   "about": "Phospholipids, transport",
+   "group": "Foundations"
+  },
+  {
+   "id": "bioen",
+   "name": "Bioenergetics",
+   "about": "Free energy, ATP, redox",
+   "group": "Foundations"
+  },
+  {
+   "id": "enz",
+   "name": "Enzymology: mixed practice",
+   "about": "All-round enzyme questions",
+   "group": "Enzymes"
+  },
+  {
+   "id": "enzclass",
+   "name": "Enzyme classes and specificity",
+   "about": "EC numbers, active sites",
+   "group": "Enzymes"
+  },
+  {
+   "id": "kinetics",
+   "name": "Enzyme kinetics",
+   "about": "Km, Vmax, kcat, plots",
+   "group": "Enzymes"
+  },
+  {
+   "id": "inhib",
+   "name": "Enzyme inhibition",
+   "about": "Reversible, irreversible, drugs",
+   "group": "Enzymes"
+  },
+  {
+   "id": "mech",
+   "name": "Mechanisms and coenzymes",
+   "about": "Catalytic triad, cofactors, metals",
+   "group": "Enzymes"
+  },
+  {
+   "id": "allo",
+   "name": "Allosteric control",
+   "about": "Cooperativity, feedback, cascades",
+   "group": "Enzymes"
+  },
+  {
+   "id": "assay",
+   "name": "Enzyme purification and assay",
+   "about": "Units, yield, chromatography",
+   "group": "Enzymes"
+  },
+  {
+   "id": "applied",
+   "name": "Enzymes in medicine and industry",
+   "about": "Diagnosis, food, forensics",
+   "group": "Enzymes"
+  },
+  {
+   "id": "carb",
+   "name": "Carbohydrate metabolism",
+   "about": "Glycolysis, gluconeogenesis, glycogen",
+   "group": "Metabolism"
+  },
+  {
+   "id": "tca",
+   "name": "Citric acid cycle",
+   "about": "PDH, intermediates, control",
+   "group": "Metabolism"
+  },
+  {
+   "id": "etc",
+   "name": "Oxidative phosphorylation",
+   "about": "Electron transport, ATP synthase",
+   "group": "Metabolism"
+  },
+  {
+   "id": "lip",
+   "name": "Lipid metabolism",
+   "about": "β-Oxidation, ketones, cholesterol",
+   "group": "Metabolism"
+  },
+  {
+   "id": "nitro",
+   "name": "Amino acid metabolism",
+   "about": "Urea cycle, inherited disorders",
+   "group": "Metabolism"
+  },
+  {
+   "id": "nuc",
+   "name": "Nucleotides",
+   "about": "Purines, pyrimidines, gout",
+   "group": "Metabolism"
+  },
+  {
+   "id": "heme",
+   "name": "Heme and bilirubin",
+   "about": "Porphyrias, jaundice",
+   "group": "Metabolism"
+  },
+  {
+   "id": "integ",
+   "name": "Metabolic integration",
+   "about": "Fed state, fasting, fuels",
+   "group": "Metabolism"
+  },
+  {
+   "id": "mol",
+   "name": "DNA replication and repair",
+   "about": "Polymerases, telomeres",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "rna",
+   "name": "Transcription and RNA processing",
+   "about": "Promoters, splicing",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "transl",
+   "name": "Genetic code and translation",
+   "about": "Ribosomes, antibiotics",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "genreg",
+   "name": "Gene regulation",
+   "about": "Operons, chromatin, microRNA",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "rdna",
+   "name": "Recombinant DNA and CRISPR",
+   "about": "Cloning, gene editing",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "omics",
+   "name": "Omics and bioinformatics",
+   "about": "Proteomics, RNA-seq, BLAST",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "tech",
+   "name": "Lab techniques",
+   "about": "Gels, columns, PCR, ELISA",
+   "group": "Molecular biology"
+  },
+  {
+   "id": "vit",
+   "name": "Vitamins and minerals",
+   "about": "Coenzymes, deficiencies, iron",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "horm",
+   "name": "Hormones",
+   "about": "Insulin, steroids, thyroid",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "sig",
+   "name": "Cell signaling",
+   "about": "G proteins, cAMP, kinases",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "clin",
+   "name": "Clinical biochemistry",
+   "about": "Liver, kidney, acid–base",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "imm",
+   "name": "Immunology",
+   "about": "Antibodies, MHC, complement",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "neuro",
+   "name": "Neurochemistry",
+   "about": "Neurotransmitters, disease",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "cancer",
+   "name": "Cancer and apoptosis",
+   "about": "Oncogenes, cell cycle",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "detox",
+   "name": "Free radicals and detoxification",
+   "about": "Antioxidants, drug metabolism",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "muscle",
+   "name": "Muscle, collagen and cytoskeleton",
+   "about": "Contraction, matrix",
+   "group": "Body and medicine"
+  },
+  {
+   "id": "photo",
+   "name": "Photosynthesis",
+   "about": "Light reactions, C3, C4, CAM",
+   "group": "Plants"
+  },
+  {
+   "id": "plant",
+   "name": "Plant metabolism",
+   "about": "Phenolics, hormones, nitrogen",
+   "group": "Plants"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q0001",
+   "topic": "enz",
+   "question": "What is the primary catalytic role of oxidoreductases?",
+   "options": [
+    "Transfer of phosphate groups",
+    "Transfer of electrons",
+    "Formation of isomeric forms",
+    "Hydrolysis of peptide bonds"
+   ],
+   "answer": 1,
+   "explanation": "Oxidoreductases catalyze oxidation–reduction reactions involving electron transfer."
+  },
+  {
+   "id": "q0002",
+   "topic": "enz",
+   "question": "Which class of enzymes catalyzes the rearrangement of atoms within a molecule?",
+   "options": [
+    "Hydrolases",
+    "Lyases",
+    "Isomerases",
+    "Ligases"
+   ],
+   "answer": 2,
+   "explanation": "Isomerases convert a molecule into its isomer without adding or removing atoms."
+  },
+  {
+   "id": "q0003",
+   "topic": "enz",
+   "question": "Which enzyme class forms carbon–carbon bonds using ATP?",
+   "options": [
+    "Ligases",
+    "Isomerases",
+    "Transferases",
+    "Hydrolases"
+   ],
+   "answer": 0,
+   "explanation": "Ligases join molecules together using ATP hydrolysis."
+  },
+  {
+   "id": "q0004",
+   "topic": "enz",
+   "question": "Which parameter represents the substrate concentration at half-maximal velocity?",
+   "options": [
+    "Kcat",
+    "Km",
+    "Vmax",
+    "Kd"
+   ],
+   "answer": 1,
+   "explanation": "Km is the substrate concentration at which the reaction velocity is 50% of Vmax."
+  },
+  {
+   "id": "q0005",
+   "topic": "enz",
+   "question": "A high Km value generally indicates:",
+   "options": [
+    "High affinity for substrate",
+    "Low affinity for substrate",
+    "Fast turnover rate",
+    "Irreversible binding"
+   ],
+   "answer": 1,
+   "explanation": "A high Km means a higher substrate concentration is needed to reach half Vmax, indicating low affinity."
+  },
+  {
+   "id": "q0006",
+   "topic": "enz",
+   "question": "Vmax of an enzyme-catalyzed reaction:",
+   "options": [
+    "Decreases with more enzyme",
+    "Increases with more enzyme",
+    "Is independent of enzyme concentration",
+    "Is zero at Km"
+   ],
+   "answer": 1,
+   "explanation": "Vmax increases proportionally with enzyme concentration."
+  },
+  {
+   "id": "q0007",
+   "topic": "enz",
+   "question": "Kcat represents:",
+   "options": [
+    "Affinity of enzyme for substrate",
+    "Maximum velocity",
+    "Turnover number",
+    "Equilibrium constant"
+   ],
+   "answer": 2,
+   "explanation": "Kcat is the number of substrate molecules converted to product per enzyme per second."
+  },
+  {
+   "id": "q0008",
+   "topic": "enz",
+   "question": "Catalytic efficiency is defined as:",
+   "options": [
+    "Kcat/Km",
+    "Km × Vmax",
+    "Kcat × Km",
+    "Km/Vmax"
+   ],
+   "answer": 0,
+   "explanation": "Kcat/Km describes how efficiently an enzyme converts substrate to product."
+  },
+  {
+   "id": "q0009",
+   "topic": "enz",
+   "question": "A competitive inhibitor affects which parameter?",
+   "options": [
+    "Vmax increases",
+    "Km increases",
+    "Both decrease",
+    "Kcat increases"
+   ],
+   "answer": 1,
+   "explanation": "Competitive inhibitors increase Km, since more substrate is needed to compete."
+  },
+  {
+   "id": "q0010",
+   "topic": "enz",
+   "question": "In noncompetitive inhibition:",
+   "options": [
+    "Km increases",
+    "Vmax decreases",
+    "Both increase",
+    "Both remain unchanged"
+   ],
+   "answer": 1,
+   "explanation": "Noncompetitive inhibitors reduce Vmax but do not affect Km."
+  },
+  {
+   "id": "q0011",
+   "topic": "enz",
+   "question": "Uncompetitive inhibition is characterized by:",
+   "options": [
+    "Km decreases, Vmax decreases",
+    "Km increases, Vmax constant",
+    "Km increases, Vmax decreases",
+    "Km constant, Vmax decreases"
+   ],
+   "answer": 0,
+   "explanation": "Uncompetitive inhibitors lower both Km and Vmax proportionally."
+  },
+  {
+   "id": "q0012",
+   "topic": "enz",
+   "question": "Suicide inhibitors are best described as:",
+   "options": [
+    "Reversible inhibitors",
+    "Bind active site weakly",
+    "Irreversible, enzyme-activated inhibitors",
+    "Competitive inhibitors"
+   ],
+   "answer": 2,
+   "explanation": "Suicide inhibitors bind irreversibly after the enzyme attempts to catalyze them."
+  },
+  {
+   "id": "q0013",
+   "topic": "enz",
+   "question": "Which enzyme shows sigmoidal kinetics?",
+   "options": [
+    "Hexokinase",
+    "Isozyme LDH-1",
+    "Phosphofructokinase-1 (PFK-1)",
+    "Pepsin"
+   ],
+   "answer": 2,
+   "explanation": "Allosteric enzymes like PFK-1 show cooperative, sigmoidal curves."
+  },
+  {
+   "id": "q0014",
+   "topic": "enz",
+   "question": "Allosteric enzymes typically have:",
+   "options": [
+    "Single subunit",
+    "Michaelis–Menten kinetics",
+    "Sigmoidal velocity curves",
+    "Non-cooperative binding"
+   ],
+   "answer": 2,
+   "explanation": "Allosteric enzymes show sigmoidal kinetics due to cooperativity."
+  },
+  {
+   "id": "q0015",
+   "topic": "enz",
+   "question": "A Lineweaver–Burk plot of a competitive inhibitor shows:",
+   "options": [
+    "Slope increases, y-intercept same",
+    "Y-intercept increases, slope same",
+    "Both intercepts change",
+    "Parallel lines"
+   ],
+   "answer": 0,
+   "explanation": "Competitive inhibition increases slope but keeps y-intercept constant."
+  },
+  {
+   "id": "q0016",
+   "topic": "enz",
+   "question": "Which isoenzyme predominates in cardiac muscle?",
+   "options": [
+    "LDH-5",
+    "LDH-4",
+    "LDH-3",
+    "LDH-1"
+   ],
+   "answer": 3,
+   "explanation": "LDH-1 is abundant in heart muscle; LDH-1 > LDH-2 ratio suggests MI."
+  },
+  {
+   "id": "q0017",
+   "topic": "enz",
+   "question": "Which creatine kinase isoenzyme rises after myocardial infarction?",
+   "options": [
+    "CK-MB",
+    "CK-BB",
+    "Macro-CK",
+    "Mitochondrial CK only"
+   ],
+   "answer": 0,
+   "explanation": "CK-MB rises within 4 to 6 hours. Troponin is now the preferred marker."
+  },
+  {
+   "id": "q0018",
+   "topic": "enz",
+   "question": "A high ALP level with normal GGT suggests:",
+   "options": [
+    "Alcoholic liver disease",
+    "Bone disease",
+    "Obstructive jaundice",
+    "Pancreatitis"
+   ],
+   "answer": 1,
+   "explanation": "ALP↑ with normal GGT suggests bone origin."
+  },
+  {
+   "id": "q0019",
+   "topic": "enz",
+   "question": "Which enzyme rises within hours in acute pancreatitis?",
+   "options": [
+    "ALP",
+    "LDH",
+    "ALT",
+    "Amylase"
+   ],
+   "answer": 3,
+   "explanation": "Serum amylase rises sharply. Lipase is more specific and stays raised longer."
+  },
+  {
+   "id": "q0020",
+   "topic": "enz",
+   "question": "Which ion activates phosphorylase kinase in contracting muscle?",
+   "options": [
+    "Zn²⁺",
+    "Fe²⁺",
+    "Cl⁻",
+    "Ca²⁺"
+   ],
+   "answer": 3,
+   "explanation": "Ca²⁺ binds the calmodulin subunit of phosphorylase kinase, which then activates glycogen phosphorylase."
+  },
+  {
+   "id": "q0021",
+   "topic": "enz",
+   "question": "Which enzyme is activated by AMP during low-energy states?",
+   "options": [
+    "Hexokinase",
+    "Glucose-6-phosphate dehydrogenase",
+    "Phosphofructokinase-1",
+    "Pyruvate kinase"
+   ],
+   "answer": 2,
+   "explanation": "AMP strongly activates PFK-1."
+  },
+  {
+   "id": "q0022",
+   "topic": "enz",
+   "question": "Isoenzymes differ in:",
+   "options": [
+    "Kcat only",
+    "Amino acid sequence only",
+    "Isoelectric point, kinetics, tissue distribution",
+    "Function only"
+   ],
+   "answer": 2,
+   "explanation": "Isoenzymes vary in kinetics and structure but catalyze the same reaction."
+  },
+  {
+   "id": "q0023",
+   "topic": "enz",
+   "question": "Which enzyme deficiency leads to severe combined immunodeficiency (SCID)?",
+   "options": [
+    "Adenylate cyclase",
+    "Adenosine deaminase",
+    "Pyruvate dehydrogenase",
+    "Hexokinase"
+   ],
+   "answer": 1,
+   "explanation": "ADA deficiency causes toxic dATP buildup → SCID."
+  },
+  {
+   "id": "q0024",
+   "topic": "enz",
+   "question": "Zero-order kinetics occur when:",
+   "options": [
+    "[S] ≪ Km",
+    "[S] ≫ Km",
+    "Enzyme is inhibited",
+    "Kcat is zero"
+   ],
+   "answer": 1,
+   "explanation": "At high substrate, enzymes are saturated → zero-order kinetics."
+  },
+  {
+   "id": "q0025",
+   "topic": "enz",
+   "question": "A decrease in Vmax with unchanged Km indicates:",
+   "options": [
+    "Competitive inhibition",
+    "Allosteric activation",
+    "Noncompetitive inhibition",
+    "Uncompetitive inhibition"
+   ],
+   "answer": 2,
+   "explanation": "Noncompetitive inhibition reduces Vmax."
+  },
+  {
+   "id": "q0026",
+   "topic": "enz",
+   "question": "Which is the main control enzyme of glycolysis, inhibited by ATP?",
+   "options": [
+    "Phosphoglucose isomerase",
+    "Phosphofructokinase-1",
+    "Aldolase",
+    "Enolase"
+   ],
+   "answer": 1,
+   "explanation": "ATP binds an allosteric site on PFK-1 and lowers its affinity for fructose 6-phosphate."
+  },
+  {
+   "id": "q0027",
+   "topic": "enz",
+   "question": "In the M-M equation, which assumption must hold?",
+   "options": [
+    "ES complex never forms",
+    "[S] ≪ Km",
+    "Steady-state [ES] is constant",
+    "Enzymes have multiple sites"
+   ],
+   "answer": 2,
+   "explanation": "Steady-state assumption is key."
+  },
+  {
+   "id": "q0028",
+   "topic": "enz",
+   "question": "Which enzyme catalyzes the rate-limiting step in cholesterol synthesis?",
+   "options": [
+    "Squalene synthase",
+    "HMG-CoA reductase",
+    "Lecithin acyltransferase",
+    "Carnitine acyltransferase-I"
+   ],
+   "answer": 1,
+   "explanation": "HMG-CoA reductase is rate-limiting."
+  },
+  {
+   "id": "q0029",
+   "topic": "enz",
+   "question": "Allosteric inhibitors typically shift the curve:",
+   "options": [
+    "Right (less active)",
+    "Left (more active)",
+    "Downward only",
+    "Upward only"
+   ],
+   "answer": 0,
+   "explanation": "Inhibitors reduce affinity → right shift."
+  },
+  {
+   "id": "q0030",
+   "topic": "enz",
+   "question": "Transition-state analogs bind:",
+   "options": [
+    "More weakly than substrate",
+    "Only non-covalently",
+    "More tightly than substrate",
+    "Only to apoenzyme"
+   ],
+   "answer": 2,
+   "explanation": "T.S. analogs bind active sites tightly."
+  },
+  {
+   "id": "q0031",
+   "topic": "enz",
+   "question": "What happens to Km in competitive inhibition?",
+   "options": [
+    "Increases",
+    "Decreases",
+    "No change",
+    "Becomes zero"
+   ],
+   "answer": 0,
+   "explanation": "Competitive inhibitors raise Km."
+  },
+  {
+   "id": "q0032",
+   "topic": "enz",
+   "question": "Which enzyme shows the highest specificity?",
+   "options": [
+    "Trypsin",
+    "Chymotrypsin",
+    "Lysozyme",
+    "DNA polymerase"
+   ],
+   "answer": 3,
+   "explanation": "DNA polymerase is highly template-specific."
+  },
+  {
+   "id": "q0033",
+   "topic": "enz",
+   "question": "Zymogens are activated by:",
+   "options": [
+    "Allosteric effectors",
+    "Proteolytic cleavage",
+    "Phosphorylation",
+    "Feedback inhibition"
+   ],
+   "answer": 1,
+   "explanation": "Zymogens are inactive precursors activated by cleavage."
+  },
+  {
+   "id": "q0034",
+   "topic": "enz",
+   "question": "Km equals Kd under which condition?",
+   "options": [
+    "High Vmax",
+    "When k2 ≪ k-1",
+    "When kcat is large",
+    "When inhibitors are present"
+   ],
+   "answer": 1,
+   "explanation": "If conversion to product is slow, Km ≈ Kd."
+  },
+  {
+   "id": "q0035",
+   "topic": "enz",
+   "question": "Which enzyme follows Ping-Pong kinetics?",
+   "options": [
+    "Hexokinase",
+    "Transaminases",
+    "PFK-1",
+    "LDH"
+   ],
+   "answer": 1,
+   "explanation": "Transaminases follow Ping-Pong (double-displacement)."
+  },
+  {
+   "id": "q0036",
+   "topic": "enz",
+   "question": "A sigmoidal curve suggests:",
+   "options": [
+    "Cooperativity",
+    "Competitive inhibition",
+    "Reaction at equilibrium",
+    "Lack of regulation"
+   ],
+   "answer": 0,
+   "explanation": "Sigmoidal curves reflect cooperative binding."
+  },
+  {
+   "id": "q0037",
+   "topic": "enz",
+   "question": "The measured turnover number of an enzyme can change with:",
+   "options": [
+    "Temperature",
+    "pH",
+    "Ionic strength",
+    "All of the above"
+   ],
+   "answer": 3,
+   "explanation": "Kcat is measured under stated conditions. Changing any of these can change it."
+  },
+  {
+   "id": "q0038",
+   "topic": "enz",
+   "question": "A higher Kcat/Km means:",
+   "options": [
+    "Lower efficiency",
+    "Higher efficiency",
+    "More inhibition",
+    "Lower Vmax"
+   ],
+   "answer": 1,
+   "explanation": "Kcat/Km indicates catalytic efficiency."
+  },
+  {
+   "id": "q0039",
+   "topic": "enz",
+   "question": "Which enzyme converts pyruvate → lactate?",
+   "options": [
+    "PDH",
+    "Transaminase",
+    "Lactate dehydrogenase",
+    "Citrate synthase"
+   ],
+   "answer": 2,
+   "explanation": "LDH catalyzes this reaction."
+  },
+  {
+   "id": "q0040",
+   "topic": "enz",
+   "question": "Which marker rises LATEST after myocardial infarction?",
+   "options": [
+    "CK-MB",
+    "Myoglobin",
+    "Troponin-T",
+    "LDH-1"
+   ],
+   "answer": 3,
+   "explanation": "LDH-1 peaks the latest (3 days)."
+  },
+  {
+   "id": "q0041",
+   "topic": "enz",
+   "question": "Which enzyme is typically raised in obstructive jaundice?",
+   "options": [
+    "Amylase",
+    "Alkaline phosphatase",
+    "Creatine kinase",
+    "Pepsin"
+   ],
+   "answer": 1,
+   "explanation": "ALP rises markedly in cholestasis. GGT rises with it."
+  },
+  {
+   "id": "q0042",
+   "topic": "enz",
+   "question": "Which enzyme is a classic example of inhibition by excess substrate?",
+   "options": [
+    "Pepsin",
+    "Lysozyme",
+    "Acetylcholinesterase",
+    "Carbonic anhydrase"
+   ],
+   "answer": 2,
+   "explanation": "At high acetylcholine levels a second substrate molecule binds and slows the enzyme, so its activity curve is bell-shaped."
+  },
+  {
+   "id": "q0043",
+   "topic": "enz",
+   "question": "The molecular activity of an enzyme is:",
+   "options": [
+    "Kcat",
+    "Vmax/Km",
+    "Vmax",
+    "Specificity constant"
+   ],
+   "answer": 0,
+   "explanation": "Kcat defines molecular activity."
+  },
+  {
+   "id": "q0044",
+   "topic": "enz",
+   "question": "A sigmoidal M-M plot indicates:",
+   "options": [
+    "Non-M-M behavior",
+    "Competitive inhibition",
+    "Zero-order kinetics",
+    "Second-order kinetics"
+   ],
+   "answer": 0,
+   "explanation": "Sigmoidal curve ≠ classical M-M kinetics."
+  },
+  {
+   "id": "q0045",
+   "topic": "enz",
+   "question": "Enzyme induction generally:",
+   "options": [
+    "Decreases Vmax",
+    "Increases enzyme amount",
+    "Decreases Km",
+    "Acts immediately"
+   ],
+   "answer": 1,
+   "explanation": "More enzyme → higher Vmax."
+  },
+  {
+   "id": "q0046",
+   "topic": "enz",
+   "question": "Allosteric enzymes usually have:",
+   "options": [
+    "Active and regulatory sites",
+    "Only active sites",
+    "Only one subunit",
+    "No inhibitors"
+   ],
+   "answer": 0,
+   "explanation": "Separate regulatory sites."
+  },
+  {
+   "id": "q0047",
+   "topic": "enz",
+   "question": "Feedback inhibition often targets:",
+   "options": [
+    "First committed step",
+    "Last step",
+    "Rapid equilibrium steps",
+    "Nonspecific enzymes"
+   ],
+   "answer": 0,
+   "explanation": "The first committed step is usually inhibited."
+  },
+  {
+   "id": "q0048",
+   "topic": "enz",
+   "question": "A non-protein enzyme component required for activity is:",
+   "options": [
+    "Prosthetic group",
+    "Holoenzyme",
+    "Apoprotein",
+    "Zymogen"
+   ],
+   "answer": 0,
+   "explanation": "Prosthetic groups assist enzymatic action."
+  },
+  {
+   "id": "q0049",
+   "topic": "enz",
+   "question": "Holoenzyme is:",
+   "options": [
+    "Inactive enzyme",
+    "Active enzyme with cofactor",
+    "Enzyme lacking cofactor",
+    "Multimeric enzyme"
+   ],
+   "answer": 1,
+   "explanation": "Holoenzyme = apoenzyme + cofactor."
+  },
+  {
+   "id": "q0050",
+   "topic": "enz",
+   "question": "Which vitamin-derived cofactor is used by dehydrogenases?",
+   "options": [
+    "Biotin",
+    "Niacin",
+    "Ascorbate",
+    "Retinol"
+   ],
+   "answer": 1,
+   "explanation": "Niacin → NAD⁺/NADP⁺."
+  },
+  {
+   "id": "q0051",
+   "topic": "enz",
+   "question": "Biotin functions as a carrier of:",
+   "options": [
+    "Methyl groups",
+    "CO₂",
+    "Acyl chains",
+    "Electrons"
+   ],
+   "answer": 1,
+   "explanation": "Biotin carries CO₂ in carboxylation reactions."
+  },
+  {
+   "id": "q0052",
+   "topic": "enz",
+   "question": "Which kinetic plot best linearizes M-M data?",
+   "options": [
+    "Hanes-Woolf",
+    "Arrhenius plot",
+    "Scatchard plot",
+    "Eadie–Hofstee only"
+   ],
+   "answer": 0,
+   "explanation": "Hanes–Woolf is widely used."
+  },
+  {
+   "id": "q0053",
+   "topic": "enz",
+   "question": "Which glycolytic enzyme is inactivated by phosphorylation in the liver?",
+   "options": [
+    "Enolase",
+    "Pyruvate kinase",
+    "Aldolase",
+    "Triose phosphate isomerase"
+   ],
+   "answer": 1,
+   "explanation": "Glucagon, acting through protein kinase A, switches off liver pyruvate kinase."
+  },
+  {
+   "id": "q0054",
+   "topic": "enz",
+   "question": "Which enzyme increases in liver damage?",
+   "options": [
+    "AST/ALT",
+    "LDH-1",
+    "Amylase",
+    "Acetylcholinesterase"
+   ],
+   "answer": 0,
+   "explanation": "AST/ALT rise in hepatic injury."
+  },
+  {
+   "id": "q0055",
+   "topic": "enz",
+   "question": "A sigmoidal curve is converted to hyperbolic by:",
+   "options": [
+    "Removing allosteric sites",
+    "Competitive inhibitor",
+    "Reducing substrate",
+    "Heating enzyme"
+   ],
+   "answer": 0,
+   "explanation": "Removing regulation restores M-M behavior."
+  },
+  {
+   "id": "q0056",
+   "topic": "enz",
+   "question": "Which alkaline phosphatase isoenzyme is the most heat-stable?",
+   "options": [
+    "Bone",
+    "Liver",
+    "Placental",
+    "Intestinal"
+   ],
+   "answer": 2,
+   "explanation": "Placental ALP survives heating at 65 °C. Bone ALP is the most heat-labile."
+  },
+  {
+   "id": "q0057",
+   "topic": "enz",
+   "question": "Which enzyme is a marker of prostate cancer?",
+   "options": [
+    "PSA",
+    "ALP",
+    "GGT",
+    "LDH"
+   ],
+   "answer": 0,
+   "explanation": "PSA is a prostate-specific protease."
+  },
+  {
+   "id": "q0058",
+   "topic": "enz",
+   "question": "Thiamine deficiency affects which enzyme?",
+   "options": [
+    "Pyruvate dehydrogenase",
+    "PFK-1",
+    "Hexokinase",
+    "Glucokinase"
+   ],
+   "answer": 0,
+   "explanation": "PDH needs TPP (thiamine)."
+  },
+  {
+   "id": "q0059",
+   "topic": "enz",
+   "question": "Which enzyme needs FAD?",
+   "options": [
+    "Transaminase",
+    "PDH E3 component",
+    "PEP carboxykinase",
+    "Aconitase"
+   ],
+   "answer": 1,
+   "explanation": "E3 uses FAD."
+  },
+  {
+   "id": "q0060",
+   "topic": "enz",
+   "question": "Which isoenzyme predominates in liver?",
+   "options": [
+    "LDH-5",
+    "LDH-2",
+    "LDH-3",
+    "LDH-1"
+   ],
+   "answer": 0,
+   "explanation": "LDH-5 is found in liver and skeletal muscle."
+  },
+  {
+   "id": "q0061",
+   "topic": "enz",
+   "question": "Which increases Vmax?",
+   "options": [
+    "More enzyme",
+    "Competitive inhibitor",
+    "Noncompetitive inhibitor",
+    "High Km"
+   ],
+   "answer": 0,
+   "explanation": "More enzyme → higher Vmax."
+  },
+  {
+   "id": "q0062",
+   "topic": "enz",
+   "question": "Which decreases Km?",
+   "options": [
+    "Allosteric activator",
+    "Competitive inhibitor",
+    "Heat",
+    "High pH"
+   ],
+   "answer": 0,
+   "explanation": "Activators increase affinity → low Km."
+  },
+  {
+   "id": "q0063",
+   "topic": "enz",
+   "question": "Transition-state analogs are good:",
+   "options": [
+    "Irreversible inhibitors",
+    "Competitive inhibitors",
+    "Allosteric activators",
+    "Noncompetitive inhibitors"
+   ],
+   "answer": 1,
+   "explanation": "They compete by mimicking T.S."
+  },
+  {
+   "id": "q0064",
+   "topic": "enz",
+   "question": "Which enzyme follows an ordered sequential mechanism, with NADH binding first?",
+   "options": [
+    "Lactate dehydrogenase",
+    "Lysozyme",
+    "Aspartate aminotransferase",
+    "Chymotrypsin"
+   ],
+   "answer": 0,
+   "explanation": "NADH binds before pyruvate, and lactate leaves before NAD⁺. Aminotransferases follow a ping-pong mechanism."
+  },
+  {
+   "id": "q0065",
+   "topic": "enz",
+   "question": "Noncompetitive inhibition:",
+   "options": [
+    "Changes Km",
+    "Does not change Km",
+    "Decreases Km",
+    "Increases Km"
+   ],
+   "answer": 1,
+   "explanation": "Km unchanged."
+  },
+  {
+   "id": "q0066",
+   "topic": "enz",
+   "question": "Zero-order kinetics occur when:",
+   "options": [
+    "Enzyme saturated",
+    "Substrate low",
+    "Enzyme inhibited",
+    "Temperature low"
+   ],
+   "answer": 0,
+   "explanation": "Saturated enzyme."
+  },
+  {
+   "id": "q0067",
+   "topic": "enz",
+   "question": "Which enzyme is elevated in muscle injury?",
+   "options": [
+    "CK-MM",
+    "LDH-1",
+    "GGT",
+    "Amylase"
+   ],
+   "answer": 0,
+   "explanation": "CK-MM increases in skeletal muscle damage."
+  },
+  {
+   "id": "q0068",
+   "topic": "enz",
+   "question": "Which enzyme requires PLP?",
+   "options": [
+    "ATP synthase",
+    "Transaminases",
+    "Citrate synthase",
+    "Aldolase"
+   ],
+   "answer": 1,
+   "explanation": "Transaminases use pyridoxal phosphate."
+  },
+  {
+   "id": "q0069",
+   "topic": "enz",
+   "question": "Isoenzymes of LDH differ in:",
+   "options": [
+    "Active-site geometry",
+    "Amino acid sequence",
+    "Kcat only",
+    "Substrate only"
+   ],
+   "answer": 1,
+   "explanation": "They differ in sequence and charge."
+  },
+  {
+   "id": "q0070",
+   "topic": "enz",
+   "question": "Phosphorylation typically:",
+   "options": [
+    "Always activates",
+    "Always inhibits",
+    "May activate or inhibit",
+    "Has no effect"
+   ],
+   "answer": 2,
+   "explanation": "Depends on enzyme."
+  },
+  {
+   "id": "q0071",
+   "topic": "enz",
+   "question": "Which enzyme is diagnostic for cholestasis?",
+   "options": [
+    "GGT",
+    "LDH",
+    "AST",
+    "LDH-3"
+   ],
+   "answer": 0,
+   "explanation": "GGT increases in biliary obstruction."
+  },
+  {
+   "id": "q0072",
+   "topic": "enz",
+   "question": "Which enzyme complex produces NADH from pyruvate?",
+   "options": [
+    "ATP synthase",
+    "Pyruvate dehydrogenase",
+    "PEPCK",
+    "G6PD"
+   ],
+   "answer": 1,
+   "explanation": "PDH converts pyruvate → acetyl-CoA + NADH."
+  },
+  {
+   "id": "q0073",
+   "topic": "enz",
+   "question": "Enzyme regulation by covalent modification includes:",
+   "options": [
+    "Methylation only",
+    "Phosphorylation & adenylation",
+    "Oxidation only",
+    "Carbamylation only"
+   ],
+   "answer": 1,
+   "explanation": "Common covalent modifications."
+  },
+  {
+   "id": "q0074",
+   "topic": "enz",
+   "question": "Which apparent value rises in competitive inhibition while Vmax stays the same?",
+   "options": [
+    "Turnover number",
+    "Enzyme concentration",
+    "Km",
+    "Kcat"
+   ],
+   "answer": 2,
+   "explanation": "More substrate is needed to reach half of Vmax."
+  },
+  {
+   "id": "q0075",
+   "topic": "enz",
+   "question": "Which enzyme deficiency results in hemolytic anemia due to oxidative stress?",
+   "options": [
+    "LDH",
+    "G6PD",
+    "CPK",
+    "PDH"
+   ],
+   "answer": 1,
+   "explanation": "G6PD deficiency impairs NADPH."
+  },
+  {
+   "id": "q0076",
+   "topic": "enz",
+   "question": "Which enzyme is involved in detoxifying ROS?",
+   "options": [
+    "Superoxide dismutase",
+    "LDH",
+    "Hexokinase",
+    "Transaminase"
+   ],
+   "answer": 0,
+   "explanation": "SOD converts superoxide to peroxide."
+  },
+  {
+   "id": "q0077",
+   "topic": "enz",
+   "question": "Allosteric enzymes often have:",
+   "options": [
+    "Quaternary structure",
+    "Single active site",
+    "Only one subunit",
+    "Low molecular weight"
+   ],
+   "answer": 0,
+   "explanation": "Common for regulation."
+  },
+  {
+   "id": "q0078",
+   "topic": "enz",
+   "question": "Which enzyme hydrolyzes cAMP?",
+   "options": [
+    "Phosphodiesterase",
+    "Kinase",
+    "Phosphatase",
+    "Adenylate cyclase"
+   ],
+   "answer": 0,
+   "explanation": "PDE degrades cAMP."
+  },
+  {
+   "id": "q0079",
+   "topic": "enz",
+   "question": "What is the primary function of kinases?",
+   "options": [
+    "Remove phosphate",
+    "Add phosphate to substrates",
+    "Hydrolyze ATP",
+    "Bind DNA"
+   ],
+   "answer": 1,
+   "explanation": "Kinases phosphorylate substrates."
+  },
+  {
+   "id": "q0080",
+   "topic": "enz",
+   "question": "Which enzyme has a zinc ion bound at its active site?",
+   "options": [
+    "Lactate dehydrogenase",
+    "Glycogen phosphorylase",
+    "Hexokinase",
+    "Carbonic anhydrase"
+   ],
+   "answer": 3,
+   "explanation": "The zinc activates water to attack CO₂. Hexokinase uses Mg²⁺ bound to ATP."
+  },
+  {
+   "id": "q0081",
+   "topic": "enz",
+   "question": "Covalent inhibitors are usually:",
+   "options": [
+    "Reversible",
+    "Irreversible",
+    "Allosteric",
+    "Uncompetitive"
+   ],
+   "answer": 1,
+   "explanation": "Form permanent bonds."
+  },
+  {
+   "id": "q0082",
+   "topic": "enz",
+   "question": "What parameter describes enzyme–substrate affinity?",
+   "options": [
+    "Kcat",
+    "Vmax",
+    "Km",
+    "Kcat/Km"
+   ],
+   "answer": 2,
+   "explanation": "Km relates to affinity."
+  },
+  {
+   "id": "q0083",
+   "topic": "enz",
+   "question": "Allosteric activators typically:",
+   "options": [
+    "Shift left",
+    "Shift right",
+    "Increase Km",
+    "Decrease Vmax"
+   ],
+   "answer": 0,
+   "explanation": "Left shift → higher affinity."
+  },
+  {
+   "id": "q0084",
+   "topic": "enz",
+   "question": "Which enzyme marker is associated with alcohol abuse?",
+   "options": [
+    "GGT",
+    "CK-MB",
+    "LDH",
+    "ALP"
+   ],
+   "answer": 0,
+   "explanation": "GGT increases in chronic alcohol intake."
+  },
+  {
+   "id": "q0085",
+   "topic": "enz",
+   "question": "Which enzyme catalyzes rate-limiting step of glycolysis?",
+   "options": [
+    "PFK-1",
+    "Hexokinase",
+    "Pyruvate kinase",
+    "LDH"
+   ],
+   "answer": 0,
+   "explanation": "PFK-1 is rate-limiting."
+  },
+  {
+   "id": "q0086",
+   "topic": "enz",
+   "question": "Enzymes increase reaction rate by:",
+   "options": [
+    "Lowering activation energy",
+    "Increasing product stability",
+    "Raising free energy",
+    "Increasing Km"
+   ],
+   "answer": 0,
+   "explanation": "They reduce activation energy."
+  },
+  {
+   "id": "q0087",
+   "topic": "enz",
+   "question": "What is the effect of a competitive inhibitor on \\( V_{max} \\) and \\( K_m \\)?",
+   "options": [
+    "\\( V_{max} \\) decreases, \\( K_m \\) increases",
+    "\\( V_{max} \\) stays constant, \\( K_m \\) increases",
+    "\\( V_{max} \\) decreases, \\( K_m \\) stays constant",
+    "Both \\( V_{max} \\) and \\( K_m \\) decrease"
+   ],
+   "answer": 1,
+   "explanation": "Competitive inhibitors bind to the active site, increasing the apparent \\( K_m \\) but \\( V_{max} \\) remains unchanged because high substrate concentration can overcome the inhibition."
+  },
+  {
+   "id": "q0088",
+   "topic": "aa",
+   "question": "Which amino acid has an R-group with a pKa close to physiological pH (~6.0) allowing it to act as a buffer?",
+   "options": [
+    "Lysine",
+    "Glutamate",
+    "Histidine",
+    "Arginine"
+   ],
+   "answer": 2,
+   "explanation": "Histidine contains an imidazole ring with a pKa near 6.0, making it the only amino acid capable of significant buffering at physiological pH."
+  },
+  {
+   "id": "q0089",
+   "topic": "enz",
+   "question": "In a Lineweaver-Burk plot what does the y-intercept represent?",
+   "options": [
+    "\\( -1/K_m \\)",
+    "\\( 1/V_{max} \\)",
+    "\\( K_m/V_{max} \\)",
+    "\\( V_{max} \\)"
+   ],
+   "answer": 1,
+   "explanation": "The Lineweaver-Burk equation is \\( \\frac{1}{V} = \\frac{K_m}{V_{max}[S]} + \\frac{1}{V_{max}} \\). The y-intercept occurs when \\( 1/[S] = 0 \\), which equals \\( 1/V_{max} \\)."
+  },
+  {
+   "id": "q0090",
+   "topic": "prot",
+   "question": "Which non-covalent interaction primarily stabilizes the secondary structure (alpha-helices and beta-sheets) of proteins?",
+   "options": [
+    "Disulfide bridges",
+    "Hydrogen bonds",
+    "Ionic interactions",
+    "Hydrophobic effects"
+   ],
+   "answer": 1,
+   "explanation": "Secondary structures are stabilized by hydrogen bonds between the backbone carbonyl oxygen and the amide hydrogen."
+  },
+  {
+   "id": "q0091",
+   "topic": "bioen",
+   "question": "What is the standard free energy change (\\( \\Delta G^{\\circ'} \\)) for the hydrolysis of ATP to ADP + Pi?",
+   "options": [
+    "\\( -30.5 \\text{ kJ/mol} \\)",
+    "\\( +30.5 \\text{ kJ/mol} \\)",
+    "\\( -14.2 \\text{ kJ/mol} \\)",
+    "\\( -50.0 \\text{ kJ/mol} \\)"
+   ],
+   "answer": 0,
+   "explanation": "The hydrolysis of the phosphoanhydride bond in ATP is highly exergonic, releasing approximately \\( 30.5 \\text{ kJ/mol} \\) of energy."
+  },
+  {
+   "id": "q0092",
+   "topic": "carb",
+   "question": "Which enzyme is the rate-limiting step of Glycolysis?",
+   "options": [
+    "Hexokinase",
+    "Pyruvate Kinase",
+    "Phosphofructokinase-1 (PFK-1)",
+    "Enolase"
+   ],
+   "answer": 2,
+   "explanation": "PFK-1 catalyzes the committed step of glycolysis (Fructose-6-P to Fructose-1,6-bisP) and is the primary control point."
+  },
+  {
+   "id": "q0093",
+   "topic": "mol",
+   "question": "In DNA which base pair is held together by 3 hydrogen bonds making it harder to denature?",
+   "options": [
+    "Adenine-Thymine (A-T)",
+    "Guanine-Cytosine (G-C)",
+    "Adenine-Uracil (A-U)",
+    "Thymine-Cytosine (T-C)"
+   ],
+   "answer": 1,
+   "explanation": "G-C pairs have 3 hydrogen bonds, whereas A-T pairs only have 2. High G-C content increases the melting temperature (\\( T_m \\)) of DNA."
+  },
+  {
+   "id": "b0001",
+   "topic": "water",
+   "question": "Which property lets water dissolve salts so well?",
+   "options": [
+    "Its linear shape",
+    "Its lack of polarity",
+    "Its high dielectric constant",
+    "Its low heat capacity"
+   ],
+   "answer": 2,
+   "explanation": "A high dielectric constant weakens the attraction between oppositely charged ions, so they separate and become hydrated."
+  },
+  {
+   "id": "b0002",
+   "topic": "water",
+   "question": "What is the pH of a solution with [H⁺] = 1 × 10⁻³ M?",
+   "options": [
+    "11",
+    "0.001",
+    "3",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "pH = −log₁₀[H⁺] = −log₁₀(10⁻³) = 3."
+  },
+  {
+   "id": "b0003",
+   "topic": "water",
+   "question": "A weak acid buffers best when the pH is:",
+   "options": [
+    "Exactly 7 whatever the acid",
+    "At least 3 units above its pKa",
+    "At least 3 units below its pKa",
+    "Close to its pKa"
+   ],
+   "answer": 3,
+   "explanation": "Near the pKa both the acid and its conjugate base are plentiful. The useful range is about pKa ± 1."
+  },
+  {
+   "id": "b0004",
+   "topic": "water",
+   "question": "When pH equals pKa, what fraction of a weak monoprotic acid is ionized?",
+   "options": [
+    "100%",
+    "50%",
+    "90%",
+    "10%"
+   ],
+   "answer": 1,
+   "explanation": "At pH = pKa the Henderson–Hasselbalch ratio [A⁻]/[HA] is 1."
+  },
+  {
+   "id": "b0005",
+   "topic": "water",
+   "question": "A buffer has pKa 4.76 and an [A⁻]/[HA] ratio of 10. What is its pH?",
+   "options": [
+    "4.76",
+    "5.76",
+    "3.76",
+    "14.76"
+   ],
+   "answer": 1,
+   "explanation": "pH = pKa + log₁₀(10) = 4.76 + 1 = 5.76."
+  },
+  {
+   "id": "b0006",
+   "topic": "water",
+   "question": "Which is the main buffer system of blood plasma?",
+   "options": [
+    "Citrate and citric acid",
+    "Bicarbonate and carbonic acid",
+    "Acetate and acetic acid",
+    "Tris and Tris-HCl"
+   ],
+   "answer": 1,
+   "explanation": "It works well far from its pKa because the lungs control CO₂ and the kidneys control bicarbonate."
+  },
+  {
+   "id": "b0007",
+   "topic": "water",
+   "question": "Which buffer system is especially important inside cells, with a pKa near 6.9?",
+   "options": [
+    "Borate",
+    "Phosphate (H₂PO₄⁻/HPO₄²⁻)",
+    "Carbonate (HCO₃⁻/CO₃²⁻)",
+    "Acetate"
+   ],
+   "answer": 1,
+   "explanation": "The second pKa of phosphate is close to 6.9 and phosphate is abundant inside cells."
+  },
+  {
+   "id": "b0008",
+   "topic": "water",
+   "question": "What mainly drives the hydrophobic effect?",
+   "options": [
+    "Covalent bonds with water",
+    "The gain in entropy of released water",
+    "Strong bonds between nonpolar molecules",
+    "Repulsion between water molecules"
+   ],
+   "answer": 1,
+   "explanation": "Ordered water around nonpolar surfaces is released when those surfaces cluster, which raises the entropy of water."
+  },
+  {
+   "id": "b0009",
+   "topic": "water",
+   "question": "How many hydrogen bonds can one water molecule form at most?",
+   "options": [
+    "6",
+    "1",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "It donates two through its hydrogens and accepts two through the lone pairs on oxygen."
+  },
+  {
+   "id": "b0010",
+   "topic": "water",
+   "question": "Red blood cells placed in a hypotonic solution will:",
+   "options": [
+    "Swell and may burst",
+    "Lose all their potassium first, then shrink",
+    "Shrink",
+    "Stay the same size"
+   ],
+   "answer": 0,
+   "explanation": "Water moves by osmosis toward the higher solute concentration inside the cell."
+  },
+  {
+   "id": "b0011",
+   "topic": "aa",
+   "question": "Which amino acid has no chiral α-carbon?",
+   "options": [
+    "Serine",
+    "Alanine",
+    "Glycine",
+    "Proline"
+   ],
+   "answer": 2,
+   "explanation": "Its side chain is a hydrogen, so the α-carbon carries two identical groups."
+  },
+  {
+   "id": "b0012",
+   "topic": "aa",
+   "question": "Which amino acid contains an imidazole ring?",
+   "options": [
+    "Tryptophan",
+    "Histidine",
+    "Proline",
+    "Phenylalanine"
+   ],
+   "answer": 1,
+   "explanation": "The imidazole side chain has a pKa near 6, so it can gain or lose a proton near neutral pH."
+  },
+  {
+   "id": "b0013",
+   "topic": "aa",
+   "question": "Which amino acid has a secondary amine locked in a ring?",
+   "options": [
+    "Tryptophan",
+    "Glutamine",
+    "Lysine",
+    "Proline"
+   ],
+   "answer": 3,
+   "explanation": "The side chain of proline bonds back to the α-nitrogen, which restricts the backbone."
+  },
+  {
+   "id": "b0014",
+   "topic": "aa",
+   "question": "Which amino acid contributes most to protein absorbance at 280 nm, per residue?",
+   "options": [
+    "Tyrosine",
+    "Tryptophan",
+    "Phenylalanine",
+    "Histidine"
+   ],
+   "answer": 1,
+   "explanation": "Tryptophan absorbs about four times as strongly as tyrosine. Phenylalanine absorbs weakly, near 257 nm."
+  },
+  {
+   "id": "b0015",
+   "topic": "aa",
+   "question": "Which bond do two cysteine side chains form on oxidation?",
+   "options": [
+    "A disulfide bond",
+    "A thioester bond",
+    "A peptide bond",
+    "A hydrogen bond"
+   ],
+   "answer": 0,
+   "explanation": "Two thiol groups lose hydrogen and join as –S–S–, giving cystine."
+  },
+  {
+   "id": "b0016",
+   "topic": "aa",
+   "question": "At its isoelectric point, an amino acid:",
+   "options": [
+    "Has a net positive charge",
+    "Is most soluble",
+    "Carries no charges at all",
+    "Has no net charge"
+   ],
+   "answer": 3,
+   "explanation": "The positive and negative charges balance, so it does not move in an electric field."
+  },
+  {
+   "id": "b0017",
+   "topic": "aa",
+   "question": "Glycine has pKa values of 2.34 and 9.60. What is its pI?",
+   "options": [
+    "7.00",
+    "5.97",
+    "9.60",
+    "2.34"
+   ],
+   "answer": 1,
+   "explanation": "For an amino acid with no ionizable side chain, pI is the average of the two pKa values."
+  },
+  {
+   "id": "b0018",
+   "topic": "aa",
+   "question": "Which amino acid is ketogenic only?",
+   "options": [
+    "Glutamate",
+    "Alanine",
+    "Isoleucine",
+    "Leucine"
+   ],
+   "answer": 3,
+   "explanation": "Leucine and lysine are the two exclusively ketogenic amino acids. Isoleucine is both ketogenic and glucogenic."
+  },
+  {
+   "id": "b0019",
+   "topic": "aa",
+   "question": "Which amino acid is essential in the human diet?",
+   "options": [
+    "Threonine",
+    "Alanine",
+    "Serine",
+    "Aspartate"
+   ],
+   "answer": 0,
+   "explanation": "Humans cannot make threonine. Alanine, aspartate and serine come from metabolic intermediates."
+  },
+  {
+   "id": "b0020",
+   "topic": "aa",
+   "question": "Glutathione is a tripeptide of:",
+   "options": [
+    "Aspartate, cysteine and alanine",
+    "Glutamate, cysteine and glycine",
+    "Glutamine, cysteine and glycine",
+    "Glutamate, serine and glycine"
+   ],
+   "answer": 1,
+   "explanation": "It is γ-glutamyl-cysteinyl-glycine. The first bond uses the side-chain carboxyl of glutamate."
+  },
+  {
+   "id": "b0021",
+   "topic": "prot",
+   "question": "How many residues are there per turn of an α-helix?",
+   "options": [
+    "10",
+    "3.6",
+    "2.0",
+    "5.4"
+   ],
+   "answer": 1,
+   "explanation": "There are 3.6 residues per turn, with a pitch of 5.4 Å."
+  },
+  {
+   "id": "b0022",
+   "topic": "prot",
+   "question": "In an α-helix, the C=O of residue n hydrogen bonds with the N–H of residue:",
+   "options": [
+    "n + 1",
+    "n + 2",
+    "n + 4",
+    "n + 7"
+   ],
+   "answer": 2,
+   "explanation": "This repeating i to i + 4 pattern holds the helix together."
+  },
+  {
+   "id": "b0023",
+   "topic": "prot",
+   "question": "Which amino acid is most disruptive in the middle of an α-helix?",
+   "options": [
+    "Proline",
+    "Alanine",
+    "Glutamate",
+    "Leucine"
+   ],
+   "answer": 0,
+   "explanation": "Proline has no N–H to donate and its ring clashes with the helix backbone."
+  },
+  {
+   "id": "b0024",
+   "topic": "prot",
+   "question": "Why is the peptide bond planar?",
+   "options": [
+    "It has partial double-bond character",
+    "It rotates freely",
+    "It is a disulfide",
+    "It is an ionic bond"
+   ],
+   "answer": 0,
+   "explanation": "Resonance between C=O and C–N prevents free rotation around the C–N bond."
+  },
+  {
+   "id": "b0025",
+   "topic": "prot",
+   "question": "A Ramachandran plot shows:",
+   "options": [
+    "Substrate concentration against velocity",
+    "Melting temperature against pH",
+    "Protein mass against charge",
+    "Allowed φ and ψ backbone angles"
+   ],
+   "answer": 3,
+   "explanation": "Steric clashes allow only certain combinations of φ and ψ."
+  },
+  {
+   "id": "b0026",
+   "topic": "prot",
+   "question": "What did Anfinsen's ribonuclease A experiment show?",
+   "options": [
+    "All proteins need chaperones to fold",
+    "Denaturation always breaks peptide bonds",
+    "The amino acid sequence determines the native fold",
+    "Disulfide bonds form at random in the native state"
+   ],
+   "answer": 2,
+   "explanation": "Denatured ribonuclease refolded and regained activity on its own once urea and reducing agent were removed."
+  },
+  {
+   "id": "b0027",
+   "topic": "prot",
+   "question": "Which level of structure describes the arrangement of several polypeptide subunits?",
+   "options": [
+    "Quaternary",
+    "Tertiary",
+    "Secondary",
+    "Primary"
+   ],
+   "answer": 0,
+   "explanation": "Tertiary structure describes one folded chain. Quaternary structure describes how chains assemble."
+  },
+  {
+   "id": "b0028",
+   "topic": "prot",
+   "question": "What does β-mercaptoethanol do to proteins?",
+   "options": [
+    "Breaks peptide bonds",
+    "Adds phosphate groups",
+    "Reduces disulfide bonds",
+    "Crosslinks lysines"
+   ],
+   "answer": 2,
+   "explanation": "It is a reducing agent that turns –S–S– back into two –SH groups."
+  },
+  {
+   "id": "b0029",
+   "topic": "prot",
+   "question": "What do chaperonins such as GroEL/GroES do?",
+   "options": [
+    "Make peptide bonds",
+    "Break down misfolded proteins into amino acids",
+    "Add ubiquitin to proteins",
+    "Give proteins an isolated chamber to fold in, using ATP"
+   ],
+   "answer": 3,
+   "explanation": "The chamber prevents aggregation while the protein folds."
+  },
+  {
+   "id": "b0030",
+   "topic": "prot",
+   "question": "Prion diseases involve a change of the prion protein toward:",
+   "options": [
+    "A different amino acid sequence in every case",
+    "More α-helix",
+    "A fully unfolded coil",
+    "More β-sheet"
+   ],
+   "answer": 3,
+   "explanation": "PrPᶜ is rich in α-helix. The disease form PrPˢᶜ is rich in β-sheet and aggregates."
+  },
+  {
+   "id": "b0031",
+   "topic": "hb",
+   "question": "Which shape is the oxygen-binding curve of hemoglobin?",
+   "options": [
+    "Sigmoidal",
+    "Bell-shaped",
+    "Hyperbolic",
+    "Linear"
+   ],
+   "answer": 0,
+   "explanation": "Binding is cooperative. Myoglobin, with one site, gives a hyperbolic curve."
+  },
+  {
+   "id": "b0032",
+   "topic": "hb",
+   "question": "2,3-Bisphosphoglycerate lowers the oxygen affinity of hemoglobin by:",
+   "options": [
+    "Displacing oxygen from the iron",
+    "Oxidizing the heme iron",
+    "Stabilizing the T state",
+    "Stabilizing the R state"
+   ],
+   "answer": 2,
+   "explanation": "It binds in the central cavity between the β chains of deoxyhemoglobin."
+  },
+  {
+   "id": "b0033",
+   "topic": "hb",
+   "question": "The Bohr effect describes how oxygen affinity falls when:",
+   "options": [
+    "Temperature falls",
+    "pH falls and CO₂ rises",
+    "pH rises and CO₂ falls",
+    "2,3-BPG falls"
+   ],
+   "answer": 1,
+   "explanation": "This helps hemoglobin release oxygen in active tissues."
+  },
+  {
+   "id": "b0034",
+   "topic": "hb",
+   "question": "Which mutation causes sickle cell disease?",
+   "options": [
+    "Deletion of the whole β chain",
+    "Glu to Val at position 6 of the β chain",
+    "Glu to Lys at position 6 of the α chain",
+    "Val to Glu at position 6 of the β chain"
+   ],
+   "answer": 1,
+   "explanation": "The valine creates a sticky hydrophobic patch, so deoxygenated HbS polymerizes."
+  },
+  {
+   "id": "b0035",
+   "topic": "hb",
+   "question": "Which iron state in heme binds oxygen reversibly?",
+   "options": [
+    "Fe³⁺",
+    "Fe⁴⁺",
+    "Fe²⁺",
+    "Fe⁰"
+   ],
+   "answer": 2,
+   "explanation": "Methemoglobin contains Fe³⁺ and cannot bind O₂."
+  },
+  {
+   "id": "b0036",
+   "topic": "hb",
+   "question": "Why does fetal hemoglobin bind oxygen more tightly than adult hemoglobin in red cells?",
+   "options": [
+    "It has no α chains",
+    "It binds 2,3-BPG weakly",
+    "It contains six hemes",
+    "It carries Fe³⁺"
+   ],
+   "answer": 1,
+   "explanation": "HbF is α₂γ₂. The γ chain lacks a positive charge (His143 is Ser) that helps bind 2,3-BPG."
+  },
+  {
+   "id": "b0037",
+   "topic": "hb",
+   "question": "Carbon monoxide is toxic mainly because it:",
+   "options": [
+    "Raises 2,3-BPG",
+    "Removes heme from hemoglobin",
+    "Breaks down globin chains",
+    "Binds heme iron far more tightly than oxygen"
+   ],
+   "answer": 3,
+   "explanation": "It blocks oxygen sites and also shifts the curve to the left, so the remaining oxygen is released poorly."
+  },
+  {
+   "id": "b0038",
+   "topic": "hb",
+   "question": "Which residue bonds directly to the heme iron in hemoglobin?",
+   "options": [
+    "A cysteine",
+    "The proximal histidine",
+    "A lysine",
+    "The distal histidine"
+   ],
+   "answer": 1,
+   "explanation": "The proximal histidine (F8) takes the fifth coordination position. The distal histidine (E7) sits near bound O₂."
+  },
+  {
+   "id": "b0039",
+   "topic": "hb",
+   "question": "β-Thalassemia results from:",
+   "options": [
+    "Reduced or absent β-globin synthesis",
+    "Reduced α-globin synthesis",
+    "A lack of heme synthesis",
+    "A single Glu to Val change"
+   ],
+   "answer": 0,
+   "explanation": "Excess α chains precipitate and damage red cell precursors."
+  },
+  {
+   "id": "b0040",
+   "topic": "hb",
+   "question": "HbA1c forms when glucose reacts with:",
+   "options": [
+    "The N-terminal valine of the β chain",
+    "The proximal histidine",
+    "The heme iron",
+    "A cysteine of the α chain"
+   ],
+   "answer": 0,
+   "explanation": "This slow, non-enzymatic reaction reflects average blood glucose over about 2 to 3 months."
+  },
+  {
+   "id": "b0041",
+   "topic": "sugar",
+   "question": "Glucose and galactose are epimers at which carbon?",
+   "options": [
+    "C3",
+    "C4",
+    "C2",
+    "C6"
+   ],
+   "answer": 1,
+   "explanation": "Glucose and mannose differ at C2."
+  },
+  {
+   "id": "b0042",
+   "topic": "sugar",
+   "question": "Which disaccharide is a non-reducing sugar?",
+   "options": [
+    "Maltose",
+    "Cellobiose",
+    "Lactose",
+    "Sucrose"
+   ],
+   "answer": 3,
+   "explanation": "Both anomeric carbons of sucrose are tied up in its α1→β2 bond."
+  },
+  {
+   "id": "b0043",
+   "topic": "sugar",
+   "question": "Which bond links glucose units in cellulose?",
+   "options": [
+    "α(1→6)",
+    "β(1→4)",
+    "α(1→4)",
+    "β(1→3)"
+   ],
+   "answer": 1,
+   "explanation": "Human enzymes cannot cut the β(1→4) bonds of cellulose."
+  },
+  {
+   "id": "b0044",
+   "topic": "sugar",
+   "question": "Which bond creates branches in glycogen?",
+   "options": [
+    "β(1→6)",
+    "β(1→4)",
+    "α(1→4)",
+    "α(1→6)"
+   ],
+   "answer": 3,
+   "explanation": "The chains are α(1→4). Branches start with α(1→6)."
+  },
+  {
+   "id": "b0045",
+   "topic": "sugar",
+   "question": "Lactose is made of:",
+   "options": [
+    "Galactose and fructose",
+    "Glucose and fructose",
+    "Galactose and glucose",
+    "Two glucose units"
+   ],
+   "answer": 2,
+   "explanation": "They are joined by a β(1→4) bond."
+  },
+  {
+   "id": "b0046",
+   "topic": "sugar",
+   "question": "Chitin is a polymer of:",
+   "options": [
+    "N-Acetylmuramic acid",
+    "Glucuronic acid",
+    "Glucose",
+    "N-Acetylglucosamine"
+   ],
+   "answer": 3,
+   "explanation": "Its units are joined by β(1→4) bonds in arthropod shells and fungal cell walls."
+  },
+  {
+   "id": "b0047",
+   "topic": "sugar",
+   "question": "α-D-Glucose and β-D-glucose are:",
+   "options": [
+    "Anomers",
+    "Structural isomers with different formulas",
+    "Enantiomers",
+    "C2 epimers"
+   ],
+   "answer": 0,
+   "explanation": "They differ only at the anomeric carbon, C1."
+  },
+  {
+   "id": "b0048",
+   "topic": "sugar",
+   "question": "Which of these is a ketohexose?",
+   "options": [
+    "Galactose",
+    "Fructose",
+    "Glucose",
+    "Ribose"
+   ],
+   "answer": 1,
+   "explanation": "Fructose has its carbonyl at C2. The others are aldoses."
+  },
+  {
+   "id": "b0049",
+   "topic": "sugar",
+   "question": "Which glycosaminoglycan is not sulfated and not attached to a core protein?",
+   "options": [
+    "Keratan sulfate",
+    "Chondroitin sulfate",
+    "Heparin",
+    "Hyaluronic acid"
+   ],
+   "answer": 3,
+   "explanation": "It is a very long free chain that lubricates joints and fills tissue space."
+  },
+  {
+   "id": "b0050",
+   "topic": "sugar",
+   "question": "What does iodine bind to give a deep blue color?",
+   "options": [
+    "Amylose helices",
+    "Cellulose fibers",
+    "Glycoproteins",
+    "Sucrose"
+   ],
+   "answer": 0,
+   "explanation": "Iodine sits inside the helix that amylose forms."
+  },
+  {
+   "id": "b0051",
+   "topic": "bioen",
+   "question": "A reaction can proceed spontaneously under given conditions when:",
+   "options": [
+    "ΔG is negative",
+    "ΔG°′ is positive",
+    "ΔG is positive",
+    "ΔS is zero"
+   ],
+   "answer": 0,
+   "explanation": "ΔG depends on actual concentrations. ΔG°′ refers only to standard conditions."
+  },
+  {
+   "id": "b0052",
+   "topic": "bioen",
+   "question": "At equilibrium, ΔG is:",
+   "options": [
+    "Zero",
+    "At its maximum",
+    "Equal to ΔG°′",
+    "Always negative"
+   ],
+   "answer": 0,
+   "explanation": "No further net change can do work at equilibrium."
+  },
+  {
+   "id": "b0053",
+   "topic": "bioen",
+   "question": "What does an enzyme change?",
+   "options": [
+    "The equilibrium constant",
+    "The activation energy",
+    "The overall ΔG",
+    "The energy of the products"
+   ],
+   "answer": 1,
+   "explanation": "Enzymes speed the forward and reverse reactions equally."
+  },
+  {
+   "id": "b0054",
+   "topic": "bioen",
+   "question": "Which equation links standard free energy to the equilibrium constant?",
+   "options": [
+    "ΔG°′ = −RT ln K′eq",
+    "ΔG°′ = −nF/RT",
+    "ΔG°′ = RT ln K′eq",
+    "ΔG°′ = K′eq/RT"
+   ],
+   "answer": 0,
+   "explanation": "A large K′eq gives a negative ΔG°′."
+  },
+  {
+   "id": "b0055",
+   "topic": "bioen",
+   "question": "Which compound has a more negative ΔG°′ of hydrolysis than ATP?",
+   "options": [
+    "AMP",
+    "Phosphoenolpyruvate",
+    "Glycerol 3-phosphate",
+    "Glucose 6-phosphate"
+   ],
+   "answer": 1,
+   "explanation": "PEP is near −62 kJ/mol against about −30.5 kJ/mol for ATP, so it can phosphorylate ADP."
+  },
+  {
+   "id": "b0056",
+   "topic": "bioen",
+   "question": "Which molecule buffers ATP levels in muscle during the first seconds of effort?",
+   "options": [
+    "Phosphocreatine",
+    "Lactate",
+    "Triacylglycerol",
+    "Glycogen"
+   ],
+   "answer": 0,
+   "explanation": "Creatine kinase transfers its phosphate to ADP."
+  },
+  {
+   "id": "b0057",
+   "topic": "bioen",
+   "question": "A cell runs a reaction with positive ΔG°′ by:",
+   "options": [
+    "Adding more enzyme",
+    "Coupling it to a favorable reaction",
+    "Removing the substrate",
+    "Raising the activation energy"
+   ],
+   "answer": 1,
+   "explanation": "ATP hydrolysis is a common partner. Keeping the product concentration low also helps."
+  },
+  {
+   "id": "b0058",
+   "topic": "bioen",
+   "question": "Standard biochemical conditions (ΔG°′) use which pH?",
+   "options": [
+    "7.4",
+    "0",
+    "7.0",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "This makes the values relevant to cells. The chemical standard state has pH 0."
+  },
+  {
+   "id": "b0059",
+   "topic": "bioen",
+   "question": "Which reaction does adenylate kinase catalyze?",
+   "options": [
+    "2 ADP ⇌ ATP + AMP",
+    "ATP ⇌ cAMP + PPi",
+    "AMP + Pi ⇌ ADP",
+    "ADP + Pi ⇌ ATP"
+   ],
+   "answer": 0,
+   "explanation": "It recovers ATP from ADP, and the AMP formed signals low energy."
+  },
+  {
+   "id": "b0060",
+   "topic": "bioen",
+   "question": "Electrons flow spontaneously from a carrier with:",
+   "options": [
+    "Higher reduction potential to one with lower",
+    "Higher mass to one with lower mass",
+    "More protons to one with fewer",
+    "Lower reduction potential to one with higher"
+   ],
+   "answer": 3,
+   "explanation": "ΔG°′ = −nFΔE°′, so a positive ΔE°′ is favorable."
+  },
+  {
+   "id": "b0061",
+   "topic": "carb",
+   "question": "What is the net ATP yield of glycolysis per glucose?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Four ATP are made and two are spent. Two NADH are also formed."
+  },
+  {
+   "id": "b0062",
+   "topic": "carb",
+   "question": "Which enzyme traps glucose inside liver cells at high glucose levels?",
+   "options": [
+    "Aldolase B",
+    "Glucokinase",
+    "Glucose-6-phosphatase",
+    "Hexokinase I"
+   ],
+   "answer": 1,
+   "explanation": "It has a high Km for glucose and is not inhibited by glucose 6-phosphate."
+  },
+  {
+   "id": "b0063",
+   "topic": "carb",
+   "question": "What is the strongest allosteric activator of PFK-1 in the liver?",
+   "options": [
+    "ATP",
+    "Fructose 1,6-bisphosphate",
+    "Citrate",
+    "Fructose 2,6-bisphosphate"
+   ],
+   "answer": 3,
+   "explanation": "Its level rises with insulin and falls with glucagon."
+  },
+  {
+   "id": "b0064",
+   "topic": "carb",
+   "question": "Which enzyme reaction makes the NADH of glycolysis?",
+   "options": [
+    "Enolase",
+    "Phosphoglycerate kinase",
+    "Glyceraldehyde-3-phosphate dehydrogenase",
+    "Pyruvate kinase"
+   ],
+   "answer": 2,
+   "explanation": "It oxidizes glyceraldehyde 3-phosphate to 1,3-bisphosphoglycerate."
+  },
+  {
+   "id": "b0065",
+   "topic": "carb",
+   "question": "Why must anaerobic muscle turn pyruvate into lactate?",
+   "options": [
+    "To make acetyl-CoA",
+    "To remove CO₂",
+    "To make extra ATP",
+    "To regenerate NAD⁺"
+   ],
+   "answer": 3,
+   "explanation": "Without NAD⁺ the glyceraldehyde-3-phosphate dehydrogenase step stops."
+  },
+  {
+   "id": "b0066",
+   "topic": "carb",
+   "question": "Which enzyme is unique to gluconeogenesis?",
+   "options": [
+    "Phosphofructokinase-1",
+    "Aldolase",
+    "Fructose-1,6-bisphosphatase",
+    "Phosphoglycerate kinase"
+   ],
+   "answer": 2,
+   "explanation": "It bypasses the irreversible PFK-1 step."
+  },
+  {
+   "id": "b0067",
+   "topic": "carb",
+   "question": "Which cofactor does pyruvate carboxylase need?",
+   "options": [
+    "Biotin",
+    "PLP",
+    "Thiamine pyrophosphate",
+    "FAD"
+   ],
+   "answer": 0,
+   "explanation": "Biotin carries CO₂. Acetyl-CoA is the required activator."
+  },
+  {
+   "id": "b0068",
+   "topic": "carb",
+   "question": "Which organ releases free glucose from its glycogen into the blood?",
+   "options": [
+    "Skeletal muscle",
+    "Liver",
+    "Heart",
+    "Brain"
+   ],
+   "answer": 1,
+   "explanation": "Muscle lacks glucose-6-phosphatase, so it keeps its glucose 6-phosphate."
+  },
+  {
+   "id": "b0069",
+   "topic": "carb",
+   "question": "What does the oxidative phase of the pentose phosphate pathway produce?",
+   "options": [
+    "FADH₂ and pyruvate",
+    "ATP and lactate",
+    "NADPH and ribulose 5-phosphate",
+    "NADH and ATP"
+   ],
+   "answer": 2,
+   "explanation": "NADPH supports biosynthesis and keeps glutathione reduced."
+  },
+  {
+   "id": "b0070",
+   "topic": "carb",
+   "question": "Which enzyme is missing in von Gierke disease?",
+   "options": [
+    "Lysosomal α-glucosidase",
+    "Debranching enzyme",
+    "Muscle phosphorylase",
+    "Glucose-6-phosphatase"
+   ],
+   "answer": 3,
+   "explanation": "Patients have severe fasting hypoglycemia and a large liver full of glycogen."
+  },
+  {
+   "id": "b0071",
+   "topic": "tca",
+   "question": "How many CO₂ are released when one acetyl-CoA passes through the cycle?",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Isocitrate dehydrogenase and α-ketoglutarate dehydrogenase each release one."
+  },
+  {
+   "id": "b0072",
+   "topic": "tca",
+   "question": "Which enzyme of the cycle is part of the inner mitochondrial membrane?",
+   "options": [
+    "Malate dehydrogenase",
+    "Citrate synthase",
+    "Succinate dehydrogenase",
+    "Fumarase"
+   ],
+   "answer": 2,
+   "explanation": "It is also Complex II of the electron transport chain."
+  },
+  {
+   "id": "b0073",
+   "topic": "tca",
+   "question": "What are the direct products of one turn of the cycle?",
+   "options": [
+    "4 NADH, 1 ATP",
+    "2 NADH, 2 FADH₂, 2 ATP",
+    "1 NADH, 3 FADH₂, 1 ATP",
+    "3 NADH, 1 FADH₂, 1 GTP or ATP"
+   ],
+   "answer": 3,
+   "explanation": "The GTP or ATP comes from the succinyl-CoA synthetase step."
+  },
+  {
+   "id": "b0074",
+   "topic": "tca",
+   "question": "Which set of cofactors does pyruvate dehydrogenase use?",
+   "options": [
+    "Folate, lipoate, PLP, CoA, NAD⁺",
+    "TPP, lipoate, CoA, FAD, NAD⁺",
+    "PLP, biotin, FAD, NAD⁺, B12",
+    "TPP, biotin, FMN, NADP⁺, CoA"
+   ],
+   "answer": 1,
+   "explanation": "α-Ketoglutarate dehydrogenase uses the same five."
+  },
+  {
+   "id": "b0075",
+   "topic": "tca",
+   "question": "What is the product of the pyruvate dehydrogenase reaction?",
+   "options": [
+    "Acetyl-CoA, CO₂ and NADH",
+    "Lactate and NAD⁺",
+    "Oxaloacetate and ADP",
+    "Acetyl-CoA, CO₂ and FADH₂"
+   ],
+   "answer": 0,
+   "explanation": "The reaction is irreversible, so animals cannot turn acetyl-CoA into net glucose."
+  },
+  {
+   "id": "b0076",
+   "topic": "tca",
+   "question": "How does pyruvate dehydrogenase kinase affect the complex?",
+   "options": [
+    "It activates it by phosphorylation",
+    "It activates it by removing phosphate",
+    "It inactivates it by phosphorylation",
+    "It breaks it down"
+   ],
+   "answer": 2,
+   "explanation": "High acetyl-CoA, NADH and ATP stimulate the kinase."
+  },
+  {
+   "id": "b0077",
+   "topic": "tca",
+   "question": "Which intermediate of the cycle is a direct precursor of heme?",
+   "options": [
+    "Succinyl-CoA",
+    "Citrate",
+    "Malate",
+    "Fumarate"
+   ],
+   "answer": 0,
+   "explanation": "It joins with glycine to form δ-aminolevulinate."
+  },
+  {
+   "id": "b0078",
+   "topic": "tca",
+   "question": "Malonate inhibits succinate dehydrogenase as a:",
+   "options": [
+    "Allosteric activator",
+    "Uncompetitive inhibitor",
+    "Competitive inhibitor",
+    "Suicide inhibitor"
+   ],
+   "answer": 2,
+   "explanation": "Malonate resembles succinate but cannot be oxidized."
+  },
+  {
+   "id": "b0079",
+   "topic": "tca",
+   "question": "What does an anaplerotic reaction do?",
+   "options": [
+    "Removes cycle intermediates for biosynthesis",
+    "Refills cycle intermediates",
+    "Oxidizes NADH",
+    "Uncouples ATP synthesis"
+   ],
+   "answer": 1,
+   "explanation": "Pyruvate carboxylase, which makes oxaloacetate, is the main example in animals."
+  },
+  {
+   "id": "b0080",
+   "topic": "tca",
+   "question": "Which cycle lets plants and bacteria make net sugar from acetyl-CoA?",
+   "options": [
+    "The urea cycle",
+    "The Cori cycle",
+    "The glyoxylate cycle",
+    "The Q cycle"
+   ],
+   "answer": 2,
+   "explanation": "Isocitrate lyase and malate synthase bypass the two CO₂-releasing steps."
+  },
+  {
+   "id": "b0081",
+   "topic": "etc",
+   "question": "Which complex does not pump protons?",
+   "options": [
+    "Complex II",
+    "Complex III",
+    "Complex IV",
+    "Complex I"
+   ],
+   "answer": 0,
+   "explanation": "Electrons from succinate enter at Complex II and pass to ubiquinone without proton pumping."
+  },
+  {
+   "id": "b0082",
+   "topic": "etc",
+   "question": "What is the final electron acceptor of the chain in human mitochondria?",
+   "options": [
+    "Cytochrome c",
+    "Oxygen",
+    "NAD⁺",
+    "Water"
+   ],
+   "answer": 1,
+   "explanation": "Complex IV reduces O₂ to water."
+  },
+  {
+   "id": "b0083",
+   "topic": "etc",
+   "question": "Which mobile carrier moves electrons from Complex III to Complex IV?",
+   "options": [
+    "Cytochrome c",
+    "FMN",
+    "Ubiquinone",
+    "NADH"
+   ],
+   "answer": 0,
+   "explanation": "It is a small, water-soluble protein in the intermembrane space."
+  },
+  {
+   "id": "b0084",
+   "topic": "etc",
+   "question": "What drives ATP synthase?",
+   "options": [
+    "Phosphate from glycolysis",
+    "Protons flowing back into the matrix",
+    "Direct transfer of electrons to ADP",
+    "Sodium flowing out of the matrix"
+   ],
+   "answer": 1,
+   "explanation": "This is Mitchell's chemiosmotic mechanism."
+  },
+  {
+   "id": "b0085",
+   "topic": "etc",
+   "question": "About how many ATP are made per NADH oxidized in mitochondria, by current estimates?",
+   "options": [
+    "2.5",
+    "1",
+    "10",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "The estimate for FADH₂ is about 1.5. Older books use 3 and 2."
+  },
+  {
+   "id": "b0086",
+   "topic": "etc",
+   "question": "What does 2,4-dinitrophenol do?",
+   "options": [
+    "Carries protons across the inner membrane",
+    "Blocks Complex IV",
+    "Blocks Complex I",
+    "Plugs the proton channel of ATP synthase"
+   ],
+   "answer": 0,
+   "explanation": "It uncouples oxidation from ATP synthesis, so the energy is lost as heat."
+  },
+  {
+   "id": "b0087",
+   "topic": "etc",
+   "question": "Which inhibitor blocks the proton channel of ATP synthase?",
+   "options": [
+    "Cyanide",
+    "Antimycin A",
+    "Rotenone",
+    "Oligomycin"
+   ],
+   "answer": 3,
+   "explanation": "It binds the F₀ part of the enzyme."
+  },
+  {
+   "id": "b0088",
+   "topic": "etc",
+   "question": "Thermogenin (UCP1) produces heat in:",
+   "options": [
+    "Red blood cells",
+    "Brown fat",
+    "White fat",
+    "Cartilage"
+   ],
+   "answer": 1,
+   "explanation": "It lets protons return to the matrix without making ATP."
+  },
+  {
+   "id": "b0089",
+   "topic": "etc",
+   "question": "Which shuttle moves cytosolic NADH electrons to matrix NAD⁺?",
+   "options": [
+    "Glycerol 3-phosphate shuttle",
+    "Carnitine shuttle",
+    "Malate–aspartate shuttle",
+    "Citrate shuttle"
+   ],
+   "answer": 2,
+   "explanation": "The glycerol 3-phosphate shuttle passes electrons to FAD, then ubiquinone."
+  },
+  {
+   "id": "b0090",
+   "topic": "etc",
+   "question": "In the binding change mechanism, energy from proton flow is needed mainly to:",
+   "options": [
+    "Bind oxygen",
+    "Split ATP",
+    "Release tightly bound ATP",
+    "Reduce NAD⁺"
+   ],
+   "answer": 2,
+   "explanation": "Rotation of the γ subunit cycles each β subunit through open, loose and tight states."
+  },
+  {
+   "id": "b0091",
+   "topic": "lipst",
+   "question": "Which fatty acid is essential in the human diet?",
+   "options": [
+    "Oleic acid",
+    "Palmitic acid",
+    "Stearic acid",
+    "Linoleic acid"
+   ],
+   "answer": 3,
+   "explanation": "Humans cannot place double bonds beyond C9, so linoleic and α-linolenic acids must come from food."
+  },
+  {
+   "id": "b0092",
+   "topic": "lipst",
+   "question": "How does a cis double bond affect a fatty acid?",
+   "options": [
+    "It removes its carboxyl group",
+    "It makes it water soluble",
+    "It raises the melting point",
+    "It lowers the melting point"
+   ],
+   "answer": 3,
+   "explanation": "The bend stops tight packing."
+  },
+  {
+   "id": "b0093",
+   "topic": "lipst",
+   "question": "Which lipid is most abundant in most animal cell membranes?",
+   "options": [
+    "Triacylglycerol",
+    "Phosphatidylcholine",
+    "Cholesteryl ester",
+    "Cardiolipin"
+   ],
+   "answer": 1,
+   "explanation": "It is found mainly in the outer leaflet of the plasma membrane."
+  },
+  {
+   "id": "b0094",
+   "topic": "lipst",
+   "question": "Cardiolipin is characteristic of the:",
+   "options": [
+    "Inner mitochondrial membrane",
+    "Lysosomal lumen",
+    "Red cell cytoplasm",
+    "Nuclear envelope"
+   ],
+   "answer": 0,
+   "explanation": "It supports the respiratory complexes."
+  },
+  {
+   "id": "b0095",
+   "topic": "lipst",
+   "question": "Which phospholipid on the outer surface marks a cell for removal during apoptosis?",
+   "options": [
+    "Phosphatidylserine",
+    "Phosphatidylinositol",
+    "Sphingomyelin",
+    "Phosphatidylcholine"
+   ],
+   "answer": 0,
+   "explanation": "It normally stays on the inner leaflet. Macrophages recognize it when exposed."
+  },
+  {
+   "id": "b0096",
+   "topic": "lipst",
+   "question": "What does cholesterol do to membranes at body temperature?",
+   "options": [
+    "Reduces fluidity by restricting lipid movement",
+    "Breaks the bilayer",
+    "Makes them fully permeable to ions",
+    "Turns them into micelles"
+   ],
+   "answer": 0,
+   "explanation": "At low temperature it has the opposite effect and prevents tight packing."
+  },
+  {
+   "id": "b0097",
+   "topic": "lipst",
+   "question": "What is the backbone of sphingolipids?",
+   "options": [
+    "Glycerol",
+    "Cholesterol",
+    "Inositol",
+    "Sphingosine"
+   ],
+   "answer": 3,
+   "explanation": "Sphingosine with a fatty acid is called ceramide."
+  },
+  {
+   "id": "b0098",
+   "topic": "lipst",
+   "question": "Which transport moves Na⁺ and K⁺ against their gradients using ATP?",
+   "options": [
+    "Na⁺/K⁺-ATPase",
+    "Porin",
+    "GLUT1",
+    "Aquaporin"
+   ],
+   "answer": 0,
+   "explanation": "It exports 3 Na⁺ and imports 2 K⁺ for each ATP."
+  },
+  {
+   "id": "b0099",
+   "topic": "lipst",
+   "question": "Glucose enters red blood cells by:",
+   "options": [
+    "Primary active transport",
+    "Facilitated diffusion through GLUT1",
+    "Cotransport with sodium",
+    "Simple diffusion through lipid"
+   ],
+   "answer": 1,
+   "explanation": "GLUT1 moves glucose down its gradient and uses no ATP."
+  },
+  {
+   "id": "b0100",
+   "topic": "lipst",
+   "question": "Which enzyme moves phospholipids from the outer to the inner leaflet using ATP?",
+   "options": [
+    "Flippase",
+    "Lipase",
+    "Scramblase",
+    "Ligase"
+   ],
+   "answer": 0,
+   "explanation": "Scramblases move lipids both ways without ATP."
+  },
+  {
+   "id": "b0101",
+   "topic": "lip",
+   "question": "Where does β-oxidation of long-chain fatty acids mainly take place?",
+   "options": [
+    "Nucleus",
+    "Golgi",
+    "Mitochondrial matrix",
+    "Cytosol"
+   ],
+   "answer": 2,
+   "explanation": "Very long chains are first shortened in peroxisomes."
+  },
+  {
+   "id": "b0102",
+   "topic": "lip",
+   "question": "Which molecule carries long-chain acyl groups into mitochondria?",
+   "options": [
+    "Carnitine",
+    "Citrate",
+    "Acyl carrier protein",
+    "Albumin"
+   ],
+   "answer": 0,
+   "explanation": "Carnitine acyltransferase I on the outer membrane is the control point."
+  },
+  {
+   "id": "b0103",
+   "topic": "lip",
+   "question": "Which compound inhibits carnitine acyltransferase I?",
+   "options": [
+    "Acetoacetate",
+    "Glucagon",
+    "Palmitoyl-CoA",
+    "Malonyl-CoA"
+   ],
+   "answer": 3,
+   "explanation": "This stops new fatty acids from being oxidized while they are being made."
+  },
+  {
+   "id": "b0104",
+   "topic": "lip",
+   "question": "What is the committed step of fatty acid synthesis?",
+   "options": [
+    "Malonyl-CoA to citrate",
+    "Pyruvate to acetyl-CoA",
+    "Acetyl-CoA to HMG-CoA",
+    "Acetyl-CoA to malonyl-CoA"
+   ],
+   "answer": 3,
+   "explanation": "Acetyl-CoA carboxylase catalyzes it, with biotin and ATP."
+  },
+  {
+   "id": "b0105",
+   "topic": "lip",
+   "question": "How many acetyl-CoA come from complete β-oxidation of palmitate (C16)?",
+   "options": [
+    "8",
+    "16",
+    "7",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "Seven rounds of cleavage give 8 acetyl-CoA, 7 NADH and 7 FADH₂."
+  },
+  {
+   "id": "b0106",
+   "topic": "lip",
+   "question": "Which reducing agent does fatty acid synthase use?",
+   "options": [
+    "NADH",
+    "NADPH",
+    "FADH₂",
+    "FMNH₂"
+   ],
+   "answer": 1,
+   "explanation": "Much of it comes from the pentose phosphate pathway."
+  },
+  {
+   "id": "b0107",
+   "topic": "lip",
+   "question": "Which organ makes ketone bodies but cannot use them?",
+   "options": [
+    "Kidney",
+    "Liver",
+    "Brain",
+    "Heart"
+   ],
+   "answer": 1,
+   "explanation": "Liver lacks succinyl-CoA:3-ketoacid CoA transferase (thiophorase)."
+  },
+  {
+   "id": "b0108",
+   "topic": "lip",
+   "question": "Statins lower cholesterol by inhibiting:",
+   "options": [
+    "Squalene epoxidase",
+    "HMG-CoA lyase",
+    "HMG-CoA reductase",
+    "Lipoprotein lipase"
+   ],
+   "answer": 2,
+   "explanation": "Liver cells respond by making more LDL receptors."
+  },
+  {
+   "id": "b0109",
+   "topic": "lip",
+   "question": "Which lipoprotein carries dietary triacylglycerol from the intestine?",
+   "options": [
+    "Chylomicrons",
+    "VLDL",
+    "HDL",
+    "LDL"
+   ],
+   "answer": 0,
+   "explanation": "They carry apoB-48 and enter the lymph first."
+  },
+  {
+   "id": "b0110",
+   "topic": "lip",
+   "question": "Familial hypercholesterolemia is most often caused by defects in the:",
+   "options": [
+    "Lipoprotein lipase gene",
+    "Carnitine transporter",
+    "LDL receptor",
+    "Insulin receptor"
+   ],
+   "answer": 2,
+   "explanation": "LDL is cleared slowly, so its blood level is very high."
+  },
+  {
+   "id": "b0111",
+   "topic": "nitro",
+   "question": "Which cofactor do aminotransferases need?",
+   "options": [
+    "Pyridoxal phosphate",
+    "Biotin",
+    "Thiamine pyrophosphate",
+    "FAD"
+   ],
+   "answer": 0,
+   "explanation": "PLP carries the amino group during transfer."
+  },
+  {
+   "id": "b0112",
+   "topic": "nitro",
+   "question": "Which enzyme releases free ammonia from glutamate?",
+   "options": [
+    "Glutamine synthetase",
+    "Glutamate dehydrogenase",
+    "Arginase",
+    "Aspartate aminotransferase"
+   ],
+   "answer": 1,
+   "explanation": "It makes α-ketoglutarate and NH₄⁺ in mitochondria."
+  },
+  {
+   "id": "b0113",
+   "topic": "nitro",
+   "question": "What is the rate-limiting enzyme of the urea cycle?",
+   "options": [
+    "Arginase",
+    "Carbamoyl phosphate synthetase I",
+    "Argininosuccinate lyase",
+    "Fumarase"
+   ],
+   "answer": 1,
+   "explanation": "It needs N-acetylglutamate as an activator."
+  },
+  {
+   "id": "b0114",
+   "topic": "nitro",
+   "question": "The two nitrogens of urea come directly from:",
+   "options": [
+    "Glutamine and glycine",
+    "Alanine and lysine",
+    "Two molecules of glutamine",
+    "Ammonia and aspartate"
+   ],
+   "answer": 3,
+   "explanation": "Aspartate enters at the argininosuccinate synthetase step."
+  },
+  {
+   "id": "b0115",
+   "topic": "nitro",
+   "question": "Which urea cycle disorder is X-linked?",
+   "options": [
+    "Arginase deficiency",
+    "Argininosuccinic aciduria",
+    "Ornithine transcarbamylase deficiency",
+    "Citrullinemia type I"
+   ],
+   "answer": 2,
+   "explanation": "It raises blood ammonia and urinary orotic acid."
+  },
+  {
+   "id": "b0116",
+   "topic": "nitro",
+   "question": "Classic phenylketonuria results from a lack of:",
+   "options": [
+    "Tyrosine aminotransferase",
+    "Homogentisate oxidase",
+    "Tyrosinase",
+    "Phenylalanine hydroxylase"
+   ],
+   "answer": 3,
+   "explanation": "Phenylalanine builds up and tyrosine becomes essential in the diet."
+  },
+  {
+   "id": "b0117",
+   "topic": "nitro",
+   "question": "Which amino acids build up in maple syrup urine disease?",
+   "options": [
+    "Glycine and serine",
+    "Cystine and lysine",
+    "Phenylalanine and tyrosine",
+    "Leucine, isoleucine and valine"
+   ],
+   "answer": 3,
+   "explanation": "The branched-chain α-ketoacid dehydrogenase complex is defective."
+  },
+  {
+   "id": "b0118",
+   "topic": "nitro",
+   "question": "Which amino acid carries most nitrogen from muscle to liver in the glucose cycle between them?",
+   "options": [
+    "Leucine",
+    "Tryptophan",
+    "Arginine",
+    "Alanine"
+   ],
+   "answer": 3,
+   "explanation": "Muscle transfers amino groups to pyruvate. The liver turns the alanine back into glucose."
+  },
+  {
+   "id": "b0119",
+   "topic": "nitro",
+   "question": "Homocysteine is changed back to methionine with help from:",
+   "options": [
+    "Vitamin K and calcium",
+    "Vitamin B12 and folate",
+    "Biotin and TPP",
+    "Vitamin C and iron"
+   ],
+   "answer": 1,
+   "explanation": "Methionine synthase uses methylcobalamin and N⁵-methyltetrahydrofolate."
+  },
+  {
+   "id": "b0120",
+   "topic": "nitro",
+   "question": "From which amino acid is nitric oxide made?",
+   "options": [
+    "Arginine",
+    "Histidine",
+    "Glutamine",
+    "Lysine"
+   ],
+   "answer": 0,
+   "explanation": "Nitric oxide synthase turns arginine into citrulline and NO."
+  },
+  {
+   "id": "b0121",
+   "topic": "nuc",
+   "question": "Which bases are purines?",
+   "options": [
+    "Uracil and guanine",
+    "Adenine and thymine",
+    "Adenine and guanine",
+    "Cytosine and thymine"
+   ],
+   "answer": 2,
+   "explanation": "Purines have two fused rings. Pyrimidines have one."
+  },
+  {
+   "id": "b0122",
+   "topic": "nuc",
+   "question": "A nucleoside consists of:",
+   "options": [
+    "A base, a sugar and a phosphate",
+    "A sugar and a phosphate",
+    "A base and a sugar",
+    "Two bases"
+   ],
+   "answer": 2,
+   "explanation": "Adding phosphate makes it a nucleotide."
+  },
+  {
+   "id": "b0123",
+   "topic": "nuc",
+   "question": "What is the end product of purine breakdown in humans?",
+   "options": [
+    "β-Alanine",
+    "Allantoin",
+    "Uric acid",
+    "Urea"
+   ],
+   "answer": 2,
+   "explanation": "Humans lack an active uricase, so uric acid can build up and cause gout."
+  },
+  {
+   "id": "b0124",
+   "topic": "nuc",
+   "question": "Allopurinol treats gout by inhibiting:",
+   "options": [
+    "Adenosine deaminase",
+    "Xanthine oxidase",
+    "HGPRT",
+    "Ribonucleotide reductase"
+   ],
+   "answer": 1,
+   "explanation": "Less hypoxanthine and xanthine is turned into uric acid."
+  },
+  {
+   "id": "b0125",
+   "topic": "nuc",
+   "question": "Which enzyme makes deoxyribonucleotides from ribonucleotides?",
+   "options": [
+    "DNA polymerase",
+    "PRPP synthetase",
+    "Ribonucleotide reductase",
+    "Thymidylate synthase"
+   ],
+   "answer": 2,
+   "explanation": "Hydroxyurea inhibits it."
+  },
+  {
+   "id": "b0126",
+   "topic": "nuc",
+   "question": "Which nucleotide is the first complete purine made in de novo synthesis?",
+   "options": [
+    "AMP",
+    "IMP",
+    "GMP",
+    "UMP"
+   ],
+   "answer": 1,
+   "explanation": "AMP and GMP are both made from IMP."
+  },
+  {
+   "id": "b0127",
+   "topic": "nuc",
+   "question": "Methotrexate blocks DNA synthesis by inhibiting:",
+   "options": [
+    "Topoisomerase II",
+    "Ribonucleotide reductase",
+    "DNA ligase",
+    "Dihydrofolate reductase"
+   ],
+   "answer": 3,
+   "explanation": "Without tetrahydrofolate, dTMP and purine synthesis stop."
+  },
+  {
+   "id": "b0128",
+   "topic": "nuc",
+   "question": "Which enzyme is missing in Lesch–Nyhan syndrome?",
+   "options": [
+    "HGPRT",
+    "Adenosine deaminase",
+    "Orotate phosphoribosyltransferase",
+    "Xanthine oxidase"
+   ],
+   "answer": 0,
+   "explanation": "Purines cannot be salvaged, so uric acid is overproduced."
+  },
+  {
+   "id": "b0129",
+   "topic": "nuc",
+   "question": "Which enzyme does 5-fluorouracil inhibit after activation to FdUMP?",
+   "options": [
+    "Thymidylate synthase",
+    "Xanthine oxidase",
+    "Dihydroorotase",
+    "Adenylate kinase"
+   ],
+   "answer": 0,
+   "explanation": "It forms a stable complex with the enzyme and folate, so dTMP runs out."
+  },
+  {
+   "id": "b0130",
+   "topic": "nuc",
+   "question": "In B-form DNA, how many base pairs make one turn of the helix in solution?",
+   "options": [
+    "About 20",
+    "About 3.6",
+    "About 5",
+    "About 10.5"
+   ],
+   "answer": 3,
+   "explanation": "B-DNA is right-handed, with bases stacked about 3.4 Å apart."
+  },
+  {
+   "id": "b0131",
+   "topic": "heme",
+   "question": "Which enzyme controls the rate of heme synthesis in the liver?",
+   "options": [
+    "ALA synthase",
+    "Uroporphyrinogen decarboxylase",
+    "Heme oxygenase",
+    "Ferrochelatase"
+   ],
+   "answer": 0,
+   "explanation": "Heme represses ALAS1, the liver form."
+  },
+  {
+   "id": "b0132",
+   "topic": "heme",
+   "question": "Which vitamin-derived cofactor does ALA synthase need?",
+   "options": [
+    "Tetrahydrofolate",
+    "Pyridoxal phosphate",
+    "Riboflavin",
+    "Biotin"
+   ],
+   "answer": 1,
+   "explanation": "A lack of vitamin B6 can cause sideroblastic anemia."
+  },
+  {
+   "id": "b0133",
+   "topic": "heme",
+   "question": "Where does the first step of heme synthesis happen?",
+   "options": [
+    "Mitochondria",
+    "Lysosome",
+    "Golgi",
+    "Nucleus"
+   ],
+   "answer": 0,
+   "explanation": "The pathway starts in mitochondria, moves to the cytosol and finishes in mitochondria."
+  },
+  {
+   "id": "b0134",
+   "topic": "heme",
+   "question": "Lead poisoning inhibits which two enzymes of heme synthesis?",
+   "options": [
+    "Porphobilinogen deaminase and catalase",
+    "Biliverdin reductase and ALA synthase",
+    "ALA dehydratase and ferrochelatase",
+    "ALA synthase and heme oxygenase"
+   ],
+   "answer": 2,
+   "explanation": "ALA and protoporphyrin build up."
+  },
+  {
+   "id": "b0135",
+   "topic": "heme",
+   "question": "Which metal does ferrochelatase insert?",
+   "options": [
+    "Fe²⁺",
+    "Mg²⁺",
+    "Cu²⁺",
+    "Zn²⁺"
+   ],
+   "answer": 0,
+   "explanation": "It inserts ferrous iron into protoporphyrin IX."
+  },
+  {
+   "id": "b0136",
+   "topic": "heme",
+   "question": "Acute intermittent porphyria results from low activity of:",
+   "options": [
+    "Heme oxygenase",
+    "Ferrochelatase",
+    "Porphobilinogen deaminase",
+    "Uroporphyrinogen decarboxylase"
+   ],
+   "answer": 2,
+   "explanation": "It causes attacks of abdominal pain and nerve symptoms, without skin sensitivity."
+  },
+  {
+   "id": "b0137",
+   "topic": "heme",
+   "question": "What is the first product when heme oxygenase opens the heme ring?",
+   "options": [
+    "Bilirubin",
+    "Stercobilin",
+    "Biliverdin",
+    "Urobilinogen"
+   ],
+   "answer": 2,
+   "explanation": "Carbon monoxide and iron are released too. Biliverdin reductase then makes bilirubin."
+  },
+  {
+   "id": "b0138",
+   "topic": "heme",
+   "question": "How does the liver make bilirubin water soluble?",
+   "options": [
+    "By oxidizing its iron",
+    "By joining it to sulfate only",
+    "By binding it to albumin",
+    "By joining it to glucuronic acid"
+   ],
+   "answer": 3,
+   "explanation": "UDP-glucuronosyltransferase (UGT1A1) does this."
+  },
+  {
+   "id": "b0139",
+   "topic": "heme",
+   "question": "Which protein carries unconjugated bilirubin in the blood?",
+   "options": [
+    "Albumin",
+    "Haptoglobin",
+    "HDL",
+    "Transferrin"
+   ],
+   "answer": 0,
+   "explanation": "Unconjugated bilirubin is poorly soluble in water."
+  },
+  {
+   "id": "b0140",
+   "topic": "heme",
+   "question": "Which pigment gives feces its brown color?",
+   "options": [
+    "Hemosiderin",
+    "Stercobilin",
+    "Biliverdin",
+    "Carotene"
+   ],
+   "answer": 1,
+   "explanation": "Gut bacteria make it from bilirubin through urobilinogen."
+  },
+  {
+   "id": "b0141",
+   "topic": "mol",
+   "question": "Who showed that DNA replication is semiconservative?",
+   "options": [
+    "Avery, MacLeod and McCarty",
+    "Hershey and Chase",
+    "Watson and Crick",
+    "Meselson and Stahl"
+   ],
+   "answer": 3,
+   "explanation": "They used heavy nitrogen (¹⁵N) and density gradient centrifugation."
+  },
+  {
+   "id": "b0142",
+   "topic": "mol",
+   "question": "In which direction do DNA polymerases add nucleotides?",
+   "options": [
+    "Both directions equally",
+    "3′ to 5′",
+    "N to C",
+    "5′ to 3′"
+   ],
+   "answer": 3,
+   "explanation": "They add to a free 3′-OH, so they also need a primer."
+  },
+  {
+   "id": "b0143",
+   "topic": "mol",
+   "question": "What does primase make?",
+   "options": [
+    "Phosphodiester bonds between fragments",
+    "Short RNA primers",
+    "Okazaki fragments",
+    "DNA primers"
+   ],
+   "answer": 1,
+   "explanation": "DNA polymerase cannot start a chain by itself."
+  },
+  {
+   "id": "b0144",
+   "topic": "mol",
+   "question": "Which enzyme joins Okazaki fragments?",
+   "options": [
+    "Topoisomerase",
+    "Helicase",
+    "Primase",
+    "DNA ligase"
+   ],
+   "answer": 3,
+   "explanation": "It seals the nick between a 3′-OH and a 5′-phosphate."
+  },
+  {
+   "id": "b0145",
+   "topic": "mol",
+   "question": "Which enzyme relieves supercoiling ahead of the replication fork in E. coli?",
+   "options": [
+    "Primase",
+    "DnaA",
+    "DNA gyrase",
+    "DNA ligase"
+   ],
+   "answer": 2,
+   "explanation": "Gyrase is a type II topoisomerase and a target of fluoroquinolones."
+  },
+  {
+   "id": "b0146",
+   "topic": "mol",
+   "question": "Which activity lets DNA polymerase III proofread?",
+   "options": [
+    "Ligase",
+    "5′ to 3′ exonuclease",
+    "3′ to 5′ exonuclease",
+    "RNase H"
+   ],
+   "answer": 2,
+   "explanation": "It removes a wrongly added nucleotide from the growing 3′ end."
+  },
+  {
+   "id": "b0147",
+   "topic": "mol",
+   "question": "Which enzyme removes RNA primers in E. coli?",
+   "options": [
+    "DNA polymerase I",
+    "DNA polymerase III",
+    "Telomerase",
+    "Helicase"
+   ],
+   "answer": 0,
+   "explanation": "Its 5′ to 3′ exonuclease removes the primer as it fills the gap."
+  },
+  {
+   "id": "b0148",
+   "topic": "mol",
+   "question": "What is telomerase?",
+   "options": [
+    "A topoisomerase",
+    "A reverse transcriptase that carries its own RNA template",
+    "A nuclease that shortens chromosomes",
+    "An RNA polymerase"
+   ],
+   "answer": 1,
+   "explanation": "It extends the 3′ ends of linear chromosomes."
+  },
+  {
+   "id": "b0149",
+   "topic": "mol",
+   "question": "Which pathway repairs thymine dimers in humans?",
+   "options": [
+    "Nucleotide excision repair",
+    "Mismatch repair",
+    "Non-homologous end joining",
+    "Base excision repair"
+   ],
+   "answer": 0,
+   "explanation": "Defects cause xeroderma pigmentosum."
+  },
+  {
+   "id": "b0150",
+   "topic": "mol",
+   "question": "Defects in mismatch repair cause:",
+   "options": [
+    "Cystic fibrosis",
+    "Lynch syndrome",
+    "Xeroderma pigmentosum",
+    "Sickle cell disease"
+   ],
+   "answer": 1,
+   "explanation": "Errors build up in short repeats, seen as microsatellite instability."
+  },
+  {
+   "id": "b0151",
+   "topic": "rna",
+   "question": "Which RNA polymerase makes mRNA in eukaryotes?",
+   "options": [
+    "Primase",
+    "RNA polymerase II",
+    "RNA polymerase III",
+    "RNA polymerase I"
+   ],
+   "answer": 1,
+   "explanation": "Polymerase I makes most rRNA. Polymerase III makes tRNA and 5S rRNA."
+  },
+  {
+   "id": "b0152",
+   "topic": "rna",
+   "question": "Which toxin inhibits RNA polymerase II most strongly?",
+   "options": [
+    "Ricin",
+    "Puromycin",
+    "α-Amanitin",
+    "Tetracycline"
+   ],
+   "answer": 2,
+   "explanation": "It comes from the death cap mushroom."
+  },
+  {
+   "id": "b0153",
+   "topic": "rna",
+   "question": "Which subunit lets E. coli RNA polymerase recognize promoters?",
+   "options": [
+    "β",
+    "ω",
+    "ρ",
+    "σ"
+   ],
+   "answer": 3,
+   "explanation": "The σ factor usually leaves soon after transcription starts."
+  },
+  {
+   "id": "b0154",
+   "topic": "rna",
+   "question": "What is the cap at the 5′ end of eukaryotic mRNA?",
+   "options": [
+    "A tRNA-like loop",
+    "A methylated uracil",
+    "7-Methylguanosine in a 5′–5′ triphosphate link",
+    "A string of adenines"
+   ],
+   "answer": 2,
+   "explanation": "It protects the mRNA and helps ribosomes bind."
+  },
+  {
+   "id": "b0155",
+   "topic": "rna",
+   "question": "Which bases mark the ends of most introns?",
+   "options": [
+    "GU at the 5′ end and AG at the 3′ end",
+    "AU at both ends",
+    "AG at the 5′ end and GU at the 3′ end",
+    "CG at both ends"
+   ],
+   "answer": 0,
+   "explanation": "The spliceosome recognizes them."
+  },
+  {
+   "id": "b0156",
+   "topic": "rna",
+   "question": "What shape does the intron have when it is released from splicing?",
+   "options": [
+    "A straight chain capped at both ends",
+    "A double helix",
+    "A hairpin",
+    "A lariat"
+   ],
+   "answer": 3,
+   "explanation": "The branch-point adenosine forms a 2′–5′ bond with the 5′ end of the intron."
+  },
+  {
+   "id": "b0157",
+   "topic": "rna",
+   "question": "What are snRNPs?",
+   "options": [
+    "RNA–protein particles of the spliceosome",
+    "Ribosomal subunits",
+    "Proteins that add the cap",
+    "Small viral genomes"
+   ],
+   "answer": 0,
+   "explanation": "They include U1, U2, U4, U5 and U6."
+  },
+  {
+   "id": "b0158",
+   "topic": "rna",
+   "question": "Rifampicin kills bacteria by inhibiting:",
+   "options": [
+    "RNA polymerase",
+    "Cell wall synthesis",
+    "DNA gyrase",
+    "The 30S ribosome"
+   ],
+   "answer": 0,
+   "explanation": "It binds the β subunit and blocks early elongation."
+  },
+  {
+   "id": "b0159",
+   "topic": "rna",
+   "question": "Which enzyme adds the poly(A) tail?",
+   "options": [
+    "RNA polymerase II, copying poly(T)",
+    "Reverse transcriptase",
+    "Telomerase",
+    "Poly(A) polymerase, without a template"
+   ],
+   "answer": 3,
+   "explanation": "The tail is added after cleavage downstream of an AAUAAA signal."
+  },
+  {
+   "id": "b0160",
+   "topic": "rna",
+   "question": "What is a ribozyme?",
+   "options": [
+    "A DNA enzyme in ribosomes",
+    "A sugar on tRNA",
+    "An RNA that acts as a catalyst",
+    "A protein that cuts RNA"
+   ],
+   "answer": 2,
+   "explanation": "Examples include RNase P and self-splicing introns."
+  },
+  {
+   "id": "b0161",
+   "topic": "transl",
+   "question": "Which codon usually starts translation?",
+   "options": [
+    "UAA",
+    "AUG",
+    "UGA",
+    "GGG"
+   ],
+   "answer": 1,
+   "explanation": "It codes for methionine, or N-formylmethionine at the start in bacteria."
+  },
+  {
+   "id": "b0162",
+   "topic": "transl",
+   "question": "Which are the three stop codons?",
+   "options": [
+    "UUU, AAA and GGG",
+    "AUG, UAG and UGG",
+    "UAA, UAG and UGA",
+    "UAA, UGG and AUA"
+   ],
+   "answer": 2,
+   "explanation": "Release factors recognize them. No normal tRNA does."
+  },
+  {
+   "id": "b0163",
+   "topic": "transl",
+   "question": "The genetic code is called degenerate because:",
+   "options": [
+    "It changes in every species",
+    "Most amino acids have more than one codon",
+    "Codons overlap",
+    "One codon codes for several amino acids"
+   ],
+   "answer": 1,
+   "explanation": "There are 61 sense codons for 20 amino acids."
+  },
+  {
+   "id": "b0164",
+   "topic": "transl",
+   "question": "Which enzymes attach amino acids to tRNA?",
+   "options": [
+    "Ribonucleases",
+    "Ligases of DNA",
+    "Peptidyl transferases",
+    "Aminoacyl-tRNA synthetases"
+   ],
+   "answer": 3,
+   "explanation": "They use ATP and check that the pairing is right."
+  },
+  {
+   "id": "b0165",
+   "topic": "transl",
+   "question": "What catalyzes peptide bond formation in the ribosome?",
+   "options": [
+    "rRNA of the large subunit",
+    "Elongation factor G",
+    "A protein of the small subunit",
+    "mRNA"
+   ],
+   "answer": 0,
+   "explanation": "The ribosome is a ribozyme."
+  },
+  {
+   "id": "b0166",
+   "topic": "transl",
+   "question": "Which base sequence helps bacterial ribosomes find the start codon?",
+   "options": [
+    "TATA box",
+    "Poly(A) signal",
+    "Kozak sequence",
+    "Shine–Dalgarno sequence"
+   ],
+   "answer": 3,
+   "explanation": "It pairs with the 3′ end of 16S rRNA."
+  },
+  {
+   "id": "b0167",
+   "topic": "transl",
+   "question": "Which site of the ribosome does a new aminoacyl-tRNA enter?",
+   "options": [
+    "E site",
+    "A site",
+    "P site",
+    "T site"
+   ],
+   "answer": 1,
+   "explanation": "The P site holds the growing chain. The E site is the exit."
+  },
+  {
+   "id": "b0168",
+   "topic": "transl",
+   "question": "Diphtheria toxin stops protein synthesis by inactivating:",
+   "options": [
+    "Release factor 1",
+    "RNA polymerase II",
+    "The 30S subunit",
+    "Elongation factor 2"
+   ],
+   "answer": 3,
+   "explanation": "It adds ADP-ribose to eEF-2."
+  },
+  {
+   "id": "b0169",
+   "topic": "transl",
+   "question": "Which antibiotic blocks aminoacyl-tRNA binding at the bacterial 30S subunit?",
+   "options": [
+    "Ciprofloxacin",
+    "Tetracycline",
+    "Penicillin",
+    "Rifampicin"
+   ],
+   "answer": 1,
+   "explanation": "Penicillin acts on the cell wall, rifampicin on RNA polymerase and ciprofloxacin on gyrase."
+  },
+  {
+   "id": "b0170",
+   "topic": "transl",
+   "question": "Which tag sends proteins to the proteasome?",
+   "options": [
+    "A phosphate on serine",
+    "Mannose 6-phosphate",
+    "A chain of ubiquitin",
+    "A signal peptide"
+   ],
+   "answer": 2,
+   "explanation": "E1, E2 and E3 enzymes attach it. Mannose 6-phosphate targets lysosomes."
+  },
+  {
+   "id": "b0171",
+   "topic": "genreg",
+   "question": "In the lac operon, allolactose acts as:",
+   "options": [
+    "A repressor",
+    "A promoter",
+    "A corepressor",
+    "An inducer that releases the repressor"
+   ],
+   "answer": 3,
+   "explanation": "It binds the lac repressor and lowers its affinity for the operator."
+  },
+  {
+   "id": "b0172",
+   "topic": "genreg",
+   "question": "When is the lac operon most active?",
+   "options": [
+    "Both absent",
+    "Lactose absent, glucose present",
+    "Both present",
+    "Lactose present, glucose absent"
+   ],
+   "answer": 3,
+   "explanation": "Low glucose raises cAMP, and cAMP–CAP helps RNA polymerase bind."
+  },
+  {
+   "id": "b0173",
+   "topic": "genreg",
+   "question": "What does tryptophan do in the trp operon?",
+   "options": [
+    "Acts as a corepressor",
+    "Acts as an inducer",
+    "Codes for the operator",
+    "Destroys the repressor"
+   ],
+   "answer": 0,
+   "explanation": "High tryptophan switches off its own synthesis. Attenuation adds a second control."
+  },
+  {
+   "id": "b0174",
+   "topic": "genreg",
+   "question": "What does histone acetylation usually do?",
+   "options": [
+    "Opens chromatin and favors transcription",
+    "Cuts DNA",
+    "Adds a cap to mRNA",
+    "Closes chromatin and blocks transcription"
+   ],
+   "answer": 0,
+   "explanation": "It removes positive charge from lysine, so histones hold DNA less tightly."
+  },
+  {
+   "id": "b0175",
+   "topic": "genreg",
+   "question": "Methylation of cytosine in promoter CpG islands usually:",
+   "options": [
+    "Starts replication",
+    "Activates the gene",
+    "Silences the gene",
+    "Mutates the gene to a stop codon"
+   ],
+   "answer": 2,
+   "explanation": "It attracts proteins that keep chromatin closed."
+  },
+  {
+   "id": "b0176",
+   "topic": "genreg",
+   "question": "How do microRNAs reduce gene expression?",
+   "options": [
+    "They add ubiquitin to ribosomes",
+    "They block RNA polymerase I",
+    "They guide RISC to matching mRNA",
+    "They cut genomic DNA"
+   ],
+   "answer": 2,
+   "explanation": "The target mRNA is translated less or broken down."
+  },
+  {
+   "id": "b0177",
+   "topic": "genreg",
+   "question": "Which protein forms the core that DNA wraps around in a nucleosome?",
+   "options": [
+    "A tetramer of actin",
+    "A hexamer of helicase",
+    "An octamer of H2A, H2B, H3 and H4",
+    "A dimer of H1"
+   ],
+   "answer": 2,
+   "explanation": "About 147 base pairs wrap around it. H1 binds the linker."
+  },
+  {
+   "id": "b0178",
+   "topic": "genreg",
+   "question": "What are enhancers?",
+   "options": [
+    "Codons that speed translation",
+    "Proteins that copy DNA",
+    "DNA elements that raise transcription, even from far away",
+    "Regions always next to the start site"
+   ],
+   "answer": 2,
+   "explanation": "They bind activators and contact the promoter by DNA looping."
+  },
+  {
+   "id": "b0179",
+   "topic": "genreg",
+   "question": "Which motif in DNA-binding proteins is held by a metal ion?",
+   "options": [
+    "β-barrel",
+    "Helix-turn-helix",
+    "Leucine zipper",
+    "Zinc finger"
+   ],
+   "answer": 3,
+   "explanation": "Cysteine and histidine residues hold the zinc."
+  },
+  {
+   "id": "b0180",
+   "topic": "genreg",
+   "question": "How can one gene give several different proteins?",
+   "options": [
+    "DNA methylation of exons only",
+    "Codon degeneracy",
+    "Alternative splicing",
+    "Semiconservative replication"
+   ],
+   "answer": 2,
+   "explanation": "Different combinations of exons are joined in the mature mRNA."
+  },
+  {
+   "id": "b0181",
+   "topic": "vit",
+   "question": "Which vitamin deficiency causes scurvy?",
+   "options": [
+    "Vitamin D",
+    "Vitamin B1",
+    "Vitamin C",
+    "Vitamin K"
+   ],
+   "answer": 2,
+   "explanation": "Vitamin C is needed to hydroxylate proline and lysine in collagen."
+  },
+  {
+   "id": "b0182",
+   "topic": "vit",
+   "question": "Which vitamin does γ-carboxylation of clotting factors need?",
+   "options": [
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin C",
+    "Vitamin A"
+   ],
+   "answer": 1,
+   "explanation": "Factors II, VII, IX and X depend on it. Warfarin blocks its recycling."
+  },
+  {
+   "id": "b0183",
+   "topic": "vit",
+   "question": "Which vitamin becomes thiamine pyrophosphate?",
+   "options": [
+    "B2",
+    "B6",
+    "B1",
+    "B12"
+   ],
+   "answer": 2,
+   "explanation": "Lack of it causes beriberi and Wernicke encephalopathy."
+  },
+  {
+   "id": "b0184",
+   "topic": "vit",
+   "question": "Which vitamin becomes part of NAD⁺?",
+   "options": [
+    "Folate (B9)",
+    "Pantothenate (B5)",
+    "Riboflavin (B2)",
+    "Niacin (B3)"
+   ],
+   "answer": 3,
+   "explanation": "A little can also be made from tryptophan. Lack causes pellagra."
+  },
+  {
+   "id": "b0185",
+   "topic": "vit",
+   "question": "Which protein must bind vitamin B12 for absorption in the ileum?",
+   "options": [
+    "Albumin",
+    "Transferrin",
+    "Ferritin",
+    "Intrinsic factor"
+   ],
+   "answer": 3,
+   "explanation": "Stomach parietal cells make it. Its loss causes pernicious anemia."
+  },
+  {
+   "id": "b0186",
+   "topic": "vit",
+   "question": "What is the active form of vitamin D?",
+   "options": [
+    "1,25-Dihydroxycholecalciferol",
+    "7-Dehydrocholesterol",
+    "25-Hydroxycholecalciferol",
+    "Ergosterol"
+   ],
+   "answer": 0,
+   "explanation": "The last hydroxylation, at C1, happens in the kidney."
+  },
+  {
+   "id": "b0187",
+   "topic": "vit",
+   "question": "Which form of vitamin A detects light in the retina?",
+   "options": [
+    "Retinoic acid",
+    "β-Carotene",
+    "Retinyl palmitate",
+    "11-cis-Retinal"
+   ],
+   "answer": 3,
+   "explanation": "Light changes it to all-trans-retinal and activates rhodopsin."
+  },
+  {
+   "id": "b0188",
+   "topic": "vit",
+   "question": "Which protein stores iron inside cells?",
+   "options": [
+    "Ferritin",
+    "Ceruloplasmin",
+    "Hepcidin",
+    "Transferrin"
+   ],
+   "answer": 0,
+   "explanation": "Transferrin carries iron in the blood."
+  },
+  {
+   "id": "b0189",
+   "topic": "vit",
+   "question": "What does hepcidin do?",
+   "options": [
+    "Turns Fe³⁺ into Fe²⁺",
+    "Lowers iron release by causing ferroportin breakdown",
+    "Carries iron in blood",
+    "Raises iron absorption"
+   ],
+   "answer": 1,
+   "explanation": "Hemochromatosis is often linked to low hepcidin."
+  },
+  {
+   "id": "b0190",
+   "topic": "vit",
+   "question": "Raw egg white can cause a deficiency of:",
+   "options": [
+    "Folate",
+    "Vitamin K",
+    "Vitamin C",
+    "Biotin"
+   ],
+   "answer": 3,
+   "explanation": "Avidin in raw egg white binds biotin very tightly."
+  },
+  {
+   "id": "b0191",
+   "topic": "horm",
+   "question": "Which cells of the pancreas secrete insulin?",
+   "options": [
+    "α cells",
+    "Acinar cells",
+    "δ cells",
+    "β cells"
+   ],
+   "answer": 3,
+   "explanation": "α cells secrete glucagon and δ cells secrete somatostatin."
+  },
+  {
+   "id": "b0192",
+   "topic": "horm",
+   "question": "Which marker shows how much insulin the body itself is making?",
+   "options": [
+    "Glucagon",
+    "Amylin receptor",
+    "HbA1c",
+    "C-peptide"
+   ],
+   "answer": 3,
+   "explanation": "Proinsulin is cut into equal amounts of insulin and C-peptide. Injected insulin has none."
+  },
+  {
+   "id": "b0193",
+   "topic": "horm",
+   "question": "Which molecule is the precursor of all steroid hormones?",
+   "options": [
+    "Tryptophan",
+    "Arachidonic acid",
+    "Tyrosine",
+    "Cholesterol"
+   ],
+   "answer": 3,
+   "explanation": "It is first turned into pregnenolone in mitochondria."
+  },
+  {
+   "id": "b0194",
+   "topic": "horm",
+   "question": "Thyroid hormones are made from which amino acid?",
+   "options": [
+    "Tyrosine",
+    "Histidine",
+    "Tryptophan",
+    "Phenylglycine"
+   ],
+   "answer": 0,
+   "explanation": "Tyrosine residues of thyroglobulin are iodinated and joined."
+  },
+  {
+   "id": "b0195",
+   "topic": "horm",
+   "question": "Which hormone raises blood calcium by acting on bone and kidney?",
+   "options": [
+    "Aldosterone",
+    "Parathyroid hormone",
+    "Insulin",
+    "Calcitonin"
+   ],
+   "answer": 1,
+   "explanation": "It also raises production of active vitamin D."
+  },
+  {
+   "id": "b0196",
+   "topic": "horm",
+   "question": "Where are most steroid hormone receptors found?",
+   "options": [
+    "Inside the cell",
+    "On the outer face of the plasma membrane only",
+    "In lysosomes",
+    "In the blood"
+   ],
+   "answer": 0,
+   "explanation": "The hormone–receptor complex binds DNA and changes transcription."
+  },
+  {
+   "id": "b0197",
+   "topic": "horm",
+   "question": "Which enzyme is most often deficient in congenital adrenal hyperplasia?",
+   "options": [
+    "11β-Hydroxysteroid dehydrogenase",
+    "21-Hydroxylase",
+    "Aromatase",
+    "5α-Reductase"
+   ],
+   "answer": 1,
+   "explanation": "Cortisol falls, ACTH rises and precursors are diverted to androgens."
+  },
+  {
+   "id": "b0198",
+   "topic": "horm",
+   "question": "Which enzyme turns testosterone into estradiol?",
+   "options": [
+    "Aromatase",
+    "21-Hydroxylase",
+    "Sulfatase",
+    "5α-Reductase"
+   ],
+   "answer": 0,
+   "explanation": "5α-Reductase makes dihydrotestosterone instead."
+  },
+  {
+   "id": "b0199",
+   "topic": "horm",
+   "question": "Which hormone keeps sodium and excretes potassium in the kidney?",
+   "options": [
+    "Melatonin",
+    "Cortisol-binding globulin",
+    "Glucagon",
+    "Aldosterone"
+   ],
+   "answer": 3,
+   "explanation": "It is made in the zona glomerulosa and controlled by angiotensin II and potassium."
+  },
+  {
+   "id": "b0200",
+   "topic": "horm",
+   "question": "Epinephrine is made from:",
+   "options": [
+    "Serotonin, by removing CO₂",
+    "Histamine, by oxidation",
+    "Norepinephrine, by adding a methyl group",
+    "Cortisol, by reduction"
+   ],
+   "answer": 2,
+   "explanation": "The enzyme PNMT uses S-adenosylmethionine as the methyl donor."
+  },
+  {
+   "id": "b0201",
+   "topic": "sig",
+   "question": "Which enzyme makes cyclic AMP?",
+   "options": [
+    "Protein kinase A",
+    "Phospholipase C",
+    "Phosphodiesterase",
+    "Adenylyl cyclase"
+   ],
+   "answer": 3,
+   "explanation": "It makes cAMP from ATP. Phosphodiesterase breaks it down."
+  },
+  {
+   "id": "b0202",
+   "topic": "sig",
+   "question": "What does cAMP do to protein kinase A?",
+   "options": [
+    "Breaks down the enzyme",
+    "Blocks ATP binding",
+    "Phosphorylates the catalytic subunits",
+    "Binds the regulatory subunits and frees the catalytic subunits"
+   ],
+   "answer": 3,
+   "explanation": "The free catalytic subunits then phosphorylate their targets."
+  },
+  {
+   "id": "b0203",
+   "topic": "sig",
+   "question": "Which two messengers does phospholipase C make from PIP₂?",
+   "options": [
+    "Ceramide and choline",
+    "cAMP and cGMP",
+    "IP₃ and diacylglycerol",
+    "Ca²⁺ and calmodulin"
+   ],
+   "answer": 2,
+   "explanation": "IP₃ releases Ca²⁺ from the ER. Diacylglycerol helps activate protein kinase C."
+  },
+  {
+   "id": "b0204",
+   "topic": "sig",
+   "question": "Cholera toxin keeps which protein switched on?",
+   "options": [
+    "Gqα",
+    "Ras",
+    "Gsα",
+    "Giα"
+   ],
+   "answer": 2,
+   "explanation": "ADP-ribosylation blocks its GTPase, so cAMP stays high and water is lost into the gut."
+  },
+  {
+   "id": "b0205",
+   "topic": "sig",
+   "question": "The insulin receptor is a:",
+   "options": [
+    "Nuclear receptor",
+    "Receptor tyrosine kinase",
+    "G protein-coupled receptor",
+    "Ligand-gated ion channel"
+   ],
+   "answer": 1,
+   "explanation": "It phosphorylates itself and then insulin receptor substrates."
+  },
+  {
+   "id": "b0206",
+   "topic": "sig",
+   "question": "How does a G protein switch itself off?",
+   "options": [
+    "It is phosphorylated by insulin",
+    "It binds more GTP",
+    "It loses its α subunit",
+    "It hydrolyzes its bound GTP to GDP"
+   ],
+   "answer": 3,
+   "explanation": "RGS proteins and other GAPs speed this up."
+  },
+  {
+   "id": "b0207",
+   "topic": "sig",
+   "question": "Which small G protein is often mutated in human cancer and stays bound to GTP?",
+   "options": [
+    "Rhodopsin",
+    "Ras",
+    "Calmodulin",
+    "Transducin"
+   ],
+   "answer": 1,
+   "explanation": "The mutations weaken its GTPase activity."
+  },
+  {
+   "id": "b0208",
+   "topic": "sig",
+   "question": "How many transmembrane helices do G protein-coupled receptors have?",
+   "options": [
+    "1",
+    "7",
+    "12",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "They are also called seven-transmembrane receptors."
+  },
+  {
+   "id": "b0209",
+   "topic": "sig",
+   "question": "Which protein binds Ca²⁺ and then activates many kinases?",
+   "options": [
+    "Actin",
+    "Collagen",
+    "Arrestin",
+    "Calmodulin"
+   ],
+   "answer": 3,
+   "explanation": "Each molecule binds four Ca²⁺."
+  },
+  {
+   "id": "b0210",
+   "topic": "sig",
+   "question": "Which second messenger does nitric oxide raise in smooth muscle?",
+   "options": [
+    "cAMP",
+    "Diacylglycerol",
+    "IP₃",
+    "cGMP"
+   ],
+   "answer": 3,
+   "explanation": "NO activates soluble guanylyl cyclase, and the muscle relaxes."
+  },
+  {
+   "id": "b0211",
+   "topic": "integ",
+   "question": "Which hormone dominates in the well-fed state?",
+   "options": [
+    "Epinephrine",
+    "Insulin",
+    "Glucagon",
+    "Cortisol"
+   ],
+   "answer": 1,
+   "explanation": "It promotes glucose uptake and the storage of glycogen and fat."
+  },
+  {
+   "id": "b0212",
+   "topic": "integ",
+   "question": "Which fuel do red blood cells depend on?",
+   "options": [
+    "Fatty acids",
+    "Glucose",
+    "Ketone bodies",
+    "Amino acids"
+   ],
+   "answer": 1,
+   "explanation": "They have no mitochondria."
+  },
+  {
+   "id": "b0213",
+   "topic": "integ",
+   "question": "What does the brain use as a major fuel after weeks of starvation?",
+   "options": [
+    "Triacylglycerol",
+    "Fatty acids",
+    "Ketone bodies",
+    "Lactate only"
+   ],
+   "answer": 2,
+   "explanation": "This reduces the need for glucose and spares muscle protein."
+  },
+  {
+   "id": "b0214",
+   "topic": "integ",
+   "question": "What does the Cori cycle move between muscle and liver?",
+   "options": [
+    "Citrate and acetyl-CoA",
+    "Ketones and fatty acids",
+    "Lactate and glucose",
+    "Alanine and urea"
+   ],
+   "answer": 2,
+   "explanation": "Muscle sends lactate to the liver, which sends glucose back."
+  },
+  {
+   "id": "b0215",
+   "topic": "integ",
+   "question": "Which glucose transporter in muscle and fat responds to insulin?",
+   "options": [
+    "GLUT4",
+    "GLUT1",
+    "GLUT2",
+    "GLUT5"
+   ],
+   "answer": 0,
+   "explanation": "Insulin moves GLUT4 from vesicles to the cell surface."
+  },
+  {
+   "id": "b0216",
+   "topic": "integ",
+   "question": "Which enzyme senses low cellular energy through rising AMP?",
+   "options": [
+    "Protein kinase C",
+    "Acetyl-CoA carboxylase",
+    "AMP-activated protein kinase",
+    "Glycogen synthase"
+   ],
+   "answer": 2,
+   "explanation": "AMPK switches on ATP-making pathways and switches off ATP-using ones."
+  },
+  {
+   "id": "b0217",
+   "topic": "integ",
+   "question": "Which enzyme releases fatty acids from stored fat and is stimulated by low insulin and epinephrine?",
+   "options": [
+    "Lipoprotein lipase",
+    "Pancreatic lipase",
+    "Fatty acid synthase",
+    "Hormone-sensitive lipase"
+   ],
+   "answer": 3,
+   "explanation": "cAMP-dependent phosphorylation activates it. Insulin has the opposite effect."
+  },
+  {
+   "id": "b0218",
+   "topic": "integ",
+   "question": "In the glucose–fatty acid (Randle) cycle, fatty acid oxidation:",
+   "options": [
+    "Stops ketone use",
+    "Raises glucose use",
+    "Has no effect on glucose",
+    "Lowers glucose use"
+   ],
+   "answer": 3,
+   "explanation": "Acetyl-CoA, NADH and citrate inhibit pyruvate dehydrogenase and PFK-1."
+  },
+  {
+   "id": "b0219",
+   "topic": "integ",
+   "question": "Which is the main energy store of the human body, by calories?",
+   "options": [
+    "Muscle glycogen",
+    "Triacylglycerol in fat tissue",
+    "Liver glycogen",
+    "Blood glucose"
+   ],
+   "answer": 1,
+   "explanation": "Fat gives about 9 kcal per gram and is stored without water."
+  },
+  {
+   "id": "b0220",
+   "topic": "integ",
+   "question": "Which substrates does the liver use for gluconeogenesis?",
+   "options": [
+    "Lactate, glycerol and alanine",
+    "Acetoacetate and butyrate",
+    "Leucine and lysine",
+    "Acetyl-CoA and palmitate"
+   ],
+   "answer": 0,
+   "explanation": "Even-chain fatty acids give acetyl-CoA, which cannot become net glucose."
+  },
+  {
+   "id": "b0221",
+   "topic": "clin",
+   "question": "Which enzyme is the more specific marker of liver cell damage?",
+   "options": [
+    "CK",
+    "ALT",
+    "LDH",
+    "AST"
+   ],
+   "answer": 1,
+   "explanation": "AST is also abundant in heart and skeletal muscle."
+  },
+  {
+   "id": "b0222",
+   "topic": "clin",
+   "question": "Which protein is the preferred blood marker of heart muscle damage?",
+   "options": [
+    "LDH-5",
+    "Cardiac troponin",
+    "Myoglobin",
+    "Albumin"
+   ],
+   "answer": 1,
+   "explanation": "Cardiac troponins I and T are very specific and stay raised for days."
+  },
+  {
+   "id": "b0223",
+   "topic": "clin",
+   "question": "Which test reflects average blood glucose over about 2 to 3 months?",
+   "options": [
+    "Random glucose",
+    "HbA1c",
+    "Fructosamine",
+    "Fasting insulin"
+   ],
+   "answer": 1,
+   "explanation": "Red cells live about 120 days. Fructosamine covers only 2 to 3 weeks."
+  },
+  {
+   "id": "b0224",
+   "topic": "clin",
+   "question": "Which waste product is used most often to estimate kidney filtration?",
+   "options": [
+    "Uric acid",
+    "Ammonia",
+    "Bilirubin",
+    "Creatinine"
+   ],
+   "answer": 3,
+   "explanation": "It is made at a steady rate from muscle creatine."
+  },
+  {
+   "id": "b0225",
+   "topic": "clin",
+   "question": "A blood pH of 7.25 with low bicarbonate and low pCO₂ indicates:",
+   "options": [
+    "Metabolic acidosis with respiratory compensation",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis",
+    "Respiratory acidosis"
+   ],
+   "answer": 0,
+   "explanation": "Low bicarbonate is the primary fault. Faster breathing lowers CO₂ to compensate."
+  },
+  {
+   "id": "b0226",
+   "topic": "clin",
+   "question": "How is the anion gap calculated?",
+   "options": [
+    "Cl⁻ − HCO₃⁻",
+    "Na⁺ + K⁺ + Cl⁻",
+    "Na⁺ − (Cl⁻ + HCO₃⁻)",
+    "K⁺ − Na⁺"
+   ],
+   "answer": 2,
+   "explanation": "It rises when unmeasured acids such as lactate or ketoacids build up."
+  },
+  {
+   "id": "b0227",
+   "topic": "clin",
+   "question": "Which enzyme is more specific than amylase for acute pancreatitis?",
+   "options": [
+    "Acid phosphatase",
+    "Lipase",
+    "Trypsinogen",
+    "ALP"
+   ],
+   "answer": 1,
+   "explanation": "It also stays raised for longer."
+  },
+  {
+   "id": "b0228",
+   "topic": "clin",
+   "question": "Which plasma protein is the most abundant?",
+   "options": [
+    "Albumin",
+    "Fibrinogen",
+    "Transferrin",
+    "IgM"
+   ],
+   "answer": 0,
+   "explanation": "The liver makes it. It maintains osmotic pressure and carries many substances."
+  },
+  {
+   "id": "b0229",
+   "topic": "clin",
+   "question": "Pale stools, dark urine and raised conjugated bilirubin suggest:",
+   "options": [
+    "Gilbert syndrome",
+    "Bile duct obstruction",
+    "Normal newborn jaundice",
+    "Hemolysis"
+   ],
+   "answer": 1,
+   "explanation": "Conjugated bilirubin cannot reach the gut and spills into the urine."
+  },
+  {
+   "id": "b0230",
+   "topic": "clin",
+   "question": "Which protein is low in most patients with Wilson disease?",
+   "options": [
+    "Ceruloplasmin",
+    "Troponin",
+    "Haptoglobin",
+    "Ferritin"
+   ],
+   "answer": 0,
+   "explanation": "Copper builds up in the liver and brain because ATP7B is defective."
+  },
+  {
+   "id": "b0231",
+   "topic": "imm",
+   "question": "Which antibody class is the most abundant in blood?",
+   "options": [
+    "IgA",
+    "IgG",
+    "IgM",
+    "IgE"
+   ],
+   "answer": 1,
+   "explanation": "It is also the class that crosses the placenta."
+  },
+  {
+   "id": "b0232",
+   "topic": "imm",
+   "question": "Which antibody class is the first secreted in a new infection?",
+   "options": [
+    "IgE",
+    "IgG",
+    "IgA",
+    "IgM"
+   ],
+   "answer": 3,
+   "explanation": "It is a pentamer and activates complement strongly."
+  },
+  {
+   "id": "b0233",
+   "topic": "imm",
+   "question": "Which part of an antibody binds the antigen?",
+   "options": [
+    "Fc",
+    "Hinge",
+    "J chain",
+    "Fab"
+   ],
+   "answer": 3,
+   "explanation": "The Fc part binds cell receptors and complement."
+  },
+  {
+   "id": "b0234",
+   "topic": "imm",
+   "question": "Which antibody class is linked to allergy through mast cells?",
+   "options": [
+    "IgG",
+    "IgA",
+    "IgD",
+    "IgE"
+   ],
+   "answer": 3,
+   "explanation": "Allergen crosslinks IgE on mast cells and histamine is released."
+  },
+  {
+   "id": "b0235",
+   "topic": "imm",
+   "question": "Which cells recognize peptides on MHC class I?",
+   "options": [
+    "CD8⁺ T cells",
+    "CD4⁺ T cells",
+    "B cells",
+    "Neutrophils"
+   ],
+   "answer": 0,
+   "explanation": "MHC class II presents to CD4⁺ T cells."
+  },
+  {
+   "id": "b0236",
+   "topic": "imm",
+   "question": "Which cells carry MHC class I?",
+   "options": [
+    "Only B cells",
+    "Nearly all nucleated cells",
+    "Only red blood cells",
+    "Only macrophages"
+   ],
+   "answer": 1,
+   "explanation": "This lets infected cells of almost any type be recognized."
+  },
+  {
+   "id": "b0237",
+   "topic": "imm",
+   "question": "Which process creates antibody diversity by joining gene segments?",
+   "options": [
+    "Mismatch repair",
+    "V(D)J recombination",
+    "RNA interference",
+    "Alternative translation"
+   ],
+   "answer": 1,
+   "explanation": "RAG1 and RAG2 make the cuts."
+  },
+  {
+   "id": "b0238",
+   "topic": "imm",
+   "question": "Which complement protein complex makes holes in membranes?",
+   "options": [
+    "C5b-9",
+    "C3a",
+    "C4b2a",
+    "C1q"
+   ],
+   "answer": 0,
+   "explanation": "It is called the membrane attack complex."
+  },
+  {
+   "id": "b0239",
+   "topic": "imm",
+   "question": "What does the proteasome do in antigen presentation?",
+   "options": [
+    "Cuts cytosolic proteins into peptides for MHC class I",
+    "Makes antibodies",
+    "Joins V, D and J segments",
+    "Loads peptides on MHC class II in lysosomes"
+   ],
+   "answer": 0,
+   "explanation": "The peptides reach the ER through the TAP transporter."
+  },
+  {
+   "id": "b0240",
+   "topic": "imm",
+   "question": "How do mRNA vaccines work?",
+   "options": [
+    "The mRNA kills the virus",
+    "Cells make the viral protein from the mRNA, and the immune system responds to it",
+    "The mRNA binds antibodies directly",
+    "The mRNA becomes part of nuclear DNA"
+   ],
+   "answer": 1,
+   "explanation": "The mRNA stays in the cytoplasm and is soon broken down."
+  },
+  {
+   "id": "b0241",
+   "topic": "neuro",
+   "question": "Which is the main inhibitory neurotransmitter of the brain?",
+   "options": [
+    "GABA",
+    "Acetylcholine",
+    "Glutamate",
+    "Dopamine"
+   ],
+   "answer": 0,
+   "explanation": "Glutamate decarboxylase makes it from glutamate, using PLP."
+  },
+  {
+   "id": "b0242",
+   "topic": "neuro",
+   "question": "Which is the main excitatory neurotransmitter of the brain?",
+   "options": [
+    "Serotonin",
+    "GABA",
+    "Glutamate",
+    "Glycine"
+   ],
+   "answer": 2,
+   "explanation": "It acts on AMPA, NMDA, kainate and metabotropic receptors."
+  },
+  {
+   "id": "b0243",
+   "topic": "neuro",
+   "question": "From which amino acid is serotonin made?",
+   "options": [
+    "Histidine",
+    "Tryptophan",
+    "Tyrosine",
+    "Glutamate"
+   ],
+   "answer": 1,
+   "explanation": "Tryptophan hydroxylase controls the rate. Serotonin also gives melatonin."
+  },
+  {
+   "id": "b0244",
+   "topic": "neuro",
+   "question": "What is the rate-limiting enzyme of dopamine synthesis?",
+   "options": [
+    "Dopamine β-hydroxylase",
+    "DOPA decarboxylase",
+    "Monoamine oxidase",
+    "Tyrosine hydroxylase"
+   ],
+   "answer": 3,
+   "explanation": "It needs tetrahydrobiopterin."
+  },
+  {
+   "id": "b0245",
+   "topic": "neuro",
+   "question": "Why is L-DOPA given in Parkinson disease instead of dopamine?",
+   "options": [
+    "Dopamine cannot bind receptors",
+    "Dopamine is not made in the brain",
+    "L-DOPA blocks acetylcholine",
+    "L-DOPA crosses the blood–brain barrier"
+   ],
+   "answer": 3,
+   "explanation": "An amino acid transporter carries it across. It becomes dopamine in the brain."
+  },
+  {
+   "id": "b0246",
+   "topic": "neuro",
+   "question": "Which enzyme breaks down acetylcholine in the synapse?",
+   "options": [
+    "Acetylcholinesterase",
+    "Monoamine oxidase",
+    "COMT",
+    "Choline acetyltransferase"
+   ],
+   "answer": 0,
+   "explanation": "Organophosphates block it."
+  },
+  {
+   "id": "b0247",
+   "topic": "neuro",
+   "question": "Which ion entry triggers the release of neurotransmitter?",
+   "options": [
+    "Na⁺",
+    "Ca²⁺",
+    "K⁺",
+    "Cl⁻"
+   ],
+   "answer": 1,
+   "explanation": "It binds synaptotagmin, and SNARE proteins fuse the vesicle."
+  },
+  {
+   "id": "b0248",
+   "topic": "neuro",
+   "question": "Botulinum toxin causes paralysis by:",
+   "options": [
+    "Opening sodium channels",
+    "Cutting SNARE proteins",
+    "Destroying acetylcholine receptors",
+    "Blocking acetylcholinesterase"
+   ],
+   "answer": 1,
+   "explanation": "Acetylcholine cannot be released at the nerve ending."
+  },
+  {
+   "id": "b0249",
+   "topic": "neuro",
+   "question": "Which protein forms the plaques outside neurons in Alzheimer disease?",
+   "options": [
+    "α-Synuclein",
+    "Prion protein",
+    "Huntingtin",
+    "Amyloid-β"
+   ],
+   "answer": 3,
+   "explanation": "Tau forms the tangles inside neurons."
+  },
+  {
+   "id": "b0250",
+   "topic": "neuro",
+   "question": "Which protein is the main part of Lewy bodies?",
+   "options": [
+    "Amyloid-β",
+    "Tau",
+    "α-Synuclein",
+    "Myelin basic protein"
+   ],
+   "answer": 2,
+   "explanation": "Lewy bodies are typical of Parkinson disease."
+  },
+  {
+   "id": "b0251",
+   "topic": "tech",
+   "question": "In SDS-PAGE, proteins separate mainly by:",
+   "options": [
+    "Isoelectric point",
+    "Native charge",
+    "Shape",
+    "Size"
+   ],
+   "answer": 3,
+   "explanation": "SDS unfolds proteins and gives them a similar charge per mass."
+  },
+  {
+   "id": "b0252",
+   "topic": "tech",
+   "question": "In gel filtration, which proteins leave the column first?",
+   "options": [
+    "The largest",
+    "The smallest",
+    "The most negative",
+    "The most hydrophobic"
+   ],
+   "answer": 0,
+   "explanation": "Large proteins cannot enter the pores, so they take a shorter path."
+  },
+  {
+   "id": "b0253",
+   "topic": "tech",
+   "question": "At pH 7, which protein binds an anion exchanger best?",
+   "options": [
+    "One with pI 11",
+    "One with pI 5",
+    "One with pI 9",
+    "One with pI 7"
+   ],
+   "answer": 1,
+   "explanation": "Above its pI a protein is negative, so it binds the positive resin."
+  },
+  {
+   "id": "b0254",
+   "topic": "tech",
+   "question": "How is a His-tagged protein usually eluted from a nickel column?",
+   "options": [
+    "With imidazole",
+    "With ammonium sulfate",
+    "With ethanol",
+    "With SDS"
+   ],
+   "answer": 0,
+   "explanation": "Imidazole competes with the histidines for nickel."
+  },
+  {
+   "id": "b0255",
+   "topic": "tech",
+   "question": "Which reaction does Taq polymerase carry out in PCR?",
+   "options": [
+    "Separates DNA strands",
+    "Makes RNA copies",
+    "Joins primers together",
+    "Extends primers at about 72 °C"
+   ],
+   "answer": 3,
+   "explanation": "It comes from Thermus aquaticus and survives the 95 °C step."
+  },
+  {
+   "id": "b0256",
+   "topic": "tech",
+   "question": "How many copies come from one DNA molecule after 10 perfect PCR cycles?",
+   "options": [
+    "100",
+    "1,024",
+    "10",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Each cycle doubles the DNA, so the number is 2¹⁰."
+  },
+  {
+   "id": "b0257",
+   "topic": "tech",
+   "question": "Which nucleotides stop the chain in Sanger sequencing?",
+   "options": [
+    "Deoxynucleotides",
+    "Ribonucleotides",
+    "Methylated nucleotides",
+    "Dideoxynucleotides"
+   ],
+   "answer": 3,
+   "explanation": "They lack the 3′-OH needed for the next bond."
+  },
+  {
+   "id": "b0258",
+   "topic": "tech",
+   "question": "In a sandwich ELISA, the antigen is held between:",
+   "options": [
+    "Two DNA strands",
+    "Two antibodies",
+    "Two enzymes",
+    "Two membranes"
+   ],
+   "answer": 1,
+   "explanation": "One antibody captures it and the second, linked to an enzyme, detects it."
+  },
+  {
+   "id": "b0259",
+   "topic": "tech",
+   "question": "What does the Bradford assay measure?",
+   "options": [
+    "DNA purity",
+    "Protein concentration",
+    "Enzyme specificity",
+    "Lipid content"
+   ],
+   "answer": 1,
+   "explanation": "Coomassie dye turns blue when it binds protein and is read at 595 nm."
+  },
+  {
+   "id": "b0260",
+   "topic": "tech",
+   "question": "Pure double-stranded DNA has an A260/A280 ratio of about:",
+   "options": [
+    "0.6",
+    "1.0",
+    "3.0",
+    "1.8"
+   ],
+   "answer": 3,
+   "explanation": "Pure RNA is near 2.0. Protein lowers the ratio."
+  },
+  {
+   "id": "b0261",
+   "topic": "rdna",
+   "question": "What do type II restriction enzymes do?",
+   "options": [
+    "Unwind DNA",
+    "Cut DNA at specific sequences",
+    "Join DNA fragments",
+    "Copy RNA into DNA"
+   ],
+   "answer": 1,
+   "explanation": "Most recognize short palindromes. EcoRI cuts GAATTC."
+  },
+  {
+   "id": "b0262",
+   "topic": "rdna",
+   "question": "Which enzyme makes cDNA from mRNA?",
+   "options": [
+    "RNA polymerase",
+    "Reverse transcriptase",
+    "DNA gyrase",
+    "Taq polymerase"
+   ],
+   "answer": 1,
+   "explanation": "cDNA has no introns, so bacteria can express it."
+  },
+  {
+   "id": "b0263",
+   "topic": "rdna",
+   "question": "What is needed for a plasmid to copy itself in a host?",
+   "options": [
+    "A telomere",
+    "A poly(A) signal",
+    "A centromere",
+    "An origin of replication"
+   ],
+   "answer": 3,
+   "explanation": "Useful plasmids also carry a selectable marker and cloning sites."
+  },
+  {
+   "id": "b0264",
+   "topic": "rdna",
+   "question": "In blue–white screening with X-gal, white colonies usually contain:",
+   "options": [
+    "No plasmid",
+    "A plasmid with an insert",
+    "A plasmid without an insert",
+    "Active β-galactosidase"
+   ],
+   "answer": 1,
+   "explanation": "The insert interrupts lacZα, so X-gal stays colorless."
+  },
+  {
+   "id": "b0265",
+   "topic": "rdna",
+   "question": "What guides Cas9 to its target?",
+   "options": [
+    "A restriction site",
+    "A guide RNA",
+    "A zinc finger",
+    "An antibody"
+   ],
+   "answer": 1,
+   "explanation": "The guide pairs with about 20 bases of the target."
+  },
+  {
+   "id": "b0266",
+   "topic": "rdna",
+   "question": "Which short sequence next to the target does SpCas9 need?",
+   "options": [
+    "NGG",
+    "AUG",
+    "AAUAAA",
+    "TATA"
+   ],
+   "answer": 0,
+   "explanation": "This is the protospacer adjacent motif (PAM)."
+  },
+  {
+   "id": "b0267",
+   "topic": "rdna",
+   "question": "How do cells usually repair a Cas9 cut when no template is given?",
+   "options": [
+    "Homologous recombination",
+    "Non-homologous end joining",
+    "Mismatch repair",
+    "Photoreactivation"
+   ],
+   "answer": 1,
+   "explanation": "Small insertions or deletions often result and disrupt the gene."
+  },
+  {
+   "id": "b0268",
+   "topic": "rdna",
+   "question": "Which inducer switches on lac promoters in protein expression?",
+   "options": [
+    "X-gal",
+    "Imidazole",
+    "IPTG",
+    "Ampicillin"
+   ],
+   "answer": 2,
+   "explanation": "It mimics allolactose but the cell does not break it down."
+  },
+  {
+   "id": "b0269",
+   "topic": "rdna",
+   "question": "Which bacterium is used to move genes into plants?",
+   "options": [
+    "Agrobacterium tumefaciens",
+    "Bacillus subtilis",
+    "Thermus aquaticus",
+    "Escherichia coli"
+   ],
+   "answer": 0,
+   "explanation": "It transfers T-DNA from its Ti plasmid into the plant genome."
+  },
+  {
+   "id": "b0270",
+   "topic": "rdna",
+   "question": "What makes Golden Rice golden?",
+   "options": [
+    "Extra iron",
+    "β-Carotene made in the grain",
+    "Chlorophyll",
+    "Anthocyanin"
+   ],
+   "answer": 1,
+   "explanation": "Added genes complete the carotenoid pathway in the endosperm, to supply provitamin A."
+  },
+  {
+   "id": "b0271",
+   "topic": "omics",
+   "question": "What does proteomics study?",
+   "options": [
+    "All small molecules in a sample",
+    "All lipids only",
+    "The full set of proteins in a sample",
+    "All the genes of an organism"
+   ],
+   "answer": 2,
+   "explanation": "It changes with cell type and conditions, unlike the genome."
+  },
+  {
+   "id": "b0272",
+   "topic": "omics",
+   "question": "Which technique is central to modern proteomics?",
+   "options": [
+    "Gram staining",
+    "Karyotyping",
+    "Mass spectrometry",
+    "Southern blotting"
+   ],
+   "answer": 2,
+   "explanation": "Peptides are identified from their mass and fragments."
+  },
+  {
+   "id": "b0273",
+   "topic": "omics",
+   "question": "Which enzyme is used most to cut proteins before mass spectrometry?",
+   "options": [
+    "Amylase",
+    "Trypsin",
+    "Pepsin",
+    "DNase"
+   ],
+   "answer": 1,
+   "explanation": "It cuts after lysine and arginine, which gives peptides of useful size and charge."
+  },
+  {
+   "id": "b0274",
+   "topic": "omics",
+   "question": "Which method measures the transcripts of a whole sample by sequencing?",
+   "options": [
+    "ELISA",
+    "RNA-seq",
+    "Western blot",
+    "ChIP"
+   ],
+   "answer": 1,
+   "explanation": "It has largely replaced microarrays."
+  },
+  {
+   "id": "b0275",
+   "topic": "omics",
+   "question": "What does BLAST do?",
+   "options": [
+    "Finds similar sequences in a database",
+    "Sequences DNA",
+    "Predicts drug doses",
+    "Draws metabolic pathways"
+   ],
+   "answer": 0,
+   "explanation": "Its E-value estimates how many hits that good would appear by chance."
+  },
+  {
+   "id": "b0276",
+   "topic": "omics",
+   "question": "In a BLAST search, which E-value shows the most significant match?",
+   "options": [
+    "10",
+    "0.5",
+    "1",
+    "1 × 10⁻⁵⁰"
+   ],
+   "answer": 3,
+   "explanation": "Smaller values mean a chance match is less likely."
+  },
+  {
+   "id": "b0277",
+   "topic": "omics",
+   "question": "What does ChIP-seq map?",
+   "options": [
+    "Which lipids are in a membrane",
+    "Where a protein binds on DNA",
+    "How fast an enzyme works",
+    "Which proteins bind each other"
+   ],
+   "answer": 1,
+   "explanation": "An antibody pulls down the protein with its DNA, which is then sequenced."
+  },
+  {
+   "id": "b0278",
+   "topic": "omics",
+   "question": "Which method is best suited to volatile metabolites such as aroma compounds?",
+   "options": [
+    "Northern blot",
+    "Gel filtration",
+    "GC–MS",
+    "SDS-PAGE"
+   ],
+   "answer": 2,
+   "explanation": "The compounds must vaporize without breaking down. Others can be made volatile by derivatization."
+  },
+  {
+   "id": "b0279",
+   "topic": "omics",
+   "question": "A volcano plot shows:",
+   "options": [
+    "Mass against charge",
+    "Fold change against statistical significance",
+    "Km against Vmax",
+    "Temperature against time"
+   ],
+   "answer": 1,
+   "explanation": "Genes at the upper left and right change strongly and significantly."
+  },
+  {
+   "id": "b0280",
+   "topic": "omics",
+   "question": "Why are p-values adjusted when thousands of genes are tested?",
+   "options": [
+    "To raise the fold change",
+    "To limit false positives",
+    "To remove outliers",
+    "To shorten the analysis"
+   ],
+   "answer": 1,
+   "explanation": "With 20,000 tests at p < 0.05, about 1,000 would pass by chance alone."
+  },
+  {
+   "id": "b0281",
+   "topic": "photo",
+   "question": "Where do the light reactions of photosynthesis take place?",
+   "options": [
+    "Stroma",
+    "Thylakoid membranes",
+    "Mitochondrial matrix",
+    "Outer chloroplast membrane"
+   ],
+   "answer": 1,
+   "explanation": "The Calvin cycle takes place in the stroma."
+  },
+  {
+   "id": "b0282",
+   "topic": "photo",
+   "question": "Where does the oxygen released in photosynthesis come from?",
+   "options": [
+    "Glucose",
+    "NADPH",
+    "Carbon dioxide",
+    "Water"
+   ],
+   "answer": 3,
+   "explanation": "Photosystem II splits water at a manganese cluster (Mn₄CaO₅)."
+  },
+  {
+   "id": "b0283",
+   "topic": "photo",
+   "question": "What do the light reactions make for the Calvin cycle?",
+   "options": [
+    "Glucose and O₂",
+    "FADH₂ and GTP",
+    "ATP and NADH",
+    "ATP and NADPH"
+   ],
+   "answer": 3,
+   "explanation": "Both are used in the stroma to turn CO₂ into sugar."
+  },
+  {
+   "id": "b0284",
+   "topic": "photo",
+   "question": "Which enzyme fixes CO₂ in the Calvin cycle?",
+   "options": [
+    "Rubisco",
+    "PEP carboxylase",
+    "Carbonic anhydrase",
+    "Pyruvate carboxylase"
+   ],
+   "answer": 0,
+   "explanation": "It joins CO₂ to ribulose 1,5-bisphosphate."
+  },
+  {
+   "id": "b0285",
+   "topic": "photo",
+   "question": "What is the first stable product of CO₂ fixation in C3 plants?",
+   "options": [
+    "3-Phosphoglycerate",
+    "Malate",
+    "Glucose",
+    "Oxaloacetate"
+   ],
+   "answer": 0,
+   "explanation": "Each CO₂ gives two molecules of it."
+  },
+  {
+   "id": "b0286",
+   "topic": "photo",
+   "question": "Which photosystem has the reaction center P680?",
+   "options": [
+    "Photosystem I",
+    "Both",
+    "Neither",
+    "Photosystem II"
+   ],
+   "answer": 3,
+   "explanation": "Photosystem I has P700."
+  },
+  {
+   "id": "b0287",
+   "topic": "photo",
+   "question": "What does cyclic electron flow around photosystem I make?",
+   "options": [
+    "NADPH and O₂",
+    "O₂ and ATP",
+    "ATP only",
+    "NADPH only"
+   ],
+   "answer": 2,
+   "explanation": "It helps balance the ATP to NADPH ratio."
+  },
+  {
+   "id": "b0288",
+   "topic": "photo",
+   "question": "Photorespiration begins when Rubisco:",
+   "options": [
+    "Fixes nitrogen",
+    "Uses NADH instead of NADPH",
+    "Uses O₂ instead of CO₂",
+    "Loses its magnesium"
+   ],
+   "answer": 2,
+   "explanation": "It makes 2-phosphoglycolate, which costs energy to recycle."
+  },
+  {
+   "id": "b0289",
+   "topic": "photo",
+   "question": "Which enzyme first captures bicarbonate in C4 plants?",
+   "options": [
+    "Phosphofructokinase",
+    "Rubisco",
+    "Malic enzyme",
+    "PEP carboxylase"
+   ],
+   "answer": 3,
+   "explanation": "It does not react with O₂. It works in mesophyll cells."
+  },
+  {
+   "id": "b0290",
+   "topic": "photo",
+   "question": "How do CAM plants save water?",
+   "options": [
+    "They have no stomata",
+    "They do not use Rubisco",
+    "They open stomata and take up CO₂ at night",
+    "They fix CO₂ only at noon"
+   ],
+   "answer": 2,
+   "explanation": "CO₂ is stored as malate in the vacuole and used by day."
+  },
+  {
+   "id": "b0291",
+   "topic": "plant",
+   "question": "Which enzyme starts the phenylpropanoid pathway?",
+   "options": [
+    "Chalcone synthase",
+    "Cellulose synthase",
+    "Phenylalanine ammonia-lyase",
+    "Tyrosinase"
+   ],
+   "answer": 2,
+   "explanation": "PAL turns phenylalanine into trans-cinnamic acid."
+  },
+  {
+   "id": "b0292",
+   "topic": "plant",
+   "question": "Which enzyme starts the flavonoid branch?",
+   "options": [
+    "Rubisco",
+    "Nitrogenase",
+    "Chalcone synthase",
+    "Phenylalanine ammonia-lyase"
+   ],
+   "answer": 2,
+   "explanation": "It joins p-coumaroyl-CoA with three malonyl-CoA."
+  },
+  {
+   "id": "b0293",
+   "topic": "plant",
+   "question": "Which pathway makes phenylalanine, tyrosine and tryptophan in plants?",
+   "options": [
+    "Urea cycle",
+    "Mevalonate pathway",
+    "Shikimate pathway",
+    "Calvin cycle"
+   ],
+   "answer": 2,
+   "explanation": "Animals lack it, so phenylalanine and tryptophan are essential in the diet."
+  },
+  {
+   "id": "b0294",
+   "topic": "plant",
+   "question": "Glyphosate kills plants by inhibiting:",
+   "options": [
+    "Nitrate reductase",
+    "Rubisco",
+    "Acetolactate synthase",
+    "EPSP synthase"
+   ],
+   "answer": 3,
+   "explanation": "This is a step of the shikimate pathway."
+  },
+  {
+   "id": "b0295",
+   "topic": "plant",
+   "question": "Which enzyme turns N₂ into ammonia?",
+   "options": [
+    "Glutamine synthetase",
+    "Nitrogenase",
+    "Nitrate reductase",
+    "Urease"
+   ],
+   "answer": 1,
+   "explanation": "It is damaged by oxygen. Legume nodules protect it with leghemoglobin."
+  },
+  {
+   "id": "b0296",
+   "topic": "plant",
+   "question": "Which is the direct precursor of the hormone ethylene?",
+   "options": [
+    "Linolenic acid",
+    "Tryptophan",
+    "Mevalonate",
+    "ACC (1-aminocyclopropane-1-carboxylate)"
+   ],
+   "answer": 3,
+   "explanation": "ACC is made from S-adenosylmethionine by ACC synthase."
+  },
+  {
+   "id": "b0297",
+   "topic": "plant",
+   "question": "Which plant hormone closes stomata in drought?",
+   "options": [
+    "Cytokinin",
+    "Abscisic acid",
+    "Gibberellin",
+    "Auxin"
+   ],
+   "answer": 1,
+   "explanation": "It makes guard cells lose ions and water."
+  },
+  {
+   "id": "b0298",
+   "topic": "plant",
+   "question": "All terpenoids are built from units with how many carbons?",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "The units are isopentenyl diphosphate (IPP) and its isomer DMAPP."
+  },
+  {
+   "id": "b0299",
+   "topic": "plant",
+   "question": "Where does the MEP pathway of isoprenoid synthesis operate in plants?",
+   "options": [
+    "Vacuole",
+    "Nucleus",
+    "Cytosol",
+    "Plastids"
+   ],
+   "answer": 3,
+   "explanation": "The mevalonate pathway operates in the cytosol."
+  },
+  {
+   "id": "b0300",
+   "topic": "plant",
+   "question": "In which form is sugar mainly carried in the phloem of most plants?",
+   "options": [
+    "Starch",
+    "Glucose",
+    "Fructose 6-phosphate",
+    "Sucrose"
+   ],
+   "answer": 3,
+   "explanation": "Sucrose is non-reducing, so it is less reactive on the way."
+  },
+  {
+   "id": "b0301",
+   "topic": "detox",
+   "question": "Which enzyme turns superoxide into hydrogen peroxide?",
+   "options": [
+    "Catalase",
+    "Superoxide dismutase",
+    "Peroxiredoxin",
+    "Glutathione reductase"
+   ],
+   "answer": 1,
+   "explanation": "Two superoxide ions give H₂O₂ and O₂."
+  },
+  {
+   "id": "b0302",
+   "topic": "detox",
+   "question": "Which enzyme breaks hydrogen peroxide into water and oxygen?",
+   "options": [
+    "Xanthine oxidase",
+    "Catalase",
+    "Superoxide dismutase",
+    "NADPH oxidase"
+   ],
+   "answer": 1,
+   "explanation": "It is found mainly in peroxisomes and contains heme."
+  },
+  {
+   "id": "b0303",
+   "topic": "detox",
+   "question": "Which trace element does glutathione peroxidase contain?",
+   "options": [
+    "Manganese",
+    "Selenium",
+    "Zinc",
+    "Copper"
+   ],
+   "answer": 1,
+   "explanation": "It is present as selenocysteine in the active site."
+  },
+  {
+   "id": "b0304",
+   "topic": "detox",
+   "question": "What keeps glutathione in its reduced form?",
+   "options": [
+    "Vitamin D",
+    "ATP, through a kinase",
+    "NADH, through catalase",
+    "NADPH, through glutathione reductase"
+   ],
+   "answer": 3,
+   "explanation": "This is why red cells lacking G6PD are easily damaged by oxidants."
+  },
+  {
+   "id": "b0305",
+   "topic": "detox",
+   "question": "Which reaction makes hydroxyl radicals from Fe²⁺ and H₂O₂?",
+   "options": [
+    "Edman reaction",
+    "Maillard reaction",
+    "Fenton reaction",
+    "Cori reaction"
+   ],
+   "answer": 2,
+   "explanation": "The hydroxyl radical is the most reactive oxygen species in cells."
+  },
+  {
+   "id": "b0306",
+   "topic": "detox",
+   "question": "Which vitamin stops lipid peroxidation chains in membranes?",
+   "options": [
+    "Vitamin B1",
+    "Vitamin K",
+    "Vitamin D",
+    "Vitamin E"
+   ],
+   "answer": 3,
+   "explanation": "Vitamin C can restore it to its active form."
+  },
+  {
+   "id": "b0307",
+   "topic": "detox",
+   "question": "What do cytochrome P450 enzymes usually do in phase I?",
+   "options": [
+    "Add glutathione",
+    "Add an oxygen atom to the drug",
+    "Add an acetyl group",
+    "Add glucuronic acid"
+   ],
+   "answer": 1,
+   "explanation": "Hydroxylation is typical. The other choices are phase II reactions."
+  },
+  {
+   "id": "b0308",
+   "topic": "detox",
+   "question": "Which is a phase II reaction?",
+   "options": [
+    "Oxidation by CYP2E1",
+    "Glucuronidation",
+    "Reduction by cytochrome P450 reductase",
+    "Hydroxylation by CYP3A4"
+   ],
+   "answer": 1,
+   "explanation": "Conjugation makes the compound more water soluble."
+  },
+  {
+   "id": "b0309",
+   "topic": "detox",
+   "question": "Which antidote restores glutathione after paracetamol (acetaminophen) overdose?",
+   "options": [
+    "Atropine",
+    "N-Acetylcysteine",
+    "Vitamin K",
+    "Naloxone"
+   ],
+   "answer": 1,
+   "explanation": "It supplies cysteine. Glutathione removes the toxic product NAPQI."
+  },
+  {
+   "id": "b0310",
+   "topic": "detox",
+   "question": "Which enzyme turns ethanol into acetaldehyde in the liver?",
+   "options": [
+    "Aldehyde dehydrogenase",
+    "Lactate dehydrogenase",
+    "Alcohol dehydrogenase",
+    "Catechol oxidase"
+   ],
+   "answer": 2,
+   "explanation": "Aldehyde dehydrogenase then makes acetate. Disulfiram blocks that second step."
+  },
+  {
+   "id": "b0311",
+   "topic": "cancer",
+   "question": "Which enzymes carry out apoptosis?",
+   "options": [
+    "Topoisomerases",
+    "Caspases",
+    "Kinases of glycolysis",
+    "Lipases"
+   ],
+   "answer": 1,
+   "explanation": "They are cysteine proteases that cut after aspartate."
+  },
+  {
+   "id": "b0312",
+   "topic": "cancer",
+   "question": "Which protein leaving mitochondria helps start apoptosis?",
+   "options": [
+    "Hemoglobin",
+    "Citrate synthase",
+    "Ferritin",
+    "Cytochrome c"
+   ],
+   "answer": 3,
+   "explanation": "It joins Apaf-1 to form the apoptosome, which activates caspase-9."
+  },
+  {
+   "id": "b0313",
+   "topic": "cancer",
+   "question": "What does Bcl-2 do?",
+   "options": [
+    "Starts apoptosis",
+    "Cuts caspases",
+    "Prevents apoptosis",
+    "Copies DNA"
+   ],
+   "answer": 2,
+   "explanation": "Bax and Bak have the opposite effect."
+  },
+  {
+   "id": "b0314",
+   "topic": "cancer",
+   "question": "Which tumor suppressor stops the cell cycle after DNA damage and is often mutated in cancer?",
+   "options": [
+    "p53",
+    "Ras",
+    "Cyclin D",
+    "Myc"
+   ],
+   "answer": 0,
+   "explanation": "It raises p21, which inhibits cyclin-dependent kinases."
+  },
+  {
+   "id": "b0315",
+   "topic": "cancer",
+   "question": "What does the retinoblastoma protein (Rb) hold back?",
+   "options": [
+    "Caspase-3",
+    "E2F transcription factors",
+    "DNA ligase",
+    "Insulin"
+   ],
+   "answer": 1,
+   "explanation": "When CDKs phosphorylate Rb, E2F is released and the cell enters S phase."
+  },
+  {
+   "id": "b0316",
+   "topic": "cancer",
+   "question": "The Warburg effect describes tumor cells that:",
+   "options": [
+    "Stop using glucose",
+    "Rely only on fatty acids",
+    "Cannot make ATP",
+    "Turn glucose to lactate even with oxygen present"
+   ],
+   "answer": 3,
+   "explanation": "High glucose uptake is the basis of FDG-PET scans."
+  },
+  {
+   "id": "b0317",
+   "topic": "cancer",
+   "question": "Imatinib treats chronic myeloid leukemia by inhibiting:",
+   "options": [
+    "Aromatase",
+    "DNA polymerase",
+    "BCR-ABL tyrosine kinase",
+    "The proteasome"
+   ],
+   "answer": 2,
+   "explanation": "BCR-ABL comes from the t(9;22) Philadelphia chromosome."
+  },
+  {
+   "id": "b0318",
+   "topic": "cancer",
+   "question": "An oncogene arises from a:",
+   "options": [
+    "Silent mutation",
+    "Gene for a ribosomal RNA",
+    "Tumor suppressor with a loss of function",
+    "Proto-oncogene with a gain of function"
+   ],
+   "answer": 3,
+   "explanation": "One altered copy can be enough. Tumor suppressors usually need both copies lost."
+  },
+  {
+   "id": "b0319",
+   "topic": "cancer",
+   "question": "How does paclitaxel (Taxol) stop cell division?",
+   "options": [
+    "It breaks down microtubules",
+    "It blocks DNA ligase",
+    "It inhibits ribosomes",
+    "It stabilizes microtubules"
+   ],
+   "answer": 3,
+   "explanation": "Colchicine and vinca alkaloids prevent microtubules from forming."
+  },
+  {
+   "id": "b0320",
+   "topic": "cancer",
+   "question": "Which proteins activate cyclin-dependent kinases?",
+   "options": [
+    "Cyclins",
+    "Histones",
+    "Caspases",
+    "Chaperonins"
+   ],
+   "answer": 0,
+   "explanation": "Cyclin levels rise and fall through the cell cycle."
+  },
+  {
+   "id": "b0321",
+   "topic": "muscle",
+   "question": "Which sequence repeats along collagen chains?",
+   "options": [
+    "Ala-X-X",
+    "Pro-Gly-Gly-Ser",
+    "Cys-X-X-Cys",
+    "Gly-X-Y"
+   ],
+   "answer": 3,
+   "explanation": "Only glycine fits in the center of the triple helix. X is often proline and Y hydroxyproline."
+  },
+  {
+   "id": "b0322",
+   "topic": "muscle",
+   "question": "Which vitamin do prolyl and lysyl hydroxylases need?",
+   "options": [
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12",
+    "Vitamin A"
+   ],
+   "answer": 0,
+   "explanation": "It keeps their iron in the Fe²⁺ state."
+  },
+  {
+   "id": "b0323",
+   "topic": "muscle",
+   "question": "Which metal does lysyl oxidase need to crosslink collagen?",
+   "options": [
+    "Selenium",
+    "Copper",
+    "Zinc",
+    "Cobalt"
+   ],
+   "answer": 1,
+   "explanation": "It turns lysine side chains into reactive aldehydes."
+  },
+  {
+   "id": "b0324",
+   "topic": "muscle",
+   "question": "Osteogenesis imperfecta is usually caused by mutations in:",
+   "options": [
+    "Elastin",
+    "Type I collagen",
+    "Keratin",
+    "Type IV collagen"
+   ],
+   "answer": 1,
+   "explanation": "Type I collagen is the main protein of bone. Type IV is affected in Alport syndrome."
+  },
+  {
+   "id": "b0325",
+   "topic": "muscle",
+   "question": "Which protein is defective in Marfan syndrome?",
+   "options": [
+    "Keratin 5",
+    "Collagen II",
+    "Fibrillin-1",
+    "Dystrophin"
+   ],
+   "answer": 2,
+   "explanation": "It forms microfibrils that support elastin."
+  },
+  {
+   "id": "b0326",
+   "topic": "muscle",
+   "question": "Which ion starts contraction by binding troponin C?",
+   "options": [
+    "Na⁺",
+    "K⁺",
+    "Mg²⁺",
+    "Ca²⁺"
+   ],
+   "answer": 3,
+   "explanation": "Tropomyosin then moves away from the myosin sites on actin."
+  },
+  {
+   "id": "b0327",
+   "topic": "muscle",
+   "question": "What makes myosin let go of actin?",
+   "options": [
+    "Binding of ADP",
+    "Binding of ATP",
+    "Release of phosphate",
+    "Loss of calcium from myosin"
+   ],
+   "answer": 1,
+   "explanation": "Without ATP the heads stay attached, as in rigor mortis."
+  },
+  {
+   "id": "b0328",
+   "topic": "muscle",
+   "question": "Which protein is missing in Duchenne muscular dystrophy?",
+   "options": [
+    "Desmin",
+    "Titin",
+    "Dystrophin",
+    "Myosin"
+   ],
+   "answer": 2,
+   "explanation": "It links the cytoskeleton to the membrane and matrix. The gene is on the X chromosome."
+  },
+  {
+   "id": "b0329",
+   "topic": "muscle",
+   "question": "Which filaments are made of tubulin?",
+   "options": [
+    "Thick filaments",
+    "Microtubules",
+    "Microfilaments",
+    "Intermediate filaments"
+   ],
+   "answer": 1,
+   "explanation": "They are built from α- and β-tubulin dimers and use GTP."
+  },
+  {
+   "id": "b0330",
+   "topic": "muscle",
+   "question": "Which motor protein walks toward the plus end of microtubules in most cases?",
+   "options": [
+    "Myosin II",
+    "Dynein",
+    "Actin",
+    "Kinesin"
+   ],
+   "answer": 3,
+   "explanation": "Dynein moves cargo toward the minus end."
+  },
+  {
+   "id": "b0331",
+   "topic": "enzclass",
+   "question": "How many main classes does the current EC system have?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Class 7, the translocases, was added in 2018. Older textbooks list only six."
+  },
+  {
+   "id": "b0332",
+   "topic": "enzclass",
+   "question": "Hexokinase moves a phosphate group from ATP to glucose. Which EC class is it in?",
+   "options": [
+    "Ligases (EC 6)",
+    "Lyases (EC 4)",
+    "Hydrolases (EC 3)",
+    "Transferases (EC 2)"
+   ],
+   "answer": 3,
+   "explanation": "Kinases transfer phosphate. The class describes the reaction, not the use of ATP."
+  },
+  {
+   "id": "b0333",
+   "topic": "enzclass",
+   "question": "Lactate dehydrogenase belongs to which EC class?",
+   "options": [
+    "Lyases (EC 4)",
+    "Oxidoreductases (EC 1)",
+    "Isomerases (EC 5)",
+    "Transferases (EC 2)"
+   ],
+   "answer": 1,
+   "explanation": "It moves hydrogen and electrons between lactate and NAD⁺."
+  },
+  {
+   "id": "b0334",
+   "topic": "enzclass",
+   "question": "Which class removes a group without using water, often leaving a double bond?",
+   "options": [
+    "Lyases",
+    "Transferases",
+    "Hydrolases",
+    "Oxidoreductases"
+   ],
+   "answer": 0,
+   "explanation": "Fumarase and pyruvate decarboxylase are examples."
+  },
+  {
+   "id": "b0335",
+   "topic": "enzclass",
+   "question": "Which class do trypsin and lipase share?",
+   "options": [
+    "Ligases",
+    "Hydrolases",
+    "Isomerases",
+    "Lyases"
+   ],
+   "answer": 1,
+   "explanation": "Both split bonds by adding water."
+  },
+  {
+   "id": "b0336",
+   "topic": "enzclass",
+   "question": "What does the fourth number of an EC code usually identify?",
+   "options": [
+    "The molecular mass",
+    "The species it came from",
+    "The main class",
+    "The specific substrate or enzyme"
+   ],
+   "answer": 3,
+   "explanation": "The first number gives the class and the next two narrow down the reaction."
+  },
+  {
+   "id": "b0337",
+   "topic": "enzclass",
+   "question": "Two isoenzymes that catalyze the same reaction have:",
+   "options": [
+    "No EC number",
+    "EC numbers that differ in the first digit",
+    "EC numbers based on their tissue",
+    "The same EC number"
+   ],
+   "answer": 3,
+   "explanation": "EC numbers describe reactions, so the source and isoenzyme must be stated separately."
+  },
+  {
+   "id": "b0338",
+   "topic": "enzclass",
+   "question": "What is an apoenzyme?",
+   "options": [
+    "The cofactor alone",
+    "An enzyme bound to its inhibitor",
+    "The enzyme with its cofactor",
+    "The protein part without its cofactor"
+   ],
+   "answer": 3,
+   "explanation": "Adding the cofactor gives the active holoenzyme."
+  },
+  {
+   "id": "b0339",
+   "topic": "enzclass",
+   "question": "Which model says the active site changes shape when the substrate binds?",
+   "options": [
+    "Collision model",
+    "Induced fit",
+    "Lock and key",
+    "Fluid mosaic"
+   ],
+   "answer": 1,
+   "explanation": "Koshland proposed it. Hexokinase closing around glucose is a well-known example."
+  },
+  {
+   "id": "b0340",
+   "topic": "enzclass",
+   "question": "Who proposed the lock-and-key model?",
+   "options": [
+    "Leonor Michaelis",
+    "Emil Fischer",
+    "James Sumner",
+    "Daniel Koshland"
+   ],
+   "answer": 1,
+   "explanation": "He proposed it in 1894 to explain enzyme specificity."
+  },
+  {
+   "id": "b0341",
+   "topic": "enzclass",
+   "question": "Which was the first enzyme to be crystallized?",
+   "options": [
+    "Pepsin",
+    "Catalase",
+    "Urease",
+    "Lysozyme"
+   ],
+   "answer": 2,
+   "explanation": "James Sumner crystallized it from jack beans in 1926, which showed that an enzyme can be a protein."
+  },
+  {
+   "id": "b0342",
+   "topic": "enzclass",
+   "question": "Aconitase makes only one isomer of isocitrate from citrate, a symmetrical molecule. What explains this?",
+   "options": [
+    "Citrate binds at three points on the enzyme",
+    "The reaction takes place in the membrane",
+    "Citrate is chiral",
+    "Water adds at random"
+   ],
+   "answer": 0,
+   "explanation": "Ogston's three-point attachment explains how an enzyme tells apart two identical groups."
+  },
+  {
+   "id": "b0343",
+   "topic": "kinetics",
+   "question": "At [S] = Km, the initial velocity is:",
+   "options": [
+    "Half of Vmax",
+    "Zero",
+    "Equal to Vmax",
+    "One tenth of Vmax"
+   ],
+   "answer": 0,
+   "explanation": "Putting [S] = Km into the Michaelis–Menten equation gives Vmax/2."
+  },
+  {
+   "id": "b0344",
+   "topic": "kinetics",
+   "question": "What percentage of Vmax is reached when [S] = 9 × Km?",
+   "options": [
+    "99%",
+    "90%",
+    "75%",
+    "50%"
+   ],
+   "answer": 1,
+   "explanation": "v/Vmax = 9/(1 + 9) = 0.9."
+  },
+  {
+   "id": "b0345",
+   "topic": "kinetics",
+   "question": "Which change in [S] takes an enzyme with hyperbolic kinetics from 10% to 90% of Vmax?",
+   "options": [
+    "2-fold",
+    "10-fold",
+    "81-fold",
+    "9-fold"
+   ],
+   "answer": 2,
+   "explanation": "10% needs Km/9 and 90% needs 9 Km, so the ratio is 81."
+  },
+  {
+   "id": "b0346",
+   "topic": "kinetics",
+   "question": "What assumption did Briggs and Haldane make?",
+   "options": [
+    "The substrate runs out quickly",
+    "Product binds more tightly than substrate",
+    "The concentration of ES stays constant",
+    "ES forms irreversibly"
+   ],
+   "answer": 2,
+   "explanation": "This steady-state assumption is more general than the rapid equilibrium one."
+  },
+  {
+   "id": "b0347",
+   "topic": "kinetics",
+   "question": "On a Lineweaver–Burk plot, what is the slope?",
+   "options": [
+    "1/Vmax",
+    "Km/Vmax",
+    "−1/Km",
+    "Vmax/Km"
+   ],
+   "answer": 1,
+   "explanation": "The y-intercept is 1/Vmax and the x-intercept is −1/Km."
+  },
+  {
+   "id": "b0348",
+   "topic": "kinetics",
+   "question": "A Lineweaver–Burk plot meets the y-axis at 0.05 min/µM. What is Vmax?",
+   "options": [
+    "0.05 µM/min",
+    "5 µM/min",
+    "50 µM/min",
+    "20 µM/min"
+   ],
+   "answer": 3,
+   "explanation": "Vmax = 1/0.05 = 20 µM/min."
+  },
+  {
+   "id": "b0349",
+   "topic": "kinetics",
+   "question": "A Lineweaver–Burk plot meets the x-axis at −4 mM⁻¹. What is Km?",
+   "options": [
+    "4 mM",
+    "0.4 mM",
+    "0.25 mM",
+    "2.5 mM"
+   ],
+   "answer": 2,
+   "explanation": "−1/Km = −4 mM⁻¹, so Km = 0.25 mM."
+  },
+  {
+   "id": "b0350",
+   "topic": "kinetics",
+   "question": "An enzyme at 2 µM has a Vmax of 600 µM/s. What is its kcat?",
+   "options": [
+    "1,200 s⁻¹",
+    "3 s⁻¹",
+    "300 s⁻¹",
+    "600 s⁻¹"
+   ],
+   "answer": 2,
+   "explanation": "kcat = Vmax/[E]total = 600/2."
+  },
+  {
+   "id": "b0351",
+   "topic": "kinetics",
+   "question": "About what is the upper limit of kcat/Km, set by diffusion?",
+   "options": [
+    "10¹⁵ to 10¹⁶ M⁻¹s⁻¹",
+    "10² to 10³ M⁻¹s⁻¹",
+    "10⁴ to 10⁵ M⁻¹s⁻¹",
+    "10⁸ to 10⁹ M⁻¹s⁻¹"
+   ],
+   "answer": 3,
+   "explanation": "Enzymes near this limit, such as triose phosphate isomerase, react almost every time they meet their substrate."
+  },
+  {
+   "id": "b0352",
+   "topic": "kinetics",
+   "question": "Why are initial velocities used in enzyme kinetics?",
+   "options": [
+    "Temperature does not matter then",
+    "The enzyme has not yet folded",
+    "Substrate is hardly used up and little product has formed",
+    "The reaction is at equilibrium"
+   ],
+   "answer": 2,
+   "explanation": "Later in the reaction, substrate loss, product inhibition and the reverse reaction slow the rate."
+  },
+  {
+   "id": "b0353",
+   "topic": "kinetics",
+   "question": "In a direct linear (Eisenthal and Cornish-Bowden) plot, Km and Vmax are read from:",
+   "options": [
+    "The area under a curve",
+    "The point where the lines cross",
+    "The slope of one line",
+    "The first data point"
+   ],
+   "answer": 1,
+   "explanation": "Each measurement gives one line. No reciprocals are needed, so errors are not distorted."
+  },
+  {
+   "id": "b0354",
+   "topic": "kinetics",
+   "question": "Which method studies reactions within milliseconds of mixing?",
+   "options": [
+    "Paper chromatography",
+    "End-point assay",
+    "Equilibrium dialysis",
+    "Stopped flow"
+   ],
+   "answer": 3,
+   "explanation": "It can show the burst of ES formation before the steady state."
+  },
+  {
+   "id": "b0355",
+   "topic": "inhib",
+   "question": "Adding a pure competitive inhibitor changes a Lineweaver–Burk plot so that lines:",
+   "options": [
+    "Cross on the y-axis",
+    "Are parallel",
+    "Cross on the x-axis",
+    "Do not change"
+   ],
+   "answer": 0,
+   "explanation": "1/Vmax stays the same while −1/Km moves closer to zero."
+  },
+  {
+   "id": "b0356",
+   "topic": "inhib",
+   "question": "Lines on a Lineweaver–Burk plot are parallel. Which inhibition is this?",
+   "options": [
+    "Irreversible",
+    "Uncompetitive",
+    "Pure noncompetitive",
+    "Competitive"
+   ],
+   "answer": 1,
+   "explanation": "Km and Vmax fall by the same factor, so the slope Km/Vmax does not change."
+  },
+  {
+   "id": "b0357",
+   "topic": "inhib",
+   "question": "An uncompetitive inhibitor binds:",
+   "options": [
+    "Only the free enzyme",
+    "Both E and ES equally",
+    "Only the ES complex",
+    "Only the product"
+   ],
+   "answer": 2,
+   "explanation": "Its site exists or opens only after the substrate has bound."
+  },
+  {
+   "id": "b0358",
+   "topic": "inhib",
+   "question": "A competitive inhibitor is present at a concentration equal to its Ki. The apparent Km becomes:",
+   "options": [
+    "Km",
+    "Km/2",
+    "2 × Km",
+    "10 × Km"
+   ],
+   "answer": 2,
+   "explanation": "Km(app) = Km(1 + [I]/Ki) = Km(1 + 1)."
+  },
+  {
+   "id": "b0359",
+   "topic": "inhib",
+   "question": "Which plot is commonly used to find Ki from 1/v against [I]?",
+   "options": [
+    "Arrhenius plot",
+    "Dixon plot",
+    "Hill plot",
+    "Scatchard plot"
+   ],
+   "answer": 1,
+   "explanation": "Lines for different substrate levels cross at −Ki for a competitive inhibitor."
+  },
+  {
+   "id": "b0360",
+   "topic": "inhib",
+   "question": "How can a competitive inhibitor be overcome?",
+   "options": [
+    "By removing substrate",
+    "By adding much more substrate",
+    "By adding more inhibitor",
+    "It cannot be overcome"
+   ],
+   "answer": 1,
+   "explanation": "High substrate wins the active site, so Vmax can still be reached."
+  },
+  {
+   "id": "b0361",
+   "topic": "inhib",
+   "question": "Penicillin acts as a suicide inhibitor of:",
+   "options": [
+    "The 30S ribosome",
+    "DNA gyrase",
+    "The transpeptidase that crosslinks cell walls",
+    "Dihydrofolate reductase"
+   ],
+   "answer": 2,
+   "explanation": "It forms a stable covalent bond with the active-site serine."
+  },
+  {
+   "id": "b0362",
+   "topic": "inhib",
+   "question": "Sulfonamides inhibit bacterial folate synthesis because they resemble:",
+   "options": [
+    "Folic acid",
+    "Glutamate",
+    "p-Aminobenzoic acid",
+    "Methotrexate"
+   ],
+   "answer": 2,
+   "explanation": "They compete with PABA for dihydropteroate synthase. Humans get folate from food."
+  },
+  {
+   "id": "b0363",
+   "topic": "inhib",
+   "question": "Aspirin inhibits cyclooxygenase by:",
+   "options": [
+    "Competing with ATP",
+    "Chelating its iron",
+    "Cutting its peptide chain",
+    "Acetylating a serine near the active site"
+   ],
+   "answer": 3,
+   "explanation": "The change is irreversible, so platelets are affected for their whole life."
+  },
+  {
+   "id": "b0364",
+   "topic": "inhib",
+   "question": "Diisopropyl fluorophosphate (DFP) reacts with which residue of chymotrypsin?",
+   "options": [
+    "The active-site serine",
+    "The N-terminal methionine",
+    "A buried glycine",
+    "A surface lysine"
+   ],
+   "answer": 0,
+   "explanation": "It helped show that serine 195 is unusually reactive."
+  },
+  {
+   "id": "b0365",
+   "topic": "inhib",
+   "question": "Methanol poisoning can be treated with ethanol because ethanol:",
+   "options": [
+    "Competes for alcohol dehydrogenase",
+    "Blocks methanol absorption",
+    "Activates aldehyde dehydrogenase",
+    "Binds methanol directly"
+   ],
+   "answer": 0,
+   "explanation": "Less methanol becomes toxic formaldehyde and formate. Fomepizole also inhibits this enzyme."
+  },
+  {
+   "id": "b0366",
+   "topic": "inhib",
+   "question": "The IC₅₀ of a competitive inhibitor depends on:",
+   "options": [
+    "Nothing, it is a constant",
+    "The substrate concentration used",
+    "Only the color of the product",
+    "Only the molecular mass of the inhibitor"
+   ],
+   "answer": 1,
+   "explanation": "Ki is a true constant. IC₅₀ rises as more substrate is present."
+  },
+  {
+   "id": "b0367",
+   "topic": "mech",
+   "question": "Which three residues make up the catalytic triad of chymotrypsin?",
+   "options": [
+    "Thr, Tyr and Asp",
+    "Ser, His and Asp",
+    "Ser, Lys and Glu",
+    "Cys, His and Arg"
+   ],
+   "answer": 1,
+   "explanation": "Histidine takes a proton from serine and aspartate positions the histidine."
+  },
+  {
+   "id": "b0368",
+   "topic": "mech",
+   "question": "What does the oxyanion hole of a serine protease do?",
+   "options": [
+    "Binds ATP",
+    "Stabilizes the negative charge in the transition state",
+    "Holds a zinc ion",
+    "Releases water"
+   ],
+   "answer": 1,
+   "explanation": "Backbone N–H groups hydrogen bond with the oxyanion."
+  },
+  {
+   "id": "b0369",
+   "topic": "mech",
+   "question": "Trypsin cuts after lysine and arginine because its binding pocket contains:",
+   "options": [
+    "A negatively charged aspartate",
+    "Two bulky valines",
+    "A zinc ion",
+    "A positively charged lysine"
+   ],
+   "answer": 0,
+   "explanation": "In chymotrypsin the pocket is hydrophobic, so it prefers aromatic residues."
+  },
+  {
+   "id": "b0370",
+   "topic": "mech",
+   "question": "How many histidines act in the active site of ribonuclease A?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "His12 acts as a base and His119 as an acid in the first step."
+  },
+  {
+   "id": "b0371",
+   "topic": "mech",
+   "question": "What does lysozyme cut?",
+   "options": [
+    "Phosphodiester bonds in RNA",
+    "Peptide bonds in casein",
+    "The α(1→4) bonds of starch",
+    "The β(1→4) bond between NAM and NAG in bacterial cell walls"
+   ],
+   "answer": 3,
+   "explanation": "Its key residues are Glu35 and Asp52."
+  },
+  {
+   "id": "b0372",
+   "topic": "mech",
+   "question": "Transition-state analogs are strong inhibitors because enzymes:",
+   "options": [
+    "Cannot tell molecules apart",
+    "Bind products most tightly",
+    "Need them as cofactors",
+    "Bind the transition state more tightly than the substrate"
+   ],
+   "answer": 3,
+   "explanation": "Tight binding of the transition state is what lowers the activation energy."
+  },
+  {
+   "id": "b0373",
+   "topic": "mech",
+   "question": "Which coenzyme forms a Schiff base with a lysine of the enzyme?",
+   "options": [
+    "Tetrahydrofolate",
+    "NAD⁺",
+    "Coenzyme A",
+    "Pyridoxal phosphate"
+   ],
+   "answer": 3,
+   "explanation": "The amino acid substrate then replaces the lysine."
+  },
+  {
+   "id": "b0374",
+   "topic": "mech",
+   "question": "Which coenzyme carries activated aldehyde groups?",
+   "options": [
+    "FAD",
+    "Biotin",
+    "Coenzyme B12",
+    "Thiamine pyrophosphate"
+   ],
+   "answer": 3,
+   "explanation": "Pyruvate decarboxylase and transketolase both use it."
+  },
+  {
+   "id": "b0375",
+   "topic": "mech",
+   "question": "On NAD⁺, where is the hydride added?",
+   "options": [
+    "The phosphate bridge",
+    "N6 of adenine",
+    "C1 of the ribose",
+    "C4 of the nicotinamide ring"
+   ],
+   "answer": 3,
+   "explanation": "NADH then absorbs at 340 nm, which is used in many assays."
+  },
+  {
+   "id": "b0376",
+   "topic": "mech",
+   "question": "What does Mg²⁺ usually do in kinase reactions?",
+   "options": [
+    "Acts as the phosphate acceptor",
+    "Shields the charges of ATP",
+    "Replaces the phosphate",
+    "Oxidizes ATP"
+   ],
+   "answer": 1,
+   "explanation": "The true substrate is the Mg–ATP complex."
+  },
+  {
+   "id": "b0377",
+   "topic": "mech",
+   "question": "Which metal does coenzyme B12 contain?",
+   "options": [
+    "Copper",
+    "Molybdenum",
+    "Iron",
+    "Cobalt"
+   ],
+   "answer": 3,
+   "explanation": "Cobalt sits in the corrin ring."
+  },
+  {
+   "id": "b0378",
+   "topic": "mech",
+   "question": "Which method changes one chosen amino acid to test its role?",
+   "options": [
+    "Edman degradation",
+    "Gel filtration",
+    "Isoelectric focusing",
+    "Site-directed mutagenesis"
+   ],
+   "answer": 3,
+   "explanation": "A large fall in kcat suggests that the residue takes part in catalysis."
+  },
+  {
+   "id": "b0379",
+   "topic": "allo",
+   "question": "A Hill coefficient greater than 1 means:",
+   "options": [
+    "Negative cooperativity",
+    "Positive cooperativity",
+    "One binding site only",
+    "No cooperativity"
+   ],
+   "answer": 1,
+   "explanation": "For hemoglobin it is about 2.8, although there are four sites."
+  },
+  {
+   "id": "b0380",
+   "topic": "allo",
+   "question": "In the concerted (MWC) model, all subunits of a protein:",
+   "options": [
+    "Separate before binding",
+    "Change shape one at a time",
+    "Change shape together",
+    "Never change shape"
+   ],
+   "answer": 2,
+   "explanation": "The T and R states are in equilibrium and the ligand favors R."
+  },
+  {
+   "id": "b0381",
+   "topic": "allo",
+   "question": "Which model can explain negative cooperativity?",
+   "options": [
+    "The sequential (KNF) model",
+    "The fluid mosaic model",
+    "The concerted (MWC) model",
+    "The lock-and-key model"
+   ],
+   "answer": 0,
+   "explanation": "In the MWC model substrate binding can only shift the balance toward the high-affinity state."
+  },
+  {
+   "id": "b0382",
+   "topic": "allo",
+   "question": "A heterotropic effect is caused by:",
+   "options": [
+    "A change in enzyme amount",
+    "A ligand different from the substrate",
+    "The substrate itself",
+    "Only temperature"
+   ],
+   "answer": 1,
+   "explanation": "A homotropic effect comes from the same ligand binding at another site."
+  },
+  {
+   "id": "b0383",
+   "topic": "allo",
+   "question": "Aspartate transcarbamoylase of E. coli is inhibited by:",
+   "options": [
+    "CTP",
+    "ATP",
+    "UMP only",
+    "Aspartate"
+   ],
+   "answer": 0,
+   "explanation": "CTP is the end product of the pathway. ATP has the opposite effect."
+  },
+  {
+   "id": "b0384",
+   "topic": "allo",
+   "question": "Allosteric activators usually shift a sigmoidal curve:",
+   "options": [
+    "Straight down",
+    "To the left",
+    "To the right",
+    "Nowhere"
+   ],
+   "answer": 1,
+   "explanation": "Less substrate is then needed to reach half of the maximum rate."
+  },
+  {
+   "id": "b0385",
+   "topic": "allo",
+   "question": "A Scatchard plot of one class of independent sites is:",
+   "options": [
+    "A straight line",
+    "A sigmoid",
+    "A circle",
+    "A hyperbola"
+   ],
+   "answer": 0,
+   "explanation": "The slope is −1/Kd. Curved plots suggest cooperativity or several kinds of sites."
+  },
+  {
+   "id": "b0386",
+   "topic": "allo",
+   "question": "What does equilibrium dialysis measure?",
+   "options": [
+    "The sequence of a peptide",
+    "Binding of a ligand to a protein",
+    "The rate of catalysis",
+    "The mass of a protein"
+   ],
+   "answer": 1,
+   "explanation": "Free ligand is equal on both sides of the membrane, so any extra ligand is bound to protein."
+  },
+  {
+   "id": "b0387",
+   "topic": "allo",
+   "question": "Where does feedback inhibition usually act in a pathway?",
+   "options": [
+    "At every step equally",
+    "At the first committed step",
+    "At a step near equilibrium",
+    "At the last step"
+   ],
+   "answer": 1,
+   "explanation": "This prevents intermediates from being made and wasted."
+  },
+  {
+   "id": "b0388",
+   "topic": "allo",
+   "question": "What is a benefit of a substrate (futile) cycle?",
+   "options": [
+    "It makes control more sensitive and can produce heat",
+    "It removes the need for enzymes",
+    "It makes extra ATP",
+    "It stops both pathways for good"
+   ],
+   "answer": 0,
+   "explanation": "Small changes in the two opposing enzymes give a large change in net flow."
+  },
+  {
+   "id": "b0389",
+   "topic": "allo",
+   "question": "Why can a cascade of protein kinases give a large response?",
+   "options": [
+    "The signal gets weaker at each step",
+    "Kinases work only once",
+    "Each active enzyme activates many copies of the next",
+    "Each step uses no ATP"
+   ],
+   "answer": 2,
+   "explanation": "This amplification lets a few hormone molecules mobilize a lot of glycogen."
+  },
+  {
+   "id": "b0390",
+   "topic": "allo",
+   "question": "Glycogen phosphorylase b in muscle is activated allosterically by:",
+   "options": [
+    "Glucose 6-phosphate",
+    "ATP",
+    "AMP",
+    "Citrate"
+   ],
+   "answer": 2,
+   "explanation": "ATP and glucose 6-phosphate oppose the effect of AMP."
+  },
+  {
+   "id": "b0391",
+   "topic": "assay",
+   "question": "One international unit (U) of enzyme converts:",
+   "options": [
+    "1 mol of substrate per second",
+    "1 nmol of substrate per second",
+    "1 µmol of substrate per minute",
+    "1 mg of substrate per hour"
+   ],
+   "answer": 2,
+   "explanation": "The SI unit, the katal, is 1 mol per second."
+  },
+  {
+   "id": "b0392",
+   "topic": "assay",
+   "question": "Specific activity is expressed as:",
+   "options": [
+    "Units per mg of protein",
+    "mg of protein per minute",
+    "Units per mL of buffer",
+    "Units per mole of substrate"
+   ],
+   "answer": 0,
+   "explanation": "It rises as an enzyme becomes purer and stops rising when it is pure."
+  },
+  {
+   "id": "b0393",
+   "topic": "assay",
+   "question": "A crude extract has 500 U in 250 mg protein. After purification 400 U remain in 4 mg. What is the purification factor?",
+   "options": [
+    "1.25-fold",
+    "50-fold",
+    "100-fold",
+    "80-fold"
+   ],
+   "answer": 1,
+   "explanation": "Specific activity goes from 2 to 100 U/mg. The yield is 80%."
+  },
+  {
+   "id": "b0394",
+   "topic": "assay",
+   "question": "What is the yield in a step that starts with 1,200 U and ends with 900 U?",
+   "options": [
+    "75%",
+    "133%",
+    "90%",
+    "25%"
+   ],
+   "answer": 0,
+   "explanation": "Yield = 900/1,200 × 100."
+  },
+  {
+   "id": "b0395",
+   "topic": "assay",
+   "question": "Which step uses high salt to separate proteins by solubility?",
+   "options": [
+    "Isoelectric focusing",
+    "Ammonium sulfate precipitation",
+    "SDS-PAGE",
+    "Affinity elution"
+   ],
+   "answer": 1,
+   "explanation": "Salt competes for water, so proteins come out of solution at different salt levels."
+  },
+  {
+   "id": "b0396",
+   "topic": "assay",
+   "question": "In hydrophobic interaction chromatography, proteins are bound in:",
+   "options": [
+    "High salt and released as salt falls",
+    "Strong acid only",
+    "Pure ethanol",
+    "Low salt and released as salt rises"
+   ],
+   "answer": 0,
+   "explanation": "High salt strengthens hydrophobic contact with the column."
+  },
+  {
+   "id": "b0397",
+   "topic": "assay",
+   "question": "Which is used to extract integral membrane proteins?",
+   "options": [
+    "A mild detergent",
+    "Pure water",
+    "A protease",
+    "High calcium"
+   ],
+   "answer": 0,
+   "explanation": "The detergent covers the hydrophobic surfaces that were in the membrane."
+  },
+  {
+   "id": "b0398",
+   "topic": "assay",
+   "question": "Why can NADH formation be followed at 340 nm?",
+   "options": [
+    "NAD⁺ absorbs there and NADH does not",
+    "NADH absorbs there and NAD⁺ does not",
+    "Both absorb equally",
+    "Proteins absorb strongly there"
+   ],
+   "answer": 1,
+   "explanation": "The absorption coefficient of NADH is 6,220 M⁻¹cm⁻¹."
+  },
+  {
+   "id": "b0399",
+   "topic": "assay",
+   "question": "The absorbance at 340 nm rises by 0.311 per minute in a 1 cm cell. How fast is NADH made? (ε = 6,220 M⁻¹cm⁻¹)",
+   "options": [
+    "5 µM/min",
+    "500 µM/min",
+    "0.311 µM/min",
+    "50 µM/min"
+   ],
+   "answer": 3,
+   "explanation": "0.311/6,220 = 5 × 10⁻⁵ M per minute."
+  },
+  {
+   "id": "b0400",
+   "topic": "assay",
+   "question": "In a coupled assay, the indicator enzyme should be:",
+   "options": [
+    "Left out",
+    "Present in trace amounts",
+    "In excess",
+    "The slowest step"
+   ],
+   "answer": 2,
+   "explanation": "The first reaction must control the rate that is measured."
+  },
+  {
+   "id": "b0401",
+   "topic": "assay",
+   "question": "Why are enzymes kept cold during purification?",
+   "options": [
+    "To speed up catalysis",
+    "To slow proteases and loss of activity",
+    "To make them insoluble",
+    "To raise the pH"
+   ],
+   "answer": 1,
+   "explanation": "Work is usually done near 4 °C, often with protease inhibitors."
+  },
+  {
+   "id": "b0402",
+   "topic": "assay",
+   "question": "Which organelle pellets first in differential centrifugation of a homogenate?",
+   "options": [
+    "Microsomes",
+    "Mitochondria",
+    "Ribosomes",
+    "Nuclei"
+   ],
+   "answer": 3,
+   "explanation": "Large, heavy particles pellet at low speed. Ribosomes need the highest speed."
+  },
+  {
+   "id": "b0403",
+   "topic": "applied",
+   "question": "Which enzyme makes high-fructose syrup from glucose?",
+   "options": [
+    "Glucose (xylose) isomerase",
+    "Amylase",
+    "Invertase",
+    "Glucose oxidase"
+   ],
+   "answer": 0,
+   "explanation": "It is one of the most widely used immobilized enzymes."
+  },
+  {
+   "id": "b0404",
+   "topic": "applied",
+   "question": "Which enzyme is used in many blood glucose test strips?",
+   "options": [
+    "Urease",
+    "Lactase",
+    "Glucose oxidase",
+    "Trypsin"
+   ],
+   "answer": 2,
+   "explanation": "It oxidizes glucose to gluconolactone. Many strips now use glucose dehydrogenase instead."
+  },
+  {
+   "id": "b0405",
+   "topic": "applied",
+   "question": "A negative test for which enzyme shows that milk was properly pasteurized?",
+   "options": [
+    "Trypsin",
+    "Lactase",
+    "Alkaline phosphatase",
+    "Amylase"
+   ],
+   "answer": 2,
+   "explanation": "The enzyme is destroyed under slightly harsher heating than dangerous bacteria can survive."
+  },
+  {
+   "id": "b0406",
+   "topic": "applied",
+   "question": "Which enzyme clots milk by cutting κ-casein in cheese making?",
+   "options": [
+    "Lipase",
+    "Papain",
+    "Pectinase",
+    "Chymosin"
+   ],
+   "answer": 3,
+   "explanation": "It is also called rennin. Much of it is now made by engineered microbes."
+  },
+  {
+   "id": "b0407",
+   "topic": "applied",
+   "question": "Which enzyme treats acute lymphoblastic leukemia by removing an amino acid from blood?",
+   "options": [
+    "Urease",
+    "Asparaginase",
+    "Arginase",
+    "Streptokinase"
+   ],
+   "answer": 1,
+   "explanation": "The leukemia cells make too little asparagine for themselves."
+  },
+  {
+   "id": "b0408",
+   "topic": "applied",
+   "question": "Which are used to dissolve blood clots?",
+   "options": [
+    "Thrombin inhibitors of the liver",
+    "Collagen hydroxylases",
+    "Pancreatic lipases",
+    "Plasminogen activators"
+   ],
+   "answer": 3,
+   "explanation": "Tissue plasminogen activator turns plasminogen into plasmin, which breaks down fibrin."
+  },
+  {
+   "id": "b0409",
+   "topic": "applied",
+   "question": "Which type of enzyme in washing powder removes protein stains?",
+   "options": [
+    "Kinases",
+    "Glucose oxidases",
+    "Subtilisin-type proteases",
+    "Cellulases only"
+   ],
+   "answer": 2,
+   "explanation": "They work in alkaline conditions, as in detergents."
+  },
+  {
+   "id": "b0410",
+   "topic": "applied",
+   "question": "Which enzyme clears cloudy fruit juice?",
+   "options": [
+    "Catalase",
+    "Pepsin",
+    "Pectinase",
+    "Lactase"
+   ],
+   "answer": 2,
+   "explanation": "It breaks down pectin that keeps particles suspended."
+  },
+  {
+   "id": "b0411",
+   "topic": "applied",
+   "question": "What is a main advantage of immobilized enzymes?",
+   "options": [
+    "They need no substrate",
+    "They never lose activity",
+    "They can be reused and kept out of the product",
+    "They always have a lower Km"
+   ],
+   "answer": 2,
+   "explanation": "They also suit continuous processes. Diffusion can raise the apparent Km."
+  },
+  {
+   "id": "b0412",
+   "topic": "applied",
+   "question": "Trapping an enzyme inside alginate beads is an example of:",
+   "options": [
+    "Adsorption",
+    "Covalent binding",
+    "Entrapment",
+    "Affinity elution"
+   ],
+   "answer": 2,
+   "explanation": "The pores let substrate and product through but hold the enzyme."
+  },
+  {
+   "id": "b0413",
+   "topic": "applied",
+   "question": "Which enzyme activity is used in forensic work as a first test for semen?",
+   "options": [
+    "Amylase",
+    "Alkaline phosphatase",
+    "Creatine kinase",
+    "Acid phosphatase"
+   ],
+   "answer": 3,
+   "explanation": "Prostate fluid is very rich in it. A specific test must follow. Amylase suggests saliva."
+  },
+  {
+   "id": "b0414",
+   "topic": "applied",
+   "question": "Which test uses an enzyme linked to an antibody to detect a target?",
+   "options": [
+    "Gas chromatography",
+    "Southern blot",
+    "ELISA",
+    "Karyotyping"
+   ],
+   "answer": 2,
+   "explanation": "Horseradish peroxidase and alkaline phosphatase are common labels."
+  },
+  {
+   "id": "b0415",
+   "topic": "water",
+   "question": "What is the [OH⁻] of 0.01 M HCl at 25 °C?",
+   "options": [
+    "10⁻² M",
+    "10⁻⁷ M",
+    "10⁻¹² M",
+    "10⁻¹⁴ M"
+   ],
+   "answer": 2,
+   "explanation": "HCl is fully ionized, so [H⁺] = 10⁻² M and [OH⁻] = 10⁻¹⁴/10⁻²."
+  },
+  {
+   "id": "b0416",
+   "topic": "prot",
+   "question": "Which helix has hydrogen bonds between residues n and n + 3?",
+   "options": [
+    "Collagen helix",
+    "π-Helix",
+    "3₁₀ helix",
+    "α-Helix"
+   ],
+   "answer": 2,
+   "explanation": "The α-helix uses n + 4 and the π-helix n + 5."
+  },
+  {
+   "id": "b0417",
+   "topic": "prot",
+   "question": "Peptide bonds before which residue are most often found in the cis form?",
+   "options": [
+    "Tryptophan",
+    "Glycine",
+    "Alanine",
+    "Proline"
+   ],
+   "answer": 3,
+   "explanation": "The energy difference between cis and trans is much smaller there. Prolyl isomerases speed the change."
+  },
+  {
+   "id": "b0418",
+   "topic": "prot",
+   "question": "Which method estimates the α-helix and β-sheet content of a protein in solution?",
+   "options": [
+    "Bradford assay",
+    "SDS-PAGE",
+    "Circular dichroism",
+    "Edman degradation"
+   ],
+   "answer": 2,
+   "explanation": "Far-UV spectra differ between helix, sheet and coil."
+  },
+  {
+   "id": "b0419",
+   "topic": "lipst",
+   "question": "Which structure usually lets a protein cross the lipid bilayer?",
+   "options": [
+    "A stretch of about 20 nonpolar residues in an α-helix",
+    "A zinc finger",
+    "A disulfide loop",
+    "A run of charged residues"
+   ],
+   "answer": 0,
+   "explanation": "The helix satisfies the backbone hydrogen bonds inside the nonpolar core."
+  },
+  {
+   "id": "b0420",
+   "topic": "lipst",
+   "question": "Which method measures how fast lipids or proteins move sideways in a membrane?",
+   "options": [
+    "ELISA",
+    "Western blot",
+    "FRAP",
+    "Patch clamp"
+   ],
+   "answer": 2,
+   "explanation": "A bleached spot recovers its fluorescence as unbleached molecules move in."
+  },
+  {
+   "id": "b0421",
+   "topic": "lipst",
+   "question": "A membrane 5 nm thick has a potential of 70 mV across it. What is the electric field?",
+   "options": [
+    "3.5 × 10⁸ V/m",
+    "1.4 × 10⁷ V/m",
+    "7 × 10⁵ V/m",
+    "1.4 × 10⁴ V/m"
+   ],
+   "answer": 1,
+   "explanation": "Field = 0.070 V ÷ 5 × 10⁻⁹ m. The field is very strong because the membrane is so thin."
+  },
+  {
+   "id": "b0422",
+   "topic": "lipst",
+   "question": "Which transporter absorbs glucose from the gut together with sodium?",
+   "options": [
+    "GLUT2",
+    "SGLT1",
+    "GLUT4",
+    "GLUT5"
+   ],
+   "answer": 1,
+   "explanation": "It moves two Na⁺ with each glucose or galactose. GLUT5 carries fructose."
+  },
+  {
+   "id": "b0423",
+   "topic": "lipst",
+   "question": "The intestinal transporter PEPT1 takes up di- and tripeptides together with:",
+   "options": [
+    "Cl⁻",
+    "H⁺",
+    "ATP",
+    "Na⁺"
+   ],
+   "answer": 1,
+   "explanation": "The proton gradient across the cell membrane drives it."
+  },
+  {
+   "id": "b0424",
+   "topic": "lipst",
+   "question": "Which junctions let small molecules pass straight from one cell to the next?",
+   "options": [
+    "Gap junctions",
+    "Desmosomes",
+    "Tight junctions",
+    "Adherens junctions"
+   ],
+   "answer": 0,
+   "explanation": "Connexin channels link the two cytoplasms."
+  },
+  {
+   "id": "b0425",
+   "topic": "bioen",
+   "question": "A reaction has ΔG°′ = +5.7 kJ/mol at 25 °C. What is its K′eq, approximately?",
+   "options": [
+    "0.001",
+    "0.1",
+    "10",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "ln K = −5,700/(8.314 × 298) = −2.3, so K is about 0.1."
+  },
+  {
+   "id": "b0426",
+   "topic": "etc",
+   "question": "Oligomycin stops oxygen use in coupled mitochondria. What happens when an uncoupler is then added?",
+   "options": [
+    "Oxygen use starts again",
+    "The electron transport chain is destroyed",
+    "Nothing changes",
+    "ATP synthesis starts again"
+   ],
+   "answer": 0,
+   "explanation": "The uncoupler lets protons back in, so electron transport no longer depends on ATP synthase."
+  },
+  {
+   "id": "b0427",
+   "topic": "mol",
+   "question": "Which enzyme removes uracil from DNA?",
+   "options": [
+    "DNA ligase",
+    "Uracil-DNA glycosylase",
+    "Topoisomerase I",
+    "Primase"
+   ],
+   "answer": 1,
+   "explanation": "Uracil comes from deamination of cytosine. This starts base excision repair."
+  },
+  {
+   "id": "b0428",
+   "topic": "mol",
+   "question": "Which cofactor supplies the AMP for E. coli DNA ligase?",
+   "options": [
+    "GTP",
+    "NAD⁺",
+    "FAD",
+    "ATP"
+   ],
+   "answer": 1,
+   "explanation": "Human and T4 ligases use ATP instead."
+  },
+  {
+   "id": "b0429",
+   "topic": "mol",
+   "question": "In the DNA ligase reaction, AMP is first attached to:",
+   "options": [
+    "The 3′-OH of the nick",
+    "A lysine of the enzyme",
+    "The base next to the nick",
+    "Magnesium"
+   ],
+   "answer": 1,
+   "explanation": "It then moves to the 5′-phosphate, and the 3′-OH attacks to seal the nick."
+  },
+  {
+   "id": "b0430",
+   "topic": "mol",
+   "question": "A closed circular plasmid has Tw = 300 and Wr = −15. What is its linking number?",
+   "options": [
+    "315",
+    "300",
+    "285",
+    "−15"
+   ],
+   "answer": 2,
+   "explanation": "Lk = Tw + Wr. It can change only if a strand is cut."
+  },
+  {
+   "id": "b0431",
+   "topic": "mol",
+   "question": "Which form of DNA is left-handed?",
+   "options": [
+    "Triplex DNA",
+    "A-DNA",
+    "Z-DNA",
+    "B-DNA"
+   ],
+   "answer": 2,
+   "explanation": "Its purines take the syn position. In A- and B-DNA all bases are anti."
+  },
+  {
+   "id": "b0432",
+   "topic": "mol",
+   "question": "Which repair pathway for double-strand breaks is the more accurate?",
+   "options": [
+    "Homologous recombination",
+    "Base excision repair",
+    "Non-homologous end joining",
+    "Mismatch repair"
+   ],
+   "answer": 0,
+   "explanation": "It copies the lost sequence from the sister chromatid, so it works mainly in S and G2."
+  },
+  {
+   "id": "b0433",
+   "topic": "rna",
+   "question": "How does actinomycin D stop transcription?",
+   "options": [
+    "It inserts between G–C pairs in DNA",
+    "It copies the promoter",
+    "It removes the poly(A) tail",
+    "It binds the ribosome"
+   ],
+   "answer": 0,
+   "explanation": "RNA polymerase cannot move along the blocked template."
+  },
+  {
+   "id": "b0434",
+   "topic": "rna",
+   "question": "Which method finds the 5′ end of an RNA by copying it with reverse transcriptase from a labeled primer?",
+   "options": [
+    "FRAP",
+    "EMSA",
+    "Northern blot",
+    "Primer extension"
+   ],
+   "answer": 3,
+   "explanation": "The length of the cDNA shows the distance from the primer to the transcription start."
+  },
+  {
+   "id": "b0435",
+   "topic": "rna",
+   "question": "Group II introns and the spliceosome share which step?",
+   "options": [
+    "Use of an outside guanosine",
+    "Attack by a 2′-OH of an adenosine",
+    "Joining by DNA ligase",
+    "Cutting by RNase P"
+   ],
+   "answer": 1,
+   "explanation": "Both release a lariat. Group I introns use a guanosine instead."
+  },
+  {
+   "id": "b0436",
+   "topic": "transl",
+   "question": "Phosphorylation of eIF2α under stress lowers translation by:",
+   "options": [
+    "Destroying ribosomes",
+    "Removing the cap from mRNA",
+    "Blocking the stop codon",
+    "Trapping eIF2B, the exchange factor"
+   ],
+   "answer": 3,
+   "explanation": "eIF2 can no longer be recharged with GTP, so less initiator tRNA is delivered."
+  },
+  {
+   "id": "b0437",
+   "topic": "transl",
+   "question": "Which release factor pair reads the stop codons in bacteria?",
+   "options": [
+    "RF1 and RF2",
+    "RF3 and EF-Tu",
+    "EF-G and RF3",
+    "IF1 and IF2"
+   ],
+   "answer": 0,
+   "explanation": "RF1 reads UAA and UAG. RF2 reads UAA and UGA. RF3 is a GTPase that helps recycle them."
+  },
+  {
+   "id": "b0438",
+   "topic": "transl",
+   "question": "Which conserved motif of release factors is needed to free the peptide?",
+   "options": [
+    "GGQ",
+    "DEAD",
+    "RGD",
+    "KDEL"
+   ],
+   "answer": 0,
+   "explanation": "It reaches the peptidyl transferase center and helps water attack the ester bond."
+  },
+  {
+   "id": "b0439",
+   "topic": "genreg",
+   "question": "What do histone deacetylases usually do to genes?",
+   "options": [
+    "Copy them",
+    "Raise their transcription",
+    "Reduce their transcription",
+    "Mutate them"
+   ],
+   "answer": 2,
+   "explanation": "Lysines regain their positive charge and hold DNA more tightly."
+  },
+  {
+   "id": "b0440",
+   "topic": "genreg",
+   "question": "Which RNA is usually processed from long double-stranded RNA and matches its target perfectly?",
+   "options": [
+    "siRNA",
+    "snRNA",
+    "tRNA",
+    "miRNA"
+   ],
+   "answer": 0,
+   "explanation": "miRNAs come from hairpins and often pair only partly with their targets."
+  },
+  {
+   "id": "b0441",
+   "topic": "genreg",
+   "question": "When both glucose and lactose are present, E. coli uses:",
+   "options": [
+    "Glucose first, then lactose after a lag",
+    "Neither",
+    "Lactose first",
+    "Both at the same rate"
+   ],
+   "answer": 0,
+   "explanation": "This two-phase growth is called diauxie."
+  },
+  {
+   "id": "b0442",
+   "topic": "sig",
+   "question": "Which adaptor links a receptor tyrosine kinase to Sos and Ras?",
+   "options": [
+    "Arrestin",
+    "GRB2",
+    "Gsα",
+    "Calmodulin"
+   ],
+   "answer": 1,
+   "explanation": "Its SH2 domain binds phosphotyrosine. Its SH3 domains bind Sos."
+  },
+  {
+   "id": "b0443",
+   "topic": "sig",
+   "question": "What happens when a hormone activates a G protein-coupled receptor?",
+   "options": [
+    "βγ binds DNA",
+    "Gα swaps GTP for GDP",
+    "The receptor joins the ribosome",
+    "Gα swaps GDP for GTP and leaves βγ"
+   ],
+   "answer": 3,
+   "explanation": "Both Gα–GTP and βγ can then act on targets."
+  },
+  {
+   "id": "b0444",
+   "topic": "cancer",
+   "question": "Which tumor suppressor does the HPV protein E6 mark for destruction?",
+   "options": [
+    "p53",
+    "APC",
+    "BRCA1",
+    "Rb"
+   ],
+   "answer": 0,
+   "explanation": "E6 recruits a ubiquitin ligase. E7 binds and disables Rb."
+  },
+  {
+   "id": "b0445",
+   "topic": "cancer",
+   "question": "Which dye-labeled protein detects early apoptotic cells?",
+   "options": [
+    "Annexin V",
+    "Streptavidin",
+    "Trypan blue",
+    "MTT"
+   ],
+   "answer": 0,
+   "explanation": "It binds phosphatidylserine that has moved to the outer surface. Propidium iodide marks dead cells."
+  },
+  {
+   "id": "b0446",
+   "topic": "cancer",
+   "question": "Etoposide kills cancer cells by acting on:",
+   "options": [
+    "Topoisomerase II",
+    "Dihydrofolate reductase",
+    "Aromatase",
+    "Tubulin"
+   ],
+   "answer": 0,
+   "explanation": "It keeps the cut DNA from being rejoined, so breaks build up."
+  },
+  {
+   "id": "b0447",
+   "topic": "cancer",
+   "question": "Which process digests a cell's own organelles in a double membrane during starvation?",
+   "options": [
+    "Pinocytosis",
+    "Necrosis",
+    "Exocytosis",
+    "Autophagy"
+   ],
+   "answer": 3,
+   "explanation": "The autophagosome fuses with a lysosome and the parts are recycled."
+  },
+  {
+   "id": "b0448",
+   "topic": "imm",
+   "question": "Which enzyme is needed for both class switching and somatic hypermutation?",
+   "options": [
+    "Granzyme B",
+    "RAG1",
+    "DNA polymerase III",
+    "Activation-induced cytidine deaminase"
+   ],
+   "answer": 3,
+   "explanation": "It turns cytosine into uracil in antibody genes. Without it, B cells make mainly IgM."
+  },
+  {
+   "id": "b0449",
+   "topic": "imm",
+   "question": "How does the alternative complement pathway start?",
+   "options": [
+    "Mannose-binding lectin must bind first",
+    "C3 slowly hydrolyzes on its own",
+    "IgG must bind first",
+    "T cells release C1q"
+   ],
+   "answer": 1,
+   "explanation": "It needs no antibody. Factors B and D then build a C3 convertase."
+  },
+  {
+   "id": "b0450",
+   "topic": "imm",
+   "question": "What is a toxoid vaccine?",
+   "options": [
+    "Antibodies from another person",
+    "An inactivated bacterial toxin",
+    "A piece of viral mRNA",
+    "A live weakened virus"
+   ],
+   "answer": 1,
+   "explanation": "Tetanus and diphtheria vaccines are examples. Boosters are needed."
+  },
+  {
+   "id": "b0451",
+   "topic": "muscle",
+   "question": "Which statement about glycosaminoglycans is correct?",
+   "options": [
+    "They are highly branched like glycogen",
+    "They contain only glucose",
+    "They are long, unbranched chains",
+    "They carry a strong positive charge"
+   ],
+   "answer": 2,
+   "explanation": "They are made of repeating disaccharides and their negative charge attracts water."
+  },
+  {
+   "id": "b0452",
+   "topic": "photo",
+   "question": "Which molecule takes the first electron from excited P680?",
+   "options": [
+    "NADP⁺",
+    "Ferredoxin",
+    "Pheophytin",
+    "Plastocyanin"
+   ],
+   "answer": 2,
+   "explanation": "It passes the electron on to the plastoquinones Q_A and Q_B."
+  },
+  {
+   "id": "b0453",
+   "topic": "photo",
+   "question": "Which protein carries electrons from cytochrome b₆f to photosystem I?",
+   "options": [
+    "Cytochrome c oxidase",
+    "Plastocyanin",
+    "Ferredoxin",
+    "Rubisco activase"
+   ],
+   "answer": 1,
+   "explanation": "It is a small copper protein in the thylakoid lumen."
+  },
+  {
+   "id": "b0454",
+   "topic": "photo",
+   "question": "In photorespiration, which amino acid leaves the mitochondrion for the peroxisome?",
+   "options": [
+    "Alanine",
+    "Serine",
+    "Glycine",
+    "Glutamine"
+   ],
+   "answer": 1,
+   "explanation": "Two glycines give one serine, CO₂ and NH₃ in the mitochondrion."
+  },
+  {
+   "id": "b0455",
+   "topic": "plant",
+   "question": "Which compounds have a sulfur-linked glucose and a sulfated oxime and are typical of mustard and cabbage?",
+   "options": [
+    "Alkaloids",
+    "Tannins",
+    "Glucosinolates",
+    "Terpenes"
+   ],
+   "answer": 2,
+   "explanation": "The enzyme myrosinase releases sharp-tasting isothiocyanates when tissue is damaged."
+  },
+  {
+   "id": "b0456",
+   "topic": "plant",
+   "question": "A dark-grown pea or Arabidopsis seedling in ethylene shows:",
+   "options": [
+    "Green leaves",
+    "A short, thick stem and a tight hook",
+    "Early flowering",
+    "A long, thin stem and an open hook"
+   ],
+   "answer": 1,
+   "explanation": "This \"triple response\" was used to find ethylene mutants."
+  },
+  {
+   "id": "b0457",
+   "topic": "plant",
+   "question": "In plant tissue culture, a high auxin to cytokinin ratio favors:",
+   "options": [
+    "Roots",
+    "Seeds",
+    "Shoots",
+    "Flowers"
+   ],
+   "answer": 0,
+   "explanation": "A low ratio favors shoots. A balanced ratio keeps callus growing."
+  },
+  {
+   "id": "b0458",
+   "topic": "plant",
+   "question": "Which bacterial signals make legume roots start forming nodules?",
+   "options": [
+    "Penicillins",
+    "Nod factors",
+    "Endotoxins",
+    "Quinones"
+   ],
+   "answer": 1,
+   "explanation": "These lipo-chitooligosaccharides are made by rhizobia after they sense root flavonoids."
+  },
+  {
+   "id": "b0459",
+   "topic": "plant",
+   "question": "What does the protein BKI1 do in brassinosteroid signaling?",
+   "options": [
+    "Inhibits the receptor BRI1",
+    "Makes the hormone",
+    "Carries the hormone in xylem",
+    "Destroys the hormone"
+   ],
+   "answer": 0,
+   "explanation": "Hormone binding releases BKI1, so BRI1 can pair with BAK1."
+  },
+  {
+   "id": "b0460",
+   "topic": "tech",
+   "question": "A pure peptide gives one main peak by MALDI but several by ESI. Why?",
+   "options": [
+    "MALDI removes impurities",
+    "ESI joins peptides together",
+    "ESI breaks every peptide bond",
+    "ESI gives ions with different charges"
+   ],
+   "answer": 3,
+   "explanation": "Each charge state has its own m/z. The mass can be worked out from neighboring peaks."
+  },
+  {
+   "id": "b0461",
+   "topic": "tech",
+   "question": "Which technique measures binding in real time from a change in refractive index at a metal surface?",
+   "options": [
+    "Circular dichroism",
+    "Surface plasmon resonance",
+    "Isoelectric focusing",
+    "Gel filtration"
+   ],
+   "answer": 1,
+   "explanation": "It gives both on and off rates without a label."
+  },
+  {
+   "id": "b0462",
+   "topic": "tech",
+   "question": "Which method measures the heat released when two molecules bind?",
+   "options": [
+    "Western blotting",
+    "Mass spectrometry",
+    "Isothermal titration calorimetry",
+    "Gas chromatography"
+   ],
+   "answer": 2,
+   "explanation": "One experiment gives Kd, ΔH and the number of binding sites."
+  },
+  {
+   "id": "b0463",
+   "topic": "tech",
+   "question": "Which method combines restriction digestion with selective PCR to compare genomes?",
+   "options": [
+    "Southern blot",
+    "SDS-PAGE",
+    "AFLP",
+    "ELISA"
+   ],
+   "answer": 2,
+   "explanation": "Adapters are joined to the fragments, and primers with extra bases copy only some of them."
+  },
+  {
+   "id": "b0464",
+   "topic": "omics",
+   "question": "Why can two organisms of similar complexity have very different genome sizes?",
+   "options": [
+    "They differ in repeats and transposable elements",
+    "One uses a different genetic code",
+    "They have very different numbers of ribosomes",
+    "Their proteins are larger"
+   ],
+   "answer": 0,
+   "explanation": "This is called the C-value paradox. The number of genes is often similar."
+  },
+  {
+   "id": "b0465",
+   "topic": "nitro",
+   "question": "Which amino acids are both glucogenic and ketogenic?",
+   "options": [
+    "Alanine and glycine",
+    "Isoleucine and phenylalanine",
+    "Leucine and lysine",
+    "Aspartate and glutamate"
+   ],
+   "answer": 1,
+   "explanation": "Threonine, tryptophan and tyrosine are also both. Leucine and lysine are ketogenic only."
+  }
+ ]
+}
